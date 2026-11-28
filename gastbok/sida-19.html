@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 19 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">´N Kjell på boa i byn.</a>
+              </h2>
+              <div class="gb-post-text">
+                Önskar alla en riktigt GOD JUL och 1 RIKTIGT GOTT NYTT 2008.
+                <br />
+                <br />
+                <br />
+                Ps. <br />
+                Tack Webbis för messet, önskar samma tillbaka. Skall sända flera
+                fina/goa bilder framöver. <br />
+                <br />
+                Hälsningar Kjell Wahlberg
+              </div>
+              <p class="gb-post-date">
+                Äräit i Ormsjön, sä vars annars? 2007-12-19 11:29
+              </p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Jan-Owe Edström</h2>
+              <div class="gb-post-text">
+                En riktig GOD JUL och ETT GOTT NYTT ÅR .Önskar jag er alla !
+              </div>
+              <p class="gb-post-date">Lycksele 2007-12-19 09:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Svanabyn</h2>
+              <div class="gb-post-text">
+                Önskar Er alla en God Jul och Ett Gott Nytt År !
+              </div>
+              <p class="gb-post-date">2007-12-18 14:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                &quot;Hojt &quot;&quot;Bajdoff&quot;&quot;! Roligt att höra av
+                dig. Och välkommen <br />
+                i gänget. Har för mig att du debuterade i pojklaget <br />
+                våren 1957.Och att vi på konfirmationsdagen samma <br />
+                år spelade mot Norråker. Naturligtvis så vann vi stort. <br />
+                Trots tidens tand, så finns det många trevliga minnen <br />
+                från den tiden. Önskar dig god hälsa och en God Jul <br />
+                och ett Gott Nytt År. <br />
+                Hälsningar &quot;&quot;Saxon&quot;&quot;&quot;
+              </div>
+              <p class="gb-post-date">Göteborg 2007-12-17 14:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johan@telia.com">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Efter 39 år som polis i Stockholm har jag nu gått i pension. Det
+                är länge sedan man spelade fotboll tillsammans med Sven, Gunnar
+                mfl i pojklaget. Man kan säga att tiden har gått fort. Nu har
+                man mera tid att åka hem och hälsa på. <br />
+                <br />
+                Om inte alla vet vem jag är så är jag storebror till Bo B och
+                Ulf J. <br />
+                <br />
+                <br />
+                jag önskar er alla i byn en God Jul och Gott Nytt År!
+              </div>
+              <p class="gb-post-date">Sollentuna 2007-12-15 11:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                LUCIA - hälsning från Ormsjö. :love: <br />
+                Var försiktiga med ljusen! :icon41:
+              </div>
+              <p class="gb-post-date">Ormsjö 2007-12-13 00:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">mia</h2>
+              <div class="gb-post-text">:langue: Hej</div>
+              <p class="gb-post-date">umeå 2007-12-07 08:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:webbmaster@ormsjo.com">Webbmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Med anledning av IK Uven:s stundande 80 årsdag så söker jag
+                <br />
+                material i form av bilder och text. Om det råkar vara så att du
+                <br />
+                har något sådant material vill jag att du hör av dig. klicka på
+                länken <br />
+                högst upp. Du kan även ringa mig på 08 - 712 83 37 <br />
+                <br />
+                Med vänliga hälsningar <br />
+                Rolf Landér <br />
+                Webbmaster
+              </div>
+              <p class="gb-post-date">2007-11-27 05:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:blossa@blossa.se">Blossa vinglögg</a>
+              </h2>
+              <div class="gb-post-text">:beerchug: BLOSSA PÅ! :beerchug:</div>
+              <p class="gb-post-date">2007-11-24 06:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                JA-tänk, snart har vi 1:a advent i antågande igen! Ju äldre man
+                blir ju fortare går åren. Visst är det lite snuskigt? I tonåren
+                så trodde man att tiden stod stilla, men ack vad man kan bedra
+                sig angående detta.
+              </div>
+              <p class="gb-post-date">
+                SNAKE LAKE CITY, NORTH OF SWEDEN, UNIVERSIUM. 2007-11-24 06:09
+              </p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Fredrik &amp; Camilla</h2>
+              <div class="gb-post-text">
+                Hej på er allihopa ,hoppas det är kallt och snöigt för det är
+                det här nere!
+              </div>
+              <p class="gb-post-date">Svärtinge 2007-11-13 11:21</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                En Allhelgonahälsning från Ormsjö till er alla......
+              </div>
+              <p class="gb-post-date">Ormsjö 2007-11-02 10:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Grattis Ormsjödalens e. förening! <br />
+                Såg att ni fr.o.m. 1 nov. ska ta bort sedeltankningen. <br />
+                Jag tror att ni är bland dom sista i Sverige , som tar <br />
+                bort denna kostbara och gammelmodiga kvarleva. <br />
+                Det skulle ni gjort för länge sedan, och sparat pengar. <br />
+                Lycka till med affären! <br />
+                Hälsningar Ove
+              </div>
+              <p class="gb-post-date">2007-10-14 13:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                Speciellt till OVE! <br />
+                <br />
+                Jag har ju åxå en sida. Kolla gärna den ofta, den uppdateras med
+                jämna mellanrum, måste, pga. att få besökare......... <br />
+                <br />
+                Men visst är det kul att samarbeta med Roffe! <br />
+                <br />
+                Nu så arbetar jag ju på affären här hemma i BYN! Hoppas att de
+                som kommer och handlar har samma attityd, tycker att jag är
+                trevlig. Måste bara tillägga att jag trivs JÄTTEBRA med mina
+                kompisar, går att skoja &amp; ha det kul.......................
+                <br />
+                <br />
+                Ett speciellt tack och gott samarbete med Marie!!!!!! :yeah:
+              </div>
+              <p class="gb-post-date">
+                Jooooooooooooooooooooooooooooooooooooooooooooooo 2007-10-05
+                12:07
+              </p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                &quot;Hojt Kjell! <br />
+                Såg att du hade delat med dig, av dina foton på <br />
+                bilder från byn på hemsidan. Trevligt initiativ, hoppas <br />
+                att du kan fortsätta med att spegla vyer från Ormsjön, <br />
+                om inte i dess spegelblanka vatten,men åtminstone <br />
+                i dess närhet. Här i den sydvästra delen av Sverige så <br />
+                har vi s.k. &quot;&quot;Brittsommar&quot;&quot;. Och det är
+                nästan bättre än <br />
+                den riktiga sommaren. Hoppas på fler höstbilder. <br />
+                Hälsningar Ove &quot;
+              </div>
+              <p class="gb-post-date">Göteborg 2007-10-05 10:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                Helghälsning från en underbart fin höstkväll i Ormsjö, sjön är
+                spegelblank så man ser Lövstrand upp &amp; ner...........
+              </div>
+              <p class="gb-post-date">Ormsjö 2007-10-05 08:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Tack alla Ormsjöbor för en mycket trevlig sommar. <br />
+                Jag har nu likt flyttfåglarna dragit söderut, och in- <br />
+                rättat mig i mitt vinterkvarter på Sveriges västra kust. <br />
+                Det var med stort vemod som jag lämnade Ormsjö. <br />
+                Men till våren så hänger jag nog med tranorna, när <br />
+                dom drar norröver. Men vi hörs nog innan dess. <br />
+                Hälsningar Ove
+              </div>
+              <p class="gb-post-date">Göteborg 2007-09-30 07:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                En blåsig men varm hösthälsning från ORMSJÖ.
+              </div>
+              <p class="gb-post-date">Ja 2007-09-25 09:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:slag@telia.com">Sven Begström från Kriberg</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Åter har jag besökt en fullmatad hemsida, som ger så
+                mycket. <br />
+                Med belåtenhet kan jag läsa om det som jag tidigare inte hade en
+                aning om! <br />
+                <br />
+                Grattis Ni alla, som har skapat detta. <br />
+                Min dator har spökat, men en fin hjälp har jag fått, som gör att
+                Er hemsidan nu flödar av information. <br />
+                Var rädd om &quot;&quot;Roffe&quot;&quot; för han har en bred
+                kunskap som berikar! <br />
+                <br />
+                Hälsningar <br />
+                Sven &quot;
+              </div>
+              <p class="gb-post-date">Roslagen 2007-09-17 00:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sven Bergström</h2>
+              <div class="gb-post-text">
+                Ni har en fin hemsida. <br />
+                Var rädd om den som har skapat den
+              </div>
+              <p class="gb-post-date">2007-09-13 05:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                Nu märks att hösten är här. Det är inget bra väder, regnar och
+                är bara tråkigt. Jag beundrar jägarna som är ute dagarna i ända
+                och blir genomblöt.
+              </div>
+              <p class="gb-post-date">Ormsjö 2007-09-10 11:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Roland Edström</h2>
+              <div class="gb-post-text">
+                Vilket jävla tilltag att köra bil på fotbollsplanen <br />
+                förhoppningsvis är detta anmäld till högre innstans <br />
+                eller?
+              </div>
+              <p class="gb-post-date">Dorotea 2007-08-11 13:17</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjö IF Uven</h2>
+              <div class="gb-post-text">
+                INFORMATION FINNS ATT LÄSA UNDER ANSLAGSTAVLAN!!!!! <br />
+                ________________________________________________ <br />
+                IDAG DEN 24-7-2007
+              </div>
+              <p class="gb-post-date">2007-07-24 09:03</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:lingelsson@hotmail.com">Lena Ingelsson</a>
+              </h2>
+              <div class="gb-post-text">
+                Så roligt att vara i Ormsjö på hemvändardagen! Särdeles kul var
+                det med de som kom och pratade, kanske berättade något om mina
+                föräldrar. <br />
+                Jag sänder en alldeles speciell tanke till alla som köpte min
+                bok för 200 kr ur första upplagan. Tack vare Er vågade jag
+                trycka upp en andra upplaga i fler exemplar och sänka priset
+                till 150 kr.
+              </div>
+              <p class="gb-post-date">Stenungsund 2007-07-20 13:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Inlagt från lottdragningen finns nu under anslagstavlan. <br />
+                Grattis alla vinnare. :yeah:
+              </div>
+              <p class="gb-post-date">2007-07-15 12:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:Webbmaster@ormsjo.com">Webbmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Dragna lottnummer på Ormsjödagen. <br />
+                Se Anslagstavlan. <br />
+                <br />
+                :beerchug: <br />
+                <br />
+                <br />
+                Ha en fortsatt trevlig sommar! <br />
+                <br />
+                Rolle Landér
+              </div>
+              <p class="gb-post-date">Tyresö 2007-07-15 02:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Peter Fägerborg</h2>
+              <div class="gb-post-text">
+                Kommer ni att lägga ut numrerna på vilka som vann.
+              </div>
+              <p class="gb-post-date">2007-07-13 01:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">SE ANSLAGSTAVLA</h2>
+              <div class="gb-post-text">INFO</div>
+              <p class="gb-post-date">ORMSJÖ 2007-07-12 10:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                N´Elis hälsar och tackar, för alla krya på dig hälsningar på
+                Ormsjödan. <br />
+                Björntävlingen vanns av Jan Erik Olofsson som gissade att
+                björnen <br />
+                vägde 170,5 kg. Björnens rätta vikt var 171 kg. Ett stort tack
+                till N´Artur <br />
+                för att han låna ut Björnen, och önskar honom god jaktlycka med
+                nästa. <br />
+                Och N´Elis hoppas på återseende nästa år med många Björnkramar.
+              </div>
+              <p class="gb-post-date">2007-07-12 03:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                I slutet på maj i år så ramla N´Elis å bröt lårbenet, 96 år
+                gammal. <br />
+                Fredagen den 6 juli så gick N´Elis för egen maskin från Knaften
+                <br />
+                och ner till Ormsjö. Och på Ormsjödan den 11 juli så kommer han
+                <br />
+                att stå på Folkets Hus och visa björnen som N´Artur Vesterlund
+                <br />
+                sköt hösten 2005. <br />
+                Och för alla som vill höra på så kommer han att berätta
+                björnhistorier <br />
+                från gammeltin, när man dödade björn med spjut. N´Elis ställer
+                <br />
+                gärna upp och blir fotograferad med björnen ihop med besökarna.
+                <br />
+                Så missa inte detta unika tillfälle att få träffa Knaftarkungen
+                och <br />
+                och den svenska skogens konung samtidigt. <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2007-07-07 03:43</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Hojt Kjell! <br />
+                Ett tag så vart jäg lite oroli, att dä in`t skull bli´na tunnbrö
+                i år <br />
+                tell Ormsjödan. Å ä darn anne som bruck vara på dan. Men nu så
+                <br />
+                ha`ä ju komme, i både skreft å i broschyra. Hall på träna N
+                `Elis. Å <br />
+                sam dä värka nu så ske han nog klara Ormsjödan, om ji anren kom.
+                <br />
+                <br />
+              </div>
+              <p class="gb-post-date">Ormsjö för närvarande 2007-06-30 07:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">ORMSJÖN</h2>
+              <div class="gb-post-text">
+                GLAD MIDSOMMAR PÅ ER ALLA! <br />
+                :beerchug:
+              </div>
+              <p class="gb-post-date">2007-06-21 23:22</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">KOLLA ANSLAGSTAVLAN!</div>
+              <p class="gb-post-date">2007-06-09 04:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Det kommer att finnas TUNNBRÖD att köpas. 1st till kvarn! <br />
+                Garanterat SVERIGES godaste bröd. <br />
+                48 pkt är gjorda, ett antal för festen.
+              </div>
+              <p class="gb-post-date">2007-06-09 04:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Hojt! <br />
+                Unner alla år, så har Ormsjödan och klubblottofesten varit olika
+                <br />
+                arrangemang. Unner återvändarveckan så har alla byar i Dorotea
+                <br />
+                haft program för sina dagar. Och det har man även i år. Men
+                Ormsjö <br />
+                har inte presenterat eller gjort reklam för sin dag. Och det är
+                ju OK <br />
+                om man inte har något utöver klubblottofesten och dans på
+                kvällen. <br />
+                Men jag skulle sakna världens godaste tunnbröd och samvaron
+                <br />
+                på Folkets Hus under dagen. <br />
+                Vi ses på Huse Ove
+              </div>
+              <p class="gb-post-date">Göteborg 2007-06-08 13:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">ORMSJÖ IF UVEN</h2>
+              <div class="gb-post-text">
+                REKLAMEN HITTAS UNDER ANSLAGSTAVLAN
+              </div>
+              <p class="gb-post-date">2007-06-08 11:02</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Titt ônnärr anslagstavla. Finns littä info där. <br />
+                Ha ä, Vi höres når du komm. <br />
+                Kjell
+              </div>
+              <p class="gb-post-date">2007-06-07 11:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Ja nog ä sammarn här. Å snart så ä dä Ormsjödan. <br />
+                Jäg tyck att dä ha vöre lite dålit mä reklam för dan. <br />
+                En Elis ha slete hele vintern, för å göre skålen tå <br />
+                vrila. Å han ha även hölle på vä kniva å sleven. <br />
+                Men så harke han å brut lårbene, å ligg på Dorotea <br />
+                sjukstuga. Men han ha lava att om ji anren kom så ske <br />
+                han komma om han lev. Å du kan gärna häls på han <br />
+                på sjukstugen innarn. <br />
+                På Ormsjödalens ICA så kan du köpa skriften om dia- <br />
+                lektord från Ormsjödalen. Där kan du läsa mer om <br />
+                Knaftarkungens historia.
+              </div>
+              <p class="gb-post-date">2007-06-06 14:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Sommaren är här! <br />
+                <br />
+                Länge sedan, eller så har det ej hänt, björklöven i sitt fullo.
+                Ramlar snart av. Nästan 26 grader i skuggan..................
+                <br />
+                <br />
+                PUH! Nästan för mycket. 😃evil: 😃evil: 😃evil: 😃evil: 😃evil:
+              </div>
+              <p class="gb-post-date">2007-06-05 11:22</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Man behöver INTE bli inbjuden att komma till ORMSJÖ. Alla är så
+                HJÄRTLIGT VÄLKOMNA ÄNDÅ!!!! <br />
+                <br />
+                Som min granne sa, kom till Ormsjö och hör
+                tystnaden.................................. <br />
+                <br />
+                Mvh// Kjell :beerchug:
+              </div>
+              <p class="gb-post-date">
+                VÄSTRA ORMSJÖ eller West Snake Lake 2007-05-28 12:09
+              </p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:koan@rtpk.org">Koa</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag har bara varit i Ormsjö en gång. <br />
+                Om jag blir inbjuden kommer jag gärna igen! <br />
+                <br />
+                Hälsningar från VH
+              </div>
+              <p class="gb-post-date">Västerhaninge 2007-05-28 01:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove och Erna</h2>
+              <div class="gb-post-text">
+                Grattis Anna! <br />
+                Vi blev lite försenade i år. Men om tre veckor <br />
+                så är vi i Ormsjö. Och då ska vi ordna kalas <br />
+                med både grillat och tårta. Du får nöja dig med <br />
+                ett fyrfaldigt leve så länge. Hurra, Hurra, Hurra, <br />
+                Hurra. <br />
+                Hälsningar från Göteborg.
+              </div>
+              <p class="gb-post-date">2007-05-24 10:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Anna wahlberg och annsofi ingelsson</h2>
+              <div class="gb-post-text">
+                hejhej!!! idag fyller anna år..... :icon41: <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+                Mvh anna och annsofi :beerchug:
+              </div>
+              <p class="gb-post-date">2007-05-24 09:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell</a>
+              </h2>
+              <div class="gb-post-text">
+                Tur man har 4-hjulsdrift på bilen, tar sig fram fast det kan
+                vara besvärligt. Körde idag den 8:e maj för att se om jag fick
+                se någon björn, men ej någon björn i sikte. <br />
+                <br />
+                Däremot fick jag se hur bävern averkat en hel del kring olika
+                bäckar, bävern är helt otrolig på att flisa och fälla stora
+                björkar. Tycker att björken är ett hårt trädslag. <br />
+                <br />
+                Ha en forsatt trevlig vecka. <br />
+                <br />
+                Mvh: Kjell
+              </div>
+              <p class="gb-post-date">Ormsjö 2007-05-08 10:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                :yeah: Nu har våren anlänt på riktigt! :yeah: <br />
+                <br />
+                Det var nog ett tusental trastar som med sin skrapande stämma
+                hörs över hela byn.
+              </div>
+              <p class="gb-post-date">Ormsjö 2007-04-23 11:17</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                GLAD PÅSK PÅ ER ALL BESÖKARE! <br />
+                Från Kjell och Ormsjö IF Uven.
+              </div>
+              <p class="gb-post-date">2007-04-04 10:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                &quot;När man surfar runt , så hittar man även gamla Ormsjöbor
+                utsedda <br />
+                till Sveriges sexigaste och snyggaste manspersoner. Ja då hittar
+                <br />
+                vi meteorologen Rune Joelsson från SMHI Norrköping. <br />
+                Vore kul om han kunde komma till Ormsjö, och berätta vilka mått
+                <br />
+                och steg vi måste vidtaga för denna jords överlevnad. Kommer
+                ihåg hans far Ville som var timmerkörare. I ett omdömme om
+                kockans <br />
+                pannkakskokkonst så sa han &quot;&quot; kunne man få lös en bit
+                så sprätte <br />
+                den åt helvete&quot;&quot; jag vet vem den kockan var.&quot;
+              </div>
+              <p class="gb-post-date">2007-03-09 12:41</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                När man surfar runt, så träffar man på många gamla Ormsjöbor.
+                <br />
+                På Vilhelmina kommuns fotoarkiv så hittar jag Ormsjöns Siw
+                <br />
+                Malmqvist. Där finns det tio fotografier av Ragna Östman där hon
+                <br />
+                1964 blev Cocacolamästare på Nalen i Stockholm. Hon var vokalist
+                <br />
+                i Per Erik Ströms orkester med Sten Erik Eneröd. Om schlager-
+                <br />
+                festivalen ha funnits då. Så hade säkert Ragna varit bland dom
+                <br />
+                bästa. Om du ser detta så hoppas jag att det är bra med dig.
+                <br />
+                Hälsningar Ove <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2007-03-09 12:17</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Hej på er alla! <br />
+                <br />
+                Vill bara på detta vis meddela att elljusspåret är nysladdad och
+                bred, hoppas att NI utnyttjar tillfället att åka. Tycker själv
+                att det blev bra spår. :yeah: <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2007-02-16 10:44</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                En hälsning till alla på ALLA HJÄRTANS DAG!
+              </div>
+              <p class="gb-post-date">2007-02-14 11:18</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/18">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <span aria-current="page">19</span>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/20">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

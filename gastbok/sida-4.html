@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 4 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack Sonja för att du finns. Om det inte finns någon som skriver
+                på hem-<br />
+                sidan, så vet man ju inte om någon finns. Efter 12 veckor i
+                Ormsjö så<br />
+                vill jag också tacka alla Ormsjöbor för en fantastisk sommar med
+                trev-<br />
+                liga möten och minnen. Med stort vemod är det påtagbart att allt
+                fler hus blir tomma. Därför är det glädjande med alla som håller
+                byn öppen<br />
+                mot förbuskning och som underhåller och förskönar sina hus. Ett
+                stort <br />
+                tack även till alla som stöttar och arbetar för Ormsjödalens
+                affär och <br />
+                de som arbetar för byn i olika sammanhang. Hösten har även
+                kommit ikapp<br />
+                Göteborg, och det konstaterar jag med viss sorg. Vintern är
+                inget som<br />
+                jag numer längtar efter, och mina tankar är redan vid nästa år
+                och jag<br />
+                längtar redan till nästa vår. Önskar er ändå en fin fortsättning
+                på<br />
+                hösten och på återhörande
+              </div>
+              <p class="gb-post-date">Göteborg 2013-09-17 20:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Ganska ofta läser man i insändare uttrycket "Tack för att du
+                finns". Av någon anledning brukar jag tycka att det låter lite
+                fånigt, men efter 8 dygn i Östra Ormsjö (första älgjaktsveckan)
+                vill jag gärna utbrista: Tack för att ni finns, Ormsjödalens
+                ICA!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-09-14 21:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Upphittad Mobiltelefon vid Folkets Hus i Västra Ormsjö! Svart,
+                märke xxxxx med läderväska! Fallet är löst! Ägaren har fått
+                tillbaka sin Mobil.<br />
+                <br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2013-09-02 19:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Berättandet ligger i tiden. Om så bara någon enda lyssnar och
+                tar till sig har berättaren gjort en insats. En vacker dag för
+                denna enda lyssnare historien vidare.<br />
+                Ett gott exempel: Historien om n´Iljas Abels Anna, som sågs
+                sitta på en stubbe i skogen och smäcka i sig de paltar vänliga
+                människor skickat hem till hennes gubbe. Otaliga är de
+                tillfällen när någon i min familj känt sig manad att utbrista:
+                "Det va gôtt ä hannä. Ä hannä skull n´Iljas Abel å ha hadd"!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-08-23 20:35</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Nog är det tråkigt att inte dagens generation är intresserad av
+                gårdagens generationers berättelser, och att vårda dessa. Den
+                lilla <br />
+                stugan nere vid sjön är full av berättelser och historier om en
+                <br />
+                speciell tid, person och tidsanda. Du Sune är en duktig
+                berättare<br />
+                och nog skulle det väl gå ordna att fler berättelser och bilder
+                skulle komma nya generationer till del. Kan nog ibland tycka att
+                dagens gen-<br />
+                eration är både historielös och ointresserad.
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-08-23 20:12</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sune Edström</h2>
+              <div class="gb-post-text">
+                Vart har bilden på storfiskarens stuga nere vid sjön tagit vägen
+                som var inlagd här på hemsidan?I den stugan har det planerats
+                många tänkbara fiskeställen i sjön över en god 3,6:a (en sådan
+                med gul kork på )några vårby,både varma i medisinskt syfte och
+                rumstempererade för törsten,en och annan whisky mot förebyggande
+                förkylning var inte dumt det heller,förkyld blev man ju inte
+                ,och stark i benen av promenaderna upp till affärerna när
+                drickat va slut fick man.
+              </div>
+              <p class="gb-post-date">Oxelösund 2013-08-18 17:00</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjödalens Ek. förening</h2>
+              <div class="gb-post-text">
+                Ormsjödalens Ek. förening säljer på anbud<br />
+                1 st. Electrolux kylskåp 386 L<br />
+                1 st. Electrolux kylskåp 328 L<br />
+                1 st. Cylinda frysskåp 235 L<br />
+                Hundgårdssektioner 24 st. 120*180, 6 st. 120*160<br />
+                1 st. snickarbänk<br />
+                Virkeshög, olika dim. plank och reglar<br />
+                1 st. tramporgel<br />
+                1 st. tandemcykel<br />
+                1 st. dataskåp<br />
+                2 st. Sanyo TV inkl. boxer<br />
+                m.m.<br />
+                <br />
+                Anbud föreningen tillhanda senast den 23:e augusti 2013<br />
+                Fri prövningsrätt<br />
+                Anbud skickas till osten.frannlid@nara.ica.se<br />
+                eller <br />
+                Ormsjödalens Ica<br />
+                V.Ormsjö 70<br />
+                917 91 Dorotea
+              </div>
+              <p class="gb-post-date">2013-08-09 08:02</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Roland Edström</a>
+              </h2>
+              <div class="gb-post-text">
+                Är det någon frivillig som kan åta sig uppgiften att skanna av
+                foton och lägga in detta från 250-års jubileumet 1983,samt
+                skriva in <br />
+                vilka personer som finns på dessa kort.<br />
+                Detta kan kanske bli en egen menyrad på denna sida.<br />
+                kontakta mig på tel.0703263495
+              </div>
+              <p class="gb-post-date">Dorotea 2013-08-08 18:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Magnus igen</h2>
+              <div class="gb-post-text">
+                Hon gick skola i Ormsjö till Femman, sedan flyttade hon till
+                Robertsfors(frågade moder).<br />
+                Håller med dig Ove, att dom som känner henne vet nog, det
+                hindrar väl dock inte att en som kände henne kanske inte vet det
+                ändå? (därför utelämnade jag fadern då det kanske inte är så
+                kännt rent allmänt)<br />
+                <br />
+                Men om det är känsligt kan en moderator ta bort mitt förra
+                inlägg tack.
+              </div>
+              <p class="gb-post-date">2013-08-06 00:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Dom som kände Marianne vet också vem hennes förälrar<br />
+                var och är. Hon älskade också sin forna hemby och var <br />
+                för bara veckan innan och tittade till sin stuga och <br />
+                hälsade på släkten i Ormsjö. Frid över ditt minne <br />
+                Marianne.
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-08-05 15:09</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:knutlennartkarlsson@hotmail.com"
+                  >Lennart karlsson</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Mariann och jag gick skola samtidigt, hon gick i fyran och jag i
+                trean<br />
+                sedan flyttade hon från Ormsjö. Men vart vet jag inte.
+              </div>
+              <p class="gb-post-date">Avaträsk 2013-08-05 2013-08-05 09:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Magnus Karlsson</h2>
+              <div class="gb-post-text">
+                Beklagar också Mariannes allt för tidiga bortgång 🙁<br />
+                Hennes Mamma var iaf Sara Marie Burström, nu är jag ju för ung,
+                men hon gick nog inte skola i Ormsjö utan i Umeåtrakten (var det
+                Nordmaling kanske) då Sara Marie bodde där.
+              </div>
+              <p class="gb-post-date">Avaträsk 2013-08-04 21:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Budet om Marianne bortgång kom för tidigt och hastigt.Senast jag
+                träffade henne var I Umeå när jag gjorde en rep.månad.<br />
+                <br />
+                En fråga: Gick Marianne skola i V Ormsjö och vilka var hennes
+                föräldrar?<br />
+                <br />
+                Tacksam för ett svar. Ett fall för Ove Isaksson<br />
+                <br />
+                Sommarhälsningar<br />
+                <br />
+                Åke Johansson<br />
+                Sollentuna
+              </div>
+              <p class="gb-post-date">Sollentuna 2013-08-04 20:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Budet om Marianne Jakobssons(Burström)bortgång kom både hastigt
+                och<br />
+                oväntat. Kommer att sakna hennes alltid positiva omdömmen och
+                kommen-<br />
+                tarer här på hemsidan och Facebook. Sov i ro Marianne.
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-08-01 15:01</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin Mikaelsson</h2>
+              <div class="gb-post-text">
+                Så fin Er byatavla är!!<br />
+                <br />
+                Sommarhälsning till alla som jag känner!!
+              </div>
+              <p class="gb-post-date">Svanaby 2013-07-23 16:52</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Meddelande till Alla som har NET1 som operatör! Det är ju nu som
+                ALLA (nästan) har semester och då är datatrafiken som högst! Kan
+                rekommendera, att stänga av modemet (10-15 sek.) och starta om
+                detta. för att ev. få en annan IP.Adress, som kanske går bättre.
+                Tyvärr, så har NET1, meddelat, att Tåsjösändaren är mycket
+                överbelastad.<br />
+                <br />
+                Mvh: Kjell
+              </div>
+              <p class="gb-post-date">2013-06-28 17:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Granne</h2>
+              <div class="gb-post-text">
+                Trist att Ormsjöborna inte tog chansen gick samman och
+                förvärvade skolbyggnaden. Nu hamnar den i händerna på en
+                företagare som i flera byar äger hus som han låter förfalla.
+              </div>
+              <p class="gb-post-date">2013-06-28 06:25</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Apropå grävande journalistik, finns det någon som kan förklara
+                vad som<br />
+                händer efter allt grävande efter vägarna. Och kan det bli något
+                bra av det?
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-06-27 20:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Vi hälsar solstrålen Anja Wahlberg välkommen hem på sommarferier
+                i<br />
+                Ormsjö.
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-06-25 19:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Igår satt jag vid Onbäcksvikens strand, när jag får se en ren
+                som kommer simmande 30 meter utanför mig mot den andra stranden.
+                I dag <br />
+                så var jag på väg hem från Dorotea när en björnhona med två
+                ungar <br />
+                springer över vägen, efter 100 m fanns det en skogsväg som jag
+                följde 200 m och där kommer björnen. Hon blev säkert överraskad
+                och jagade <br />
+                upp sina ungar i en tall, jag kunde under några minuters tid på
+                10 m.<br />
+                håll betrakta dessa fina djur medans mamman bevakade oss på
+                avstånd.<br />
+                Undrar vad det blir i morgon?
+              </div>
+              <p class="gb-post-date">Vilda Ormsjö 2013-06-24 20:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove och Erna</h2>
+              <div class="gb-post-text">
+                Önskar alla en fin Midsommar. Och ser framemot att få avnjuta
+                alla<br />
+                delikatesser som Ormsjödalens ICA har erbjudit. Jordgubbarna har
+                redan<br />
+                provats(delikata). Saknar inget från den stora världen.
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-06-21 13:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.se">Rolle</a>
+              </h2>
+              <div class="gb-post-text">
+                Önskar alla Ormsjöbor en fin Midsommar
+              </div>
+              <p class="gb-post-date">H-sand 2013-06-21 06:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Vill passa på att önska er alla, en riktigt fin/solig
+                Midsommar-helg!
+              </div>
+              <p class="gb-post-date">2013-06-20 16:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjödalens Ica</h2>
+              <div class="gb-post-text">
+                Nu är de tekniska problemen i butiken åtgärdade, men
+                elektroniska tjäster som t.ex telefonkort, Harry Boy och lotto i
+                kassalinjen kan fortfarnde gå lite trögt.<br />
+                I pantmaskinen har ett kretskort brunnit upp och det går inte
+                att få tag på reservdelar eftersom den typ av maskin som vi har
+                försvinner från marknaden. Vi söker efter en lösning men har
+                ännu inte hitta något bra alternativ.<br />
+                Passar på att önska en trevlig midsommar till alla.<br />
+                <br />
+                Helén
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-06-19 08:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjödalens Ica</h2>
+              <div class="gb-post-text">
+                Kära kunder !<br />
+                Tyvärr så fortsätter de tekniska problemen i våran butik, de kan
+                fortfarande bli tillfälliga stopp i kassalinjen och vi kan ännu
+                inte utföra några beställningar på ett bra sätt.<br />
+                Vi försöker att gör allt vi kan för att hjälpa dig som kund på
+                ett bra sätt, men det tar tyvärr längre tid än normalt.<br />
+                De är många tekniker inblandade i problemet men ingen har ännu
+                lyckas klura ut vad problemet beror på.<br />
+                Men vi får väl ha tålamod några dagar till och hoppas att det
+                löser sig. <br />
+                <br />
+                Ormsjödalens Ica<br />
+                e.u<br />
+                Helen Östman
+              </div>
+              <p class="gb-post-date">Västra Ormsjö 2013-06-14 17:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Helén Östman</h2>
+              <div class="gb-post-text">
+                Till alla våra kunder<br />
+                Just nu har vi väldigt stora problem med våran tekniska
+                utrustning på Ormsjödalens ICA. Vilket innebär att det kan bli
+                tillfälliga stopp i kassalinjen och att vi ej kan göra
+                beställnigar på ett tillfredställande sätt, så vi ber om
+                överseende med att det kanske fattas varor i butiken. <br />
+                Tekniker jobbar för fullt med att lösa problemen, men vi vet ej
+                när det blir klart men förhoppningsvis innan onsdagskväll.
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-06-09 16:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Skickar dom hjärtligaste gratulationer till Andre Wahlberg som
+                gått ut<br />
+                skolan med jättefina betyg och nu befinner sig på skolresa i
+                Spanien.<br />
+                Bra jobbat och kämpat Andre!
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-06-09 07:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Inga Högberg</h2>
+              <div class="gb-post-text">
+                Å förlåt! Eivor o Erik Jonsson heter dom ju. Ursäkta!
+              </div>
+              <p class="gb-post-date">2013-05-25 18:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Inga Högberg</h2>
+              <div class="gb-post-text">
+                Idag besökte jag tillsammans med mina barn och ett barnbarn
+                V.Ormsjö för första gången. Har mina rötter där eftersom min
+                morfar Jonas Persson Sjöberg med familj kommer därifrån. Hälsade
+                på Eivor o Erik Persson som hade mycket intressant att berätta.
+                Ett stort Tack och Kram till Eivor o Erik för denna berikande
+                dag som gett oss så mycken information. Tack även för Er
+                gästfrihet/ Inga med familj
+              </div>
+              <p class="gb-post-date">Strömsund 2013-05-25 17:30</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Det vore också hedervärt om Elof och Gustav och övriga anonyma
+                höll sig <br />
+                till fakta. Skolan har drivits enligt det avtal som
+                överenskommits tills<br />
+                utgången av 2013. Ekonomiskt och personellt så krävs det stora
+                insatser<br />
+                för fortsatt drift, i dagsläget har jag svårt att se att dom
+                förutsätt-<br />
+                ningarna finnes. För 60 år sedan var vårat Folkets Hus
+                konkursmässigt,<br />
+                och med förenade krafter så klarade byn upp det då. I dagsläget
+                så råder<br />
+                helt andra förutsättningar, och jag skulle glädjas om mina
+                aningar kom<br />
+                på skam.
+              </div>
+              <p class="gb-post-date">2013-05-21 16:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Elof</h2>
+              <div class="gb-post-text">
+                Visst vore det väl hedervärt om Ormsjöborna köpte skolan och
+                utvecklade verksamheten där, istället för att låta övriga
+                kommunbor stå för kostnader och ormsjö ek för. tar hand om
+                intäkter. På de villkoren skulle faktiskt många vara
+                intresserade. Jag hoppas bara att Ni agerar så att Ni slipper
+                bärplockar gäster för de tillför inget positivt till bygden
+              </div>
+              <p class="gb-post-date">Dorotea 2013-05-20 19:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Helt riktigt, nu är det viktigare än någonsin att hålla ihop och
+                sträva <br />
+                till gemensamma mål. Därför är det då viktigt att informationen
+                och det<br />
+                underlag som sen byborna skall fatta beslut om blir korrekt
+                återgivet i<br />
+                debatten innan.
+              </div>
+              <p class="gb-post-date">2013-05-19 09:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:larsove_karlsson@hotmail.com">LarsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                Det är inte mer folk i byarna och i hela kommunen än att man bör
+                nog hålla ihop och dra åt lika håll för att få olika saker att
+                fungera och inte kasta skit på varandra.Alla som flyttat från
+                orten har säkert hjärtat kvar i bygden och många hjälper säkert
+                till när de kommer hem tex på sommaren om bara det organiseras
+                tex några arbetsdagar för något <br />
+                ändamål.Rätta mig om jag har fel
+              </div>
+              <p class="gb-post-date">Dorotea 2013-05-17 21:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Att vara stolt är inte detsamma som att förhäva sig. Tiden kan
+                nog även<br />
+                komma ikapp Ormsjöborna. Kreative "Gustav" är välkommmen att
+                starta och <br />
+                leda utvecklingsarbetet med skolan. Och med tanke på dom stora
+                intäkter-<br />
+                na så finns det säkert hugade intressenter. Den välinformerade
+                "Gustav" <br />
+                kan säkert också berätta om vad kommuen har satsat för pengar
+                och vad <br />
+                driften av skolan har kostat. Slutligen så har jag en sista
+                hälsning <br />
+                till "Gustav". I Ormsjö så vill vi gärna veta vem vi pratar med.
+              </div>
+              <p class="gb-post-date">Snart Ormsjö 2013-05-15 10:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Gustav</h2>
+              <div class="gb-post-text">
+                Visst är det märkligt att de i övrigt så stolta Ormsjöborna inte
+                är beredda att överta den sk "skolan" och utveckla denna
+                verksamhet.<br />
+                Som det nu varit i många många år har kommunen stått för
+                kostnaderna och Ormsjö dalens ek förening tagit hand om
+                intäkterna
+              </div>
+              <p class="gb-post-date">Dorotea 2013-05-14 18:02</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:larsove_karlsson@hotmail.com">LarsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                Ett Grattis till kolegan Bertil Persson som blivit statsanstäld
+                och tänker investera pensions pengarna i Ormsjö ,hoppas du får
+                många friska år att göra det du tycker är roligt,och att du
+                fördelar mer tid i ormsjö än Vilhelmina får vi hoppas
+              </div>
+              <p class="gb-post-date">Dorotea 2013-05-08 19:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej på dig Åke. Vad kul att se att någon vill skriva lite
+                engagerande här.<br />
+                Efter senaste tidens frågor, så hänvisar jag dig till mina
+                inlägg om kapellet i Forum.<br />
+                De datum som finns kvar, med mycket fakta som du efterlyser, är
+                17/1<br />
+                -06, 16/2 -06 och 16/4 -10.<br />
+                OM någon vill fortsätta, så träffas vi kanske i Forum.<br />
+                Ha det bra Åke och tack för att du försöker väcka frågan igen.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-05-06 21:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                När det gäller skolan blir man förvånad att bl.a taket inte är
+                åtgärdat tidigare och övriga reperationer. Som sagt vad kommunen
+                ska inte äga fastigheter för politikerna är mycket odugliga att
+                förstå att en fastighet måste underhållas.<br />
+                <br />
+                Hur går det med kapellet. Håller den på att "rasa" ihop? Taket
+                behöver lagas. Vilka är de ansvariga? <br />
+                <br />
+                jag antar att Bengt P har kunskaper om dess frågor.
+              </div>
+              <p class="gb-post-date">Sollentuna 2013-05-06 19:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:Lillemor.Hemmingsson@hotmail.com">Lille-Mor</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej, jag skulle vilja ge Kjell Wahlberg en eloge för hans vackra
+                bilder i Fotogalleriet. Särskilt Akvilejan, den är fantastisk
+                vacker.
+              </div>
+              <p class="gb-post-date">Almunge 2013-05-06 19:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Kan bara skriva &amp; meddela, att jag ÄLSKAR mitt barnbarn så
+                jättemycket. Nicole är Så fin. lilla ♥ mitt. Ä lika snäll än
+                idag! Inget gnäll, förutom när hon är hungrig!
+              </div>
+              <p class="gb-post-date">2013-04-30 19:00</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Är nog benägen att hålla med Kjell i sakfrågan. Och Roland har
+                ju redan <br />
+                startat en debatt om skolan på Ormsjö Forum.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-29 16:44</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Jag menar att ett FORUM är till för att diskuteras i. Där
+                ställer man frågor och att man kan svara på inläggen.<br />
+                Detta är väl till, för att en Gästbok skall se snygg ut?
+              </div>
+              <p class="gb-post-date">2013-04-29 05:21</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Roland Edström</a>
+              </h2>
+              <div class="gb-post-text">
+                Så du menar Kjell att födslar,dödslar,vad som hände<br />
+                förr,vem som hälsat på,väder och vind i byn<br />
+                och på andra orter i landet m.m.m.det är ok.<br />
+                Men byns skola som kanske står och faller med affärens<br />
+                existens inte ska skrivas om på denna sida,det hänvisar <br />
+                du till forumet<br />
+                Tala om för mig vad man kan skriva om då på denna sida
+              </div>
+              <p class="gb-post-date">Dorotea 2013-04-28 19:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Vill påminna att: Det finns ett FORUM att diskutera i! En
+                Gästbok, är en Gästbok! Det ser inte bra ut att diskutera i
+                Gästboken, så därför rekommenderar jag FORUMET! Hoppas Ni
+                förstår varför!<br />
+                MVH// Kjell
+              </div>
+              <p class="gb-post-date">Ormsjö 2013-04-27 19:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Bäste Roland Edström, jag äger inte frågan. Men har när jag
+                blivit till-<br />
+                frågad gett min åsikt på denna sida och vid möte med
+                Ormsjöborna. Har<br />
+                inte annat att tillfoga än en förhoppning om nu skolan skulle gå
+                till<br />
+                försäljning, att man får mer än dom 500 kr som bjöds vid det
+                förra till-<br />
+                fället.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-26 10:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin</h2>
+              <div class="gb-post-text">
+                Jag kan med den erfarenhet vi har i Svanaby säga att det inte är
+                några problem med bärplockarna, snarare tvärtom. MEN med den som
+                tar hit dom är det däremot problem och ska den personen dessutom
+                äga själva skolan så lär det inte bli så himla kul.....
+              </div>
+              <p class="gb-post-date">Svanaby 2013-04-26 10:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Roland Edström</a>
+              </h2>
+              <div class="gb-post-text">
+                Vad tycker du Ove I. och övriga bybor, skolan till försäljning
+                eller inte. Själv kanske jag ändrar ståndpunkt i denna fråga,
+                visst skulle det vara trevligt med en massa bärplockare i byn
+                och runt skolan? <br />
+                Det rör sig ju bara om perioden, juli-sept.
+              </div>
+              <p class="gb-post-date">Dorotea 2013-04-24 20:10</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Har ni läst och följt med i debatten om Ormsjö skola?<br />
+                Debatten pågår för fullt på VK:s sida under Dorotea kommun.<br />
+                Tydligen ville majoriteten i kommunfullmäktige sälja skola till
+                ett företag i bärbranschen, men efter oppositionens protester
+                återremitterades ärendet till nästa KF.<br />
+                Det vore väl synd om byn skulle gå miste om den enda möjligheten
+                till att erbjuda boende för gäster som kommer till bygden.<br />
+                Dessa gäster, jaktgäster m fl, handlar förmodligen en hel del
+                även på ICA i byn, vilket gynnar hela bygden. Visserligen kanske
+                även bärplockarna handlar, men under en kortare tidsperiod.<br />
+                Vi får hoppas att det blir en bra lösning för byn, detta med
+                skolan
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-04-23 20:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Nu har våren anlänt: Såg 2 Starar och 4 sädesärlor. Termometern
+                visar +4° och stigande, bara morgon ännu.
+              </div>
+              <p class="gb-post-date">Voermese 2013-04-21 07:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.se">Roland Nordin</a>
+              </h2>
+              <div class="gb-post-text">
+                Får Gratta Kjell W till att blivit farfar!!! Enligt utsago!<br />
+                häls<br />
+                `nrolle
+              </div>
+              <p class="gb-post-date">Härnösand 2013-04-16 19:21</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/3">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <span aria-current="page">4</span>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/5">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

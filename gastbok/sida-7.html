@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 7 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Tack Ove<br />
+                ...för din fina beskrivning av den vackra dagen samt den fina
+                dikten skriven av din morbror. Har läst den flera gånger nu och
+                kunde för mitt inre se det Ni såg på kvällen och Er morbror såg
+                för 80 år sen.<br />
+                <br />
+                Hoppas att Ni får fler lika fina dagar för det är Ni alla värda
+                och hoppas även att vi framöver får ta del av fler av Johans
+                dikter.<br />
+                <br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">2012-07-30 19:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Har idag upplevt denna sommars finaste dag och afton. Har
+                tillsammans med min bror Lars-Erik och Karl-Gunnar suttit på
+                bryggan och filisofer-<br />
+                at och beundrat en fantasisk solnedgång. Och vill här bjuda alla
+                läs-<br />
+                are på en dikt som min morbror Johan Westergren skrev 1933, tre
+                år före<br />
+                att han drunknade i den tragiska flottningsolyckan 1936.<br />
+                <br />
+                ETT UTAV DET VACKRASTE JAG VET<br />
+                Jag står en vacker sommarkväll, försjunken uti drömmar<br />
+                då allt som andas, som har liv av livslust mot mig strömmar.<br />
+                <br />
+                Jag står invid en liten insjös sagomspunna vatten,<br />
+                som efter drömfylld dag, sig lagt till ro för natten.<br />
+                <br />
+                Jag höjer blicken bort mot horisontens rand,<br />
+                som midnattsolen sirligt satt i brand.<br />
+                <br />
+                Jag vill sjunka, helt medveten om min enkelhet,<br />
+                när tanken blottar all min skröplighet.<br />
+                <br />
+                Men jag står fängslad inför all den härlighet.<br />
+                Jag slits mellan dröm och verklighet.<br />
+                <br />
+                Det minnet är det vackraste jag vet.<br />
+                <br />
+                Ps. Efter rivning av det gamla huset på gården i<br />
+                början på 1980-talet så hittades en anteckningsbok<br />
+                med dikter skrivet med anilinpenna av Johan Westergren<br />
+                bl.a om Sibyllabesöket, och kampen om flottningen i<br />
+                Västvattenbäcken och kampen för nykterheten.Ds
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-07-29 20:49</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Söndag den 29/7 2012: Dagen började med rådis över byn, senare
+                på förmiddagen så började solen så smått visa sig. Har nog varit
+                den finsate dagen på hela denna sommar hitintills, just nu kl.
+                18.49 är det fortfarande +20°C i skuggan.<br />
+                Verkar som att sommaren är framskjuten 3 veckor.<br />
+                Önskar alla en fortsatt fin kväll!
+              </div>
+              <p class="gb-post-date">2012-07-29 16:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Bengt: Vad rätt du tänkt och i kärlek vill...var det nån som
+                myntade en gång. <br />
+                Även om det varit tyst fråm mig länge nu och det känns som
+                evigheter sen jag var uppe i byn...så fattas jag Dig icke.<br />
+                Sommarhälsningar till alla och vi ses då myrbära ha mogne...å dä
+                bli väl int förn i mitten på näste mårne<br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">2012-07-29 07:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej alla läsare.<br />
+                Tyvärr har det blivit alltför tyst på denna sida med såväl
+                gästboken som forumet. Jag vet inte vad det beror på, men
+                intresset för att läsa vet jag finns bland många. Det vittnar
+                många "hemvändare" om under semester och sommartiderna.<br />
+                Men varför skriver vi inte här? Ingen läsare eller skrivare
+                skall undvika att skriva sina små och stora tankar här.<br />
+                Tänk vad roligt det är för oss i närheten, bofasta i Ormsjö och
+                utflyttade ormsjöbor, att få en liten hälsning från när och
+                fjärran. Det allra minsta livstecken här, kan knyta några
+                kontakter med barn-och ungdomskamrater, tillfälliga eller
+                varaktiga.<br />
+                Själv har jag några gånger fått kontakter med ungdomar från
+                Ormsjö, men från en svunnen tid förståss.<br />
+                Alltid intresserar det många, att få bara ett livstecken från
+                oss alla, veta vart man tagit vägen, nyheter om personerna och
+                bara visa att vi finns och håller ihop.<br />
+                <br />
+                Kom igen alla tidigare skrivare, läsare och ta ett djupt
+                andetag.<br />
+                Hör av er.<br />
+                Det är alltid roligt att få höra från Ove, Roland, Åke, Kjell m
+                fl, små som stora brev.<br />
+                <br />
+                Tyvärr uppdagas det när det är för sent med en kontakt, "jag
+                hade ju tänkt ringa (skriva) men...........<br />
+                Vi är i de åldrarna att vi bör ta vara på oss själva och andra
+                genom bara en liten hälsning, som kan betyda så mycket.<br />
+                <br />
+                Alla saknas någon gång.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-07-27 18:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Tack Ormsjöbor för en trevlig och minnesrik Ormsjödag. Tack alla
+                ni som<br />
+                som oförtrutet och oegenyttigt varje år ställer upp för bygden
+                och för<br />
+                oss hemvändare. Tack alla ni som bara med er närvaro förgyller
+                denna dag. Likt kopparens patina så blir ni vackrare för varje
+                år, trots en och annan liten skavank. Men sådant är ju livet och
+                så måste det nog va.<br />
+                Trots detta så kan man inte ta miste på den värme som möter oss
+                hemvänd-<br />
+                are som bara det är resan värt. <br />
+                <br />
+                För att kunna vidmakthålla denna fina tradition med Ormsjödag så
+                måste <br />
+                vi bli fler som som ställer upp och hjälper till. Anmäler mig
+                här och nu. Kunde 96-årige Elis planera för att meta lite
+                stenbit för att sätta<br />
+                in den i sin damm och fiska upp den som 97-åring, ja då ska vi
+                väl klara av några Ormsjödagar till. Återkommer under sommaren
+                med fler <br />
+                minnen från Elis.
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-07-11 17:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                <a href="http://www.dns-ok.us">http://www.dns-ok.us</a><br />
+                Sidan är borttagen, var en test-sida innan larmet om att
+                DNS-servrarna var osäkra.
+              </div>
+              <p class="gb-post-date">2012-07-07 08:33</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Alla har väl märkt, att det dyker upp konstiga inlägg på sidan,
+                lite då och då. Det ser ut som att det är en dator, som försöker
+                översätta till Svenska och sedan spamma hemsidor. VIKTIGT:
+                Ignorera dom blåa länkarna och E-Mail som finns, dom kan leda
+                omdirigera din dator till sidor som kan smitta datorn med VIRUS!
+                Vet att WebMaster, tar bort dessa konstigheter så fort han kan.
+                Så än en gång, IGNORERA och var inte nyfiken på vart länkarna
+                leder. Trevlig Helg!!!!
+              </div>
+              <p class="gb-post-date">2012-07-06 15:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Ormsjö IF Uven</a>
+              </h2>
+              <div class="gb-post-text">
+                Ni hemmvändande bybor, passa på att stämma träff på Ormsjö FH,
+                Fredag 13/7 kl.21-01 då spelar vi upp till dans för er.<br />
+                Stöd oss så att vi kan hålla FH vid liv ytterligare i några
+                år.<br />
+                Vår förhoppning är att detta skall vara ett återkommande
+                evenemang även år 2013.<br />
+                <br />
+                Välkommen till en danskväll med dansbandet JIVE!
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-07-03 19:03</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Bulldegen</h2>
+              <div class="gb-post-text">
+                Eivor Jonsson <br />
+                0942-20052
+              </div>
+              <p class="gb-post-date">Svappavara 2012-06-29 18:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Marie Hedberg</h2>
+              <div class="gb-post-text">
+                Är det någon som vet om det är möjligt att hyra bagarstugan vid
+                Folkets hus och vem man i så fall ska kontakta?
+              </div>
+              <p class="gb-post-date">2012-06-27 22:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson m.fam.</h2>
+              <div class="gb-post-text">
+                Ormsjön visar idag midsommaraftonen sig från sin allra bästa
+                sida. Solen<br />
+                flödar från en molnfri himmel och sjöns yta krusas lätt av en
+                sydlig vind. Gräsmattorna är nyklippta, björkarna ska huggas och
+                stången slall<br />
+                kläs. Sedan kan festen börja.<br />
+                ÖNSKAR ALLA ORMSJÖBOR EN TREVLIG MIDSOMMAR
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-06-22 08:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Önskar er ALLA, en riktigt fin MIDSOMMAR!
+              </div>
+              <p class="gb-post-date">2012-06-21 16:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:svben.isakssonsuravision.se">Sven Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                GLAD MIDSOMMAR alla i Västra och östra ormsjö.<br />
+                <br />
+                Följer Er hemsida med glädje.<br />
+                <br />
+                Hälsningar<br />
+                Sven isaksson med familj😘<br />
+                i Surahammar
+              </div>
+              <p class="gb-post-date">2012-06-21 14:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ingrid o. Roland</h2>
+              <div class="gb-post-text">
+                Ja nu var det länge sen vi gjorde något på denna fina sida om
+                Ormsjös vardag och aktiviteter.<br />
+                <br />
+                Vi var ju där ca. 10 dagar i månadsskiftetr maj-juni, med mycket
+                olika och trevligt innehåll.<br />
+                Förutom det vardagliga och återkommande sysslorna som
+                vårstädning, gräsklippning brödbak och potatissättning, så
+                firade vi en pigg 80-årig Ulf Sjögren, på Folkets Hus, samt byns
+                äldsta man (tror jag) Olle Hedberg, som blev 90 år, även han är
+                pigg för sin ålder, mycket trevliga händelser, under vår
+                vistelse. <br />
+                Vi hade också nöjet att få med oss Olle och Annie på en fin
+                utflykt till "Ornbäckskojan" med fika och prat om gamla tider,
+                när Olle och Pappa Helge var där med sina hästar på 50-talet.<br />
+                <br />
+                På nationaldagen besökte vi Dorotea och MB för att lyssna på den
+                jattefina varierade underhållning som dom ordnat, varvat med
+                olika tal osv. Roligt att vår och byns "allt i allo" Lars Erik
+                var med oss. <br />
+                <br />
+                Ja även denna gång en lyckad och innehållsrik vistelse i
+                barndomshemmet, bara ett fel, att tiden går alldeles för fort.
+                Men det sägs ju att det är då man har roligt...<br />
+                <br />
+                Vill också tacka butikens personal för deras hjälp, och fina
+                service, varje gång vi är där, och det blir nästan dagligen.<br />
+                <br />
+                Vi önskar en GLAD MIDSOMMAR, och en skön forts. på sommaren,
+                till alla Ormsjöbor. Vi ses snart igen.
+              </div>
+              <p class="gb-post-date">M-sel 2012-06-19 16:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Nu märks att det blivit varmare. Just nu är det gott om knott,
+                blir aldeles svart kring en. Eller åska/regn på G? Knott = inget
+                kul.🙁
+              </div>
+              <p class="gb-post-date">2012-06-17 13:17</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Verklighetn!<br />
+                <br />
+                ömson sol, ömson vatten. Vatten i form av eller regn eller
+                bådadela. Det är alltså sommar igen. Svensk sommar. Det är 55 år
+                jag slutade folkskolan Östra Ormsjö den 8 juli. Sedan blev det
+                real, kadettskola mm. Men de är en annan sak. Nu är det sommar.
+                Med allt vad det betyder. Känslor, minnen, myggbett,
+                förälskelser, logdans, erbete, resor, solande, paraplyer,
+                förväntan, väntan. För somliga väntan på till exempel att någon
+                vän kom på besök. Men, på gögre plan, väntan på UPPLEVELSER OCH
+                ÄVENTYR.<br />
+                <br />
+                Se bara tidningarnas annonssidor. Upplevelser,
+                äventyrsminnegolf, kärlekskryssning mm. Överallt serveras vi
+                äventyret. Klappat och klart. har vi förlorat förmågan att hitta
+                på och skapa själva? Om vädret håller oss inne finns det
+                spänningshöjande äventyrsspel till datorn "Pang, pang, pang, du
+                är död" Oj, nu halkade visst verkligheten in påå ett bananskal.
+                I TV-soffan ser vi hur bilar, byggnader sprängs i bitar av
+                fanatiska män med ryggsäck eller ett bälte innehållande
+                sprängdeg och på fingrarna.<br />
+                <br />
+                Verkligheten överträffar, som ofta dikten. Det som händer runt
+                om oss gör all vår längtan efter konstgjorda äventyr helt
+                överflödig. Är våra äventyrspicnickar i själva verket en flygt
+                från undan verkligheten, samtidigt som de blir en spegel av
+                den???<br />
+                <br />
+                När jag var liten i Östra ormsjö för ett antal år tillbaka och
+                det är förstås rysligt länge sedan, flydde vi undan till
+                träkojan. Med sig hade man saft och en bullar. Men, som sagt det
+                är länge sedan att jag inte är riktigt säker på att det nånsin
+                varit så. minnet blir nämligen , så småningom sämre med tiden
+                OJ, oj, oj!<br />
+                <br />
+                Varför ser man inga ungar som spelar fotboll på alla grusplaner
+                runt alla kvarter?? Grusplanen håller på att växa igen och snart
+                är det en gräsplan om inte fritidskontoret varit på plats och
+                åtgärdat planen. Vad gör ungarna då? Jo, de sitter hemma och
+                dricker coca-cola och spelar på datorn. Föräldrarna har då
+                kontroll på sina.<br />
+                <br />
+                Under min ungdom spelade vi nästan alla kvällar grusplanen. Vi
+                saknade gräs men det gick ändå. Vi tränade och pojkserien vanns
+                alla år. Nu vilar gräsplanen och det är väl inte så många som är
+                där och spelar på kvällarna. Var finns ungarna? kanske det finns
+                inga eftersom befolkningen har minskat. Tiden har sin
+                utveckling.<br />
+                <br />
+                <br />
+                Glada sommarhälsningar<br />
+                <br />
+                Åke Johansson<br />
+                <br />
+                Gärna fler som skriver ner sina tankar!
+              </div>
+              <p class="gb-post-date">Sollentuna 2012-06-06 20:52</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Vill passa på att önska er alla, en riktigt fin 6:e juni.
+                Sveriges Nationaldag. 😉
+              </div>
+              <p class="gb-post-date">2012-06-05 14:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Var på förmiddagen upp till Petters bovall´n. Regn/snöblandat
+                där uppe. Snön hade tinat bort men det var mycket vatten i
+                bäckarna. Västvatten &amp; Stutvattenbäcken har sedan igår ökat
+                med cirka en meter. Så nu, kommer vattnet från Blaijkfjället
+                också!
+              </div>
+              <p class="gb-post-date">2012-06-03 15:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Hade idag, tänkt klippa gräset. Men det blåser och regnar, så
+                det får bli en kojdag istället. 2:a juni och det känns som om
+                det vore höst och älgjakt! Blåser rejält ibland, soptunnan låg
+                med sitt innehåll, 10 meter från sin plats. Tur att man får vara
+                inne i värmen, jordvärmen är toppen, behöver ej springa och göra
+                upp eld, stup i kvarten. Önskar alla en bra helg.
+              </div>
+              <p class="gb-post-date">2012-06-02 10:49</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Sista Maj idag och det regnar, haglar och snöar! Bara +4,6° C
+                just nu. När kommer värmen?<br />
+                1:a Juni och det snöade rejält ett tag. Blev vitt på marken,
+                huvva!
+              </div>
+              <p class="gb-post-date">2012-05-31 17:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Ett litet INFO: Om man nu skulle införskaffa en DVD-skiva och
+                spara det man skrivit och är rädd om, i tex. Word, så ryms det 1
+                835 008 A4-sidor på en DVD-skiva, blir (91,750,4 kg). Inte så
+                illa, (eller hur)? En DVD-skiva som förvaras mörkt och kyligt,
+                håller informationen i ca: 10 år.
+              </div>
+              <p class="gb-post-date">2012-05-30 17:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt...nu var det ett tag sen sist jag skrev här.<br />
+                <br />
+                Först och främst vill jag denna dag hylla Ulf Sjögren på hans
+                80-årsdag.<br />
+                Helt fantastiskt att vara så ung och vigör i den höga åldern.
+                Jag gissar att bakom detta ligger år av renlevnad ett idogt
+                arbete samt på äldre dar ett flitigt dansande. <br />
+                Hissade flaggan och utbringar ett fyrfallt hurra för Dig idag
+                och ser fram emot festen och dansen Lillemor ordnar ikväll på
+                Folkets hus.<br />
+                Heder till er båda för er idoga och glädjespridande arbete i och
+                för byn och föreningslivet till stor glädje för alla bybor och
+                återvändare.<br />
+                <br />
+                <br />
+                Idag har vi satt potatisen nere på sjöbacken...tidigaste
+                någonsin vad jag kan minnas ialla fall. Olle H såg fundersam ut
+                efter att jag plöjt upp deras land, om man verkligen kan sätta
+                pären så tidigt, jorden är ju så kall och det har ju inte varit
+                nån värme att tala senaste tiden. Nu tror jag ju inte att det
+                har så stor betydelse, de kommer förhoppningsvis inte upp iaf
+                förrän efter järnnätterna...hoppas jag. Men att vi var tidigt
+                ute påminde oss vår herre för, han skickade in en liten
+                hagelskur just då vi lagt ut alla pärer i fårorna. Så då fick
+                man vara med och se vita hagelkorn nere bland den fina
+                sättpotatisen. Ser med spänning fram emot vad det kan bli för
+                skörd detta år. men om man skall tro svåger Roland och gammal
+                sägen så borde skörden bli riklig eftersom... "april våt och maj
+                kall fyller bondens lada all".<br />
+                <br />
+                Roligt att se att nye webmastern är aktiv och synlig på denna
+                trevliga sida...även om det tycks finnas vissa problem...hoppas
+                själv slippa.<br />
+                Simskolan minns man med vånda och man kan ju ställa sig frågan
+                hur man överhuvudtaget tänkte då man ordnade simskolan första
+                veckan efter skolavsutningen. Minns själv alla gånger då vi satt
+                framför en brasa och övade torrsim borta vid badplatsen. Inte
+                underligt att man inte lärde sig att simmma...fick dock den
+                chansen och tog den då jag gjorde lumpen uppe i Boden 1968-69.
+                Kan föresten berätta att på den tiden hade Ulf Sjögren bageri i
+                Boden och jag gick ofta dit och fikade.<br />
+                <br />
+                Till dig Ove och alla andra som vill se gukkuskon så kan jag
+                berätta att Björn Forsgren erbjöd oss en guidad tur till några
+                ställen på Månsberget som han kände till. Kontakta honom och jag
+                hoppas att han står fast vid sitt ord även till er andra. En
+                annan som vet är Olle H, men än har jag inte lyckats att lirka
+                ur honom mer än att det finns ett flertal ställen längs med
+                Ormbäcken.<br />
+                <br />
+                Avslutar detta inlägg här med ett stort grattis i förskott till
+                den blivande 90-åringen i byn...och jag kommer att låta flaggan
+                hänga uppe tom lördagen för då uppnår Olle Hedberg denna
+                aktningsvärda ålder. <br />
+                Där ser man ännu ett bevis på att hårt arbete och renlevnad är
+                en säker väg till ett långt liv.<br />
+                <br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">Just nu vackra Ormsjö 2012-05-30 14:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej Bengt,<br />
+                Jag fick ditt e-post, vi kan har fortsatt kontakt över e-post.
+              </div>
+              <p class="gb-post-date">2012-05-29 07:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej<br />
+                Jo jag fick det, men jag skall väl inte behöva göra denna
+                procedur så fort jag skall läsa gästboken.<br />
+                <br />
+                Tidigare fanns inte detta problem, alla inslag kom upp och
+                BEHÖLLS på sin plats för alltid.<br />
+                Nu efter att något programmerats om, så har problemet
+                uppstått.<br />
+                I bland visas inte det senaste inlägget vid öppnandet, men det
+                finns ju där bevisligen, eftersom det kommer fram när man
+                trycker på "Posta inlägget", men senare vid nästa gång så är det
+                borta igen.<br />
+                Vid 2 försök denna morgon, så kommer KW:s senaste inlägg daterat
+                18/5 upp som sista.<br />
+                När jag senare trycker posta inlägget, så kommer Oves och Åkes
+                fram liksom mitt senaste samt Webbmasters, vid nystart igen, så
+                är det KW:s den 18/5 som visas som sista.<br />
+                Var finns de "gömda" under tiden?
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-05-29 07:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Något isflak kommer jag inte ihåg, men nog var vattnet iskallt.
+                Däremot<br />
+                så hade vi simskolan nedanför Sjöströms en sommar. Och vi hade
+                en sim-<br />
+                lärare som var världsmästare i militär femkamp. När vi barn
+                kämpade med att simma 50 meter på ytan så simmade han sträckan
+                under ytan. Han var<br />
+                länge min idol men någon Weissmuller blev jag inte trots mina
+                leopard-<br />
+                mönstrade badbyxor.
+              </div>
+              <p class="gb-post-date">snart Ormsjö 2012-05-28 20:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Att minnas!<br />
+                <br />
+                I början av eller fram till mitten av 50-talet skulle vi
+                ungdommar efter skolavslutning gå på simskola vid nuvarande
+                badplats. Sjön var reglerad. Jag och några andra från Elmars
+                cyklade till badplatsen. Det blåste och var kyligt väder. <br />
+                <br />
+                När vi kom fram var det en som hade sett ett isflak ute i sjön.
+                Det blev ingen undervisning denna sommar. Hur sommaren var sedan
+                har jag inget minne av. Någon simskola blev det inte mer denna
+                sommar vad jag kom ihåg. <br />
+                <br />
+                <br />
+                Kan tänka mig Ove I och Bengt P eller någon annan har något
+                minne från denna tid.
+              </div>
+              <p class="gb-post-date">Sollentuna 2012-05-28 20:03</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Beundrar alltid guckuskobilden på hemsidan. För 55 år sedan så
+                var jag i<br />
+                skogsplantering åt SCA på Rönnberget söder om bron vid bäckarna.
+                Vi bodde<br />
+                i en koja vid vikmovägen och rodde över storraningen sedan gick
+                vi upp<br />
+                efter västra rågången, och i höjd med där bl.a. mormor hade sin
+                fäbod så fanns det stora mängder guckusko. Skulle bli väldigt
+                lycklig att <br />
+                än en gång få se vilt växande guckusko. Finns det möjligen någon
+                som<br />
+                skulle kunna bli min guide.(mormors fäbod skulle sen bli Maria
+                Perssons<br />
+                första hus på Sjulmyran i Knaften och finns kvar än i denna dag)
+              </div>
+              <p class="gb-post-date">snart Ormsjö 2012-05-28 19:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Bengt,<br />
+                Jag har redan skickat ett e-post till dig med föreslagna
+                åtgärder för ditt problem, då det felet ligger i din dator och
+                inte i gästboken. Fick du inte mitt e-post? Jag skrev också
+                samma åtgärder här i gästboken, så om du kan se det inlägget så
+                finns det på föregående sida.<br />
+                <br />
+                Ove,<br />
+                felet som uppstod den 26 maj är åtgärdat, tyvärr glömde jag
+                svara på ditt meddelande då det var fler som hade rapporterat om
+                samma fel.
+              </div>
+              <p class="gb-post-date">2012-05-28 18:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Har skrivit och skickat inlägg som har försvunnit nu senast den
+                26 maj.<br />
+                Har också skickat ett meddelande om detta till Webbmaster, men
+                inte hört<br />
+                något. I övrigt så gillar utseendet på den nya hemsidan.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-05-28 17:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Fråga ang tekniken i gästboken:<br />
+                Är det fel på min dator och mitt Alta Vista Buissnes
+                datorprogram eller vad är det?<br />
+                Så fort jag skall gå in på gästboken, så kommer inte de senaste
+                och nyaste meddelandena fram, INTE förrän jag klickar på
+                knappen"Posta inlägget".<br />
+                Då kommer helt plötsligt in nya inlägg fram till beskådande.<br />
+                Nu senast Åke Johanssons. <br />
+                När gästboken öppnas så finns hans inte med, men när jag klickar
+                på "Posta inlägget", då kommer hans inlägg fram.<br />
+                <br />
+                Varför? Är det flera som ha svårt att få fram de senaste
+                inläggen utan att själv göra en egen åtgärd?<br />
+                <br />
+                Nu fram mot sommaren och semester. så vore det kul att kunna
+                läsa alla intressanta inlägg och framför allt hälsningar, tips
+                och dyl.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-05-28 17:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                En fråga till Er alla boende i Ormsjö eller närliggande byar:
+                Har täckningen för mobiltelefonen blivit bättre? Har själv
+                talia.
+              </div>
+              <p class="gb-post-date">Sollentuna 2012-05-27 19:49</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Nya bilder inlagda: Flera blir det, det blev så lätt att
+                insända, så varför inte flera som gör det?
+              </div>
+              <p class="gb-post-date">2012-05-18 13:43</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Klockan 18.37 såg jag den första svalan flyga runt här! Nu
+                verkar det som att värmen är på väg. Tyvärr, så säger man ju
+                att, en svala gör ingen sommar. Men det tror dock inte jag på..
+                ( Sett flera än en, så det blir sommar i alla fall!)<br />
+                17:e Maj. Flugsnapparen har anlänt! Kl.18.15 hördes göken i
+                väster. Nu blir det sommar!
+              </div>
+              <p class="gb-post-date">2012-05-16 16:41</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Söndag! I morse så kom det några snöflingor från skyn, bara +3°C
+                i luften. Nu är klockan 14:05 och temperaturen stigit till hela
+                9.9°C, men det känns som det vore -5°C, för det blåser och är
+                snö kvar på backen.<br />
+                1992 var det otroligt varmt den här tiden, jag minns så väl
+                detta, nykommen hem från Lasarettet i Umeå, om jag inte minns så
+                fel, så var det omkring +20°C denna tid då. Längtar efter
+                värmen, vill gå barfota och få sulorna masserade, sprang som
+                liten på listubbän och fick då fötterna härdade, även bra för
+                kropp &amp; själ det med.<br />
+                😉
+              </div>
+              <p class="gb-post-date">2012-05-13 12:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Har idag åkt genom hela Bohuslän från Strömstad till Göteborg.
+                Har fått<br />
+                se miljontals vitsippor, hägg som blommar och svalors piruetter
+                i Fjäll-<br />
+                backa. Att sommaren nu definitivt har kommit för att stanna
+                besannades <br />
+                av dom första syrenblommorna i Göteborg. Väntar nu bara på
+                luftens viri-<br />
+                tuoser Tornflygarna som kommer endera dagen. Önskar alla en fin
+                sommar,<br />
+                och att vi ses uppe i Ormsjö om några veckor.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-05-12 20:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Inlägget borttaget, jag har nu dessutom blockerat olämpliga ord
+                etc från att skrivas i gästboken.
+              </div>
+              <p class="gb-post-date">2012-05-12 19:02</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag har rättat till felet som orsakade konstiga tecken.
+              </div>
+              <p class="gb-post-date">2012-05-12 11:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Tackar &amp; bockar! PS: Det blev betydligt bättre med siffror,
+                än med bokstäverna också! Tack för uppdateringarna på sidan! DS:
+              </div>
+              <p class="gb-post-date">2012-05-11 16:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Kan ge ett tips på ett bra program:<br />
+                <br />
+                För att hålla datorn förhållandevis ren och fin från onödigt på
+                hårddisken, så kan jag rekommendera CCleaner från Piriform.<br />
+                <br />
+                Surfar man mycket/lite, så kommer temporära mappen att fyllas
+                med diverse onödigt och tar bara upp plats på hårddisken. Samma
+                med Internet Explorer/Mozilla Firefox/Opera och så vidare.<br />
+                <br />
+                Har själv använt detta program, sedan det kom ut och har ej
+                funnit ett enda fel på detta. Det fina i kråksången, är att det
+                är på Svenska dessutom.<br />
+                <br />
+                Det som kan vara lite irriterande, är att, om man har sidor som
+                man är inloggad med användarnamn och lösenord, så tas även dessa
+                bort. Så, man får skriva in detta igen, efter varje gång man
+                kört en rensning.<br />
+                <br />
+                Här är sidan till CCleaner:<br />
+                <br />
+                <a href="http://www.filehippo.com/download_ccleaner"
+                  >http://www.filehippo.com/download_ccleaner</a
+                ><br />
+                <br />
+                <br />
+                Hämta den senaste: Uppe till höger står det Download Latest
+                Version.<br />
+                <br />
+                Lycka till med en ren dator &amp; snabbare dessutom! PS: Var och
+                en ansvarar för att ladda ner och köra detta program DS:
+              </div>
+              <p class="gb-post-date">2012-05-11 16:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej Bengt och alla,<br />
+                <br />
+                Jag skickar även detta i ett mail till dig eftersom du kanske
+                inte kan läsa det här. Men jag skriver instruktionerna här också
+                ifall någon annan har samma problem.<br />
+                <br />
+                Inläggen i gästboken finns kvar, och dom kommer in så fort man
+                skriver dom.<br />
+                I och med att det fungerar för andra men inte för dig misstänker
+                att problemet ligger i din webbläsares "cache".<br />
+                <br />
+                För att komma tillrätta med det kan du prova med följande:<br />
+                <br />
+                Om du använder Internet Explorer:<br />
+                <br />
+                Gå till menyn Verktyg (eller ikonen som ser ut som ett
+                kugghjul).<br />
+                Tryck på Internetalternativ.<br />
+                I fliken Allmänt finns det en rubrik "Webbhistorik".<br />
+                Tryck på knappen "Ta bort".<br />
+                Markera Temporära Internetfiler och Cookies.<br />
+                Tryck på Ta bort.<br />
+                Stäng ner och gå in på sidan på nytt.
+              </div>
+              <p class="gb-post-date">2012-05-11 07:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Vart tar skrivna inlägg vägen på denna gästbok???<br />
+                <br />
+                Det har den senaste tiden helt plötsligt en dag kommit in 4
+                veckor gamla inlägg samlade i en klump.<br />
+                I går skrev jag här igen, det var inne 1 timme, sedan försvann
+                det.<br />
+                Vart tar de skrivna inläggen vägen??<br />
+                <br />
+                Det är så roligt att läsa nyheter och synpunkter här från
+                landets alla håll, men då måste de finnas kvar och uppdateras
+                omgående, annars förloras debattlusten.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-05-11 07:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack för att gästboken verkar fungera igen.<br />
+                Det måste ha varit ett uppdämt behov, eftersom det åtminstonde
+                när jag har försökt här, inte kommit in.<br />
+                Dessutom verkar alla inlägg plötsligt har rasat in skrivna i
+                mitten av april.<br />
+                Jag hoppas att sidan fortsätter att ta in inlägg samma dag som
+                de skrivs.<br />
+                Det verkar ha varit många intressanta inlägg den senaste
+                tiden.<br />
+                <br />
+                Glad vår och fortsätt skriva här alla läsare.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-05-10 14:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Vilket fint jobb Du gjort webbis. Vad lätt det blev att insända
+                bild/bilder. Tack &amp; ha en fortsatt fin helg!!!!
+              </div>
+              <p class="gb-post-date">2012-05-05 17:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej,<br />
+                För att göra det lättare att skicka in foton så har jag skapat
+                ett enkelt formulär för detta. I sektionen Bilder från byn finns
+                det en länk för att skicka in nya foton. Där kan man också
+                skriva några ord om bilden.
+              </div>
+              <p class="gb-post-date">2012-05-05 14:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Fortfarande Lördag! Vill passa på att GRATTA BITTEN för 3:e
+                gången här och samtidigt, 1 STORT GRATTIS till BRUDPARET. Som
+                idag gifter sig. Hipp, hipp, HURRA, HURRA, HURRA. Till Anders
+                &amp; Marlene som nu blir ett par! HEJA ORMSJÖ, som får ha kvar
+                yngre förmågor.<br />
+                Lyckönskningar från, andra sidan vägen! KRAM till ER ALLA!
+              </div>
+              <p class="gb-post-date">2012-05-05 11:25</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Lördag! Tidigt i morse när jag tittade ut, så hade det nog snöat
+                minst 5 cm. Fortsatte att snöa fram till ½11 tiden. Nu så verkar
+                det som att det kommer att ge sig. Temp ca: 3,5° C, så det är
+                dock ingen värme ute.<br />
+                PS: Redigeringen fungerar till 100%. DS:<br />
+                Mycket bättre Gästbok blev det också, tack webbis.
+              </div>
+              <p class="gb-post-date">2012-05-05 09:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Måste beundra vår hemsidas Webbmaster för den snabba repliken om
+                publi-<br />
+                cering av fotografier. I och för sig kan ett foto säga mer än
+                ord, men<br />
+                för dom flesta kunde det vara intressant att veta var kortet
+                togs och <br />
+                något kanske om händelsen. Skulle vara intressant om fler kunde
+                öppna<br />
+                sina gamla album och delge oss andra historiska händelser i vår
+                bygd. <br />
+                Själv är jag något osäker om kunskaperna av att skicka kort på
+                datorn.<br />
+                Men även gamla hundar skall väl kunna lära sig sitta.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-05-04 09:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag har uppdaterat gästboken till ett nytt system. Jag hoppas
+                att det kommer fungera bra. Om ni hittar några fel eller har
+                synpunkter kan ni kontakta mig på info@ormsjo.com eller använd
+                formuläret &quot;Kontakta oss&quot;
+              </div>
+              <p class="gb-post-date">2012-05-02 15:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Det går bra att skicka foton till info@ormsjo.com så lägger jag
+                upp dom i galleriet.
+              </div>
+              <p class="gb-post-date">2012-05-02 14:40</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/6">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <span aria-current="page">7</span>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/8">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

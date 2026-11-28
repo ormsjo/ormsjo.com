@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 16 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                God Kväll! <br />
+                <br />
+                I morse när jag vandrade mot affär´n, så höll nästippen på att
+                ramla av. 18.10 gick jag hemmåt, trodde det satt en mygga på
+                näsan, sån skillnad mellan -31° och -17°. -17° känns ljummet,
+                kan stanna till och diskutera lite, behöver då inte frysa till
+                en isbit iallafall. Varmare har då utlovats! <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2009-01-16 13:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                God morgon! <br />
+                <br />
+                Nu på morgonen visar termometern -31,3°. Blir att ta på dubbla
+                kalsonger, (kanske). <br />
+                -Nä, jag får nog ta fram vinterjackan, långisar har ja ju redan
+                på. Lär ju bli kallare när solen börjar gå upp. <br />
+                <br />
+                Ha en bra dag!
+              </div>
+              <p class="gb-post-date">2009-01-15 23:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                God kväll! <br />
+                Nyss hemkommen från jobbet, vid affären visade termometern -28°.
+                Fy bubblan vad det svider i skinnet. <br />
+                Inte nog med detta, värmefläkten lade av idag på bilen. Måste
+                prova ragga en ny-(begagnad). <br />
+                <br />
+                Hörde att det inatt kan bli över -30°, men å andra sidan, så var
+                det -34° i Högland...... Huvva!!!! <br />
+                <br />
+                Ha en forsatt bra kväll.
+              </div>
+              <p class="gb-post-date">2009-01-15 11:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sune Edström</h2>
+              <div class="gb-post-text">
+                Meddelande:Ormsjö IF Uven har blivit en medlem rikare,vi hälsar
+                naturligtvis denna välkommen i IF Uven.
+              </div>
+              <p class="gb-post-date">2009-01-13 12:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Måste bara meddela att just nu kl. 17.45, är det + 5,4° varmt
+                och småregnar! <br />
+                Skall NI ut och köra! Ta det lungt, bättre att komma för sent,
+                än att inte alls komma dit man tänkt!!!!! <br />
+                <br />
+                SÅ, TA`T ISIGT! <br />
+                <br />
+                Mvh // Kjell
+              </div>
+              <p class="gb-post-date">2009-01-12 10:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hej på Er alla <br />
+                Ja så är man åter i Sundsvall efter en minnesvärd vecka i Ormsjö
+                med anledning av vår kära mor Ainas begravning i fredags. Veckan
+                blev lika lyckad som jag innerst önskat till glädje för oss alla
+                anhöriga och Aina. Hon kändes väldigt närvarande och bidrog till
+                att allt blev så bra. <br />
+                <br />
+                Men först och främst vill jag framföra ett varmt tack från oss
+                alla anhöriga till Er alla som skickat hälsningar och gåvor till
+                olika fonder mm – namnlistan är lång. <br />
+                Ett speciellt tack till Karl och Rosmarie Winberg samt övriga
+                gäster som delade den fina begravningsakten och efterföljande
+                minnesstund med oss. <br />
+                Vill även tacka Marie och Kjell för den goda servicen på affären
+                bl.a med att ta hem extra varor eftersom vi blev så många hemma
+                under helgen. <br />
+                Vi fyllde skolan förutom båda husen på gården. Det är
+                fantastiskt att vi kan ha tillgång en sådan lokal som skolan –
+                stort tack till intresseföreningen. <br />
+                <br />
+                Slutligen vill även jag instämma i gratulationerna av Siga för
+                att du uppnått denna aktningsvärda ålder och tillönskar dig
+                många fler år. Jag kan lova dig att om Aina levat så hade hon
+                kommit ihåg dig till födelsedagen – så jag hoppas du ursäktar
+                att jag grattar först nu. Som du säkert förstår så hade vi fullt
+                upp med allt kring begravningen och alla gäster. <br />
+                <br />
+                På återhörande och tack än en gång till Er alla som på olika
+                sätt hedrat vår kära mor Aina. <br />
+                n`Åke
+              </div>
+              <p class="gb-post-date">Sundsvall 2009-01-11 15:41</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Hej! Igen! <br />
+                Varit in och tittat på yr.no. Såg att där visades temp på -1°.
+                Däremot så har vi på samma tidpunkt här i Ormsjö, nu +2,0°.
+                <br />
+                Undrar vars tempgivaren sitter, som visar vädret i V.Ormsjö, Ö.
+                Ormsjö. Avaträsk osv....????? <br />
+                Visserligen är sidan bra, men inte 100% tillförlitlig. Våra
+                tempgivare MÅSTE väl ändock visa rättare siffror, synd att det
+                ej också finns 1000-delar på termometrar!
+              </div>
+              <p class="gb-post-date">2009-01-11 08:00</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:hrlind@bredband.net">Roine Lind</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej ! Det är första gången jag skriver här . <br />
+                Jag har hittat en bra vädersida som heter <br />
+                <a href="http://www.yr.no">www.yr.no</a> . med den kan man gå in
+                och se <br />
+                vädret ormsjön ,t.ex Västra Ormsjö ,jag tycker nen är bra.
+              </div>
+              <p class="gb-post-date">Uppsala 2009-01-10 08:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:webbmaster@ormsjo.com">Webbmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Även jag måste gratulera Siga på sin 90-årsdagen. <br />
+                <br />
+                <br />
+                Med dom varmaste hälsningarna <br />
+                Roffe Landér
+              </div>
+              <p class="gb-post-date">Tyresö 2009-01-09 14:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                En stor :yeah: till SIGA LINDMAN som lördagen den 10:e Januari,
+                fyller hela aktningvärda åldern av 90 år. :yeah: <br />
+                <br />
+                Jag Vi som denna hälsning ger, är Kjell &amp; Viola.
+              </div>
+              <p class="gb-post-date">2009-01-09 13:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Instämmer i hyllningarna för Ormsjöns Grand Old Lady. <br />
+                Kommer ihåg när vi sprang på varandra på Blajkfjället, <br />
+                och vi blev så rädda så vi skrek. <br />
+                Ha en fin dag!
+              </div>
+              <p class="gb-post-date">Göteborg 2009-01-09 12:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Hyllningar till en 90-åring i byn!</h2>
+              <div class="gb-post-text">
+                Hela Västra Ormsjö, vill lördagen den 10:e januari, tillönska
+                Siga Lindman på sin 90-års-dag. Ett 4-faldigt levene, hipp,
+                hipp, HURRA, HURRA, HURRA, HURRA! <br />
+                <br />
+                Hoppas Du får en fin födelsedag!
+              </div>
+              <p class="gb-post-date">2009-01-09 11:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                God Kväll! <br />
+                Nu uppdaterar jag morgonens skrift. Idag så hade jag en körning,
+                visst fick jag använda dimljus alltid. Snöade kraftigt på vägen
+                upp mot fjället, kunde inte använda ex-ljusen (130 watt/st x2)..
+                Efter att passerat Bäcka så märktes det att snödjupet tilltog,
+                mellan Högland och Storbäck , var nog snödjupet minst 2 dm,
+                vissa ställen var det mera, oplogat dessutom. Tror att bilen som
+                normalt tar 0,8L/milen, tog idag 4 ggr så mycket, det gick
+                tungt. <br />
+                <br />
+                Just nu så är det -5,4° och faller lite snö! Hoppas att det i
+                morgon blir fint väder. Det blir en minnesdag, så låt gudarna ha
+                ett uppehåll från kyla och snöandet. <br />
+                <br />
+                God fortsättning på denna åttonde dag!
+              </div>
+              <p class="gb-post-date">2009-01-08 10:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                God morgon! <br />
+                Väderskiftningarna fortsätter. -7,5°, blåser en östlig vind samt
+                snöar. Jag som skall köra idag, Det blir att koppla in
+                dimbakljuset, snörök. <br />
+                <br />
+                Blåsten gör att det känns som om det vore -20°. <br />
+                <br />
+                Ha en bra dag!
+              </div>
+              <p class="gb-post-date">2009-01-08 00:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:webbmaster@ormsjo.com">Webbmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Som jag sagt tidigare så tar jag bort alla anonyma inlägg.
+                <br />
+                <br />
+                <br />
+                Vill även passa på att önska alla en göd fortsättning på det nya
+                året. <br />
+                <br />
+                <br />
+                Roffe Landér
+              </div>
+              <p class="gb-post-date">Tyresö 2009-01-07 17:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">vässbyss</h2>
+              <div class="gb-post-text">
+                En erik viktor säg att de int finns mellabyss så de så
+              </div>
+              <p class="gb-post-date">ORMSJÖ 2009-01-07 10:25</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                God Morgon! :icon41: <br />
+                <br />
+                Ja, så var det då äntligen slut på alla storhelger. <br />
+                <br />
+                Nu på morgonen varierar temperaturen från -21.4° och -22°, samt
+                att det blåser från norr. Det medför att kylan kan kännas som
+                -27°. Kylrisk! Bra med extrakläder om man skall ut och åka, även
+                en kortare sträcka. <br />
+                <br />
+                Fortsatt bra dag!
+              </div>
+              <p class="gb-post-date">2009-01-07 00:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Nu har temperaturen sjunkit ner till -15°, helklart väder,
+                blåser lite från norr. <br />
+                Har även sett mycket älg/renspår, 1052:an upp mot Borgafjäll.
+                Man bör se upp lite extra, dom rackarna är snabba att ta sig
+                över vägen. <br />
+                Fortsatt trevlig 13-dagskväll!
+              </div>
+              <p class="gb-post-date">2009-01-06 11:43</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Konstigt väder! <br />
+                Nu kl.16,00. Helklart och kyligare, -10° och kallare lär det nog
+                bli i natt. Måste nog koppla motorvärmaren, så bilen startar i
+                morgon bitti. <br />
+                <br />
+                Snö är det gott om också att forsla undan, hoppas snöstyraren
+                har värmaren på, så att det går lätt att starta denna.
+              </div>
+              <p class="gb-post-date">2009-01-06 08:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                08,30. <br />
+                Temperaturen fallit till -1°. Kraftiga vindar från väster samt
+                snöfall med tidvis dålig sikt. Ta det lungt i trafiken.........!
+              </div>
+              <p class="gb-post-date">2009-01-06 01:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Lägesrapport om vädret kl. 07.00. <br />
+                <br />
+                Efter en mild natt samt kraftig blåst, så har det börjat att
+                snöa. Har kommit ett par centimeter ny/kramsnö, det är +0,6°.
+                Vind från väster. <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2009-01-06 00:01</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">LarsOve Karlsson</h2>
+              <div class="gb-post-text">
+                yr.no brukar jag gå in och kolla väder,så man vet ungefär hur
+                det ska bli.men jag tror jag börja kolla på Ormsjö sia i
+                stället.Man kann inte få lokalare prognos. Tack för den servicen
+              </div>
+              <p class="gb-post-date">(Månsberg) DOROTEA 2009-01-05 15:04</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Uppdaterar vädret! <br />
+                Nu är det +0,9° grader varmt och frisk västlig vind... ÅSSÅ igår
+                var det över -20°, vad fort det skiftar......
+              </div>
+              <p class="gb-post-date">2009-01-05 13:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                NU! -0,6°.... Temperaturen skiftar snabbt!
+              </div>
+              <p class="gb-post-date">2009-01-05 12:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Det skall vara ett -tecken framför siffrorna, ber om ursäkt...
+              </div>
+              <p class="gb-post-date">2009-01-05 11:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">Nu är det 2,9°,</div>
+              <p class="gb-post-date">2009-01-05 11:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">Nu ä ä 5,4°.</div>
+              <p class="gb-post-date">2009-01-05 09:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell nu igen!</h2>
+              <div class="gb-post-text">
+                Ha sett bare tri å scvå ° för trllfälle. Mer uppdateringar
+                kommer.
+              </div>
+              <p class="gb-post-date">2009-01-05 09:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Nu, bara 4,5°, nu åker kortkallongerna av.
+              </div>
+              <p class="gb-post-date">2009-01-05 09:09</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Meddelande!</h2>
+              <div class="gb-post-text">
+                Lisa Lövbrand gör japansk succé ! <br />
+                <br />
+                Sångerskan Lisa Lövbrand från Dorotea är stor i Japan. Så stor
+                att hon nu får ge ut en ny skiva med musik av en av japans mest
+                populära sångare och musiker, Keisuke Kuwata.
+              </div>
+              <p class="gb-post-date">2009-01-05 08:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell igen!</h2>
+              <div class="gb-post-text">Nu går det fort! Bara -9°......</div>
+              <p class="gb-post-date">2009-01-05 08:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                PS. Bara -12° just nu, så langkallsonga kan tas av......
+              </div>
+              <p class="gb-post-date">2009-01-05 07:43</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Ja,-Nu börjar det äntligen ta slut på alla helger! Så jag vill
+                tillönska ALLA en riktigt god 13-helg!
+              </div>
+              <p class="gb-post-date">V.Ormsjö 2009-01-05 07:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Enär det råder en viss förvirring i byn , på vad vi kallat
+                varandra, <br />
+                beroende på var vi bott. Har jag nu på Ormsjöforumet givit en
+                <br />
+                tolkning, som var allmän vid tiden i början på 1950-talet. Även
+                <br />
+                vintertid kunde vi hänge oss åt lekar där vi delade upp oss i
+                <br />
+                byssar. Jag vill även här ta er ur villfarelsen om att vi byssar
+                <br />
+                var särskilt ovänner och att vi skulle ha slagits med varann.
+                <br />
+                Detta gäller även Moarna och Österormscha. <br />
+                I Göteborg så har vi - 5.2 , och gröna gräsmattor. Påsk -pingst-
+                <br />
+                liljorna knoppas i rabatten. <br />
+                Ha en fin fortsättning på året.
+              </div>
+              <p class="gb-post-date">Göteborg 2009-01-04 07:52</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sune Edström</h2>
+              <div class="gb-post-text">
+                Alla får veta vad som är skrivet om dom tänker på Kina. <br />
+                Och va bra att gränsdragnings problemet verkar vara löst,men det
+                fanns också nått som hette ÖsteOrmsjha tokefota och Moartussa.
+                <br />
+                Här är det -14 klarblå himmel 5cm nysnö(allt som finns)så man
+                får hålla sej innomhus idag så man inte fryser arshlett av
+                sej.M:V:H /Sune
+              </div>
+              <p class="gb-post-date">2009-01-04 05:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin Mikaelsson</h2>
+              <div class="gb-post-text">
+                Vilket bra sätt att skriva så att inte alla får veta vad man
+                skriver om!! <br />
+                <br />
+                Här uppe på backen i Svanaby där jag bor har vi haft -25 som
+                kallast nu i morse och det är MYCKET kallt för att vara här. Fin
+                blå himmel och solen på väg upp över trädtopparna, rim i träden
+                och bara hundar som är ute. <br />
+                MEN jag kan ju ge er alla ett hopp om varmare väder, jag har en
+                physialisplanta inne över vintern och den har nu börjat att
+                blomma. <br />
+                <br />
+                Ha en fin dag men på med kallingarna!!
+              </div>
+              <p class="gb-post-date">Svanaby 2009-01-04 03:35</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Nossrep Tgneb.</a>
+              </h2>
+              <div class="gb-post-text">
+                Re llit ragninsläh. <br />
+                <br />
+                Tröh gaj rah ted asäl tannuk rah nah hco, tnakeb ne llit ttäs
+                atted åp tednaltu nårf trokyv tte tnäs gnåg ne rah gaj. Akösröf
+                arelf tål, ruh etni ajölsva nem, nadis llit gis va aröh ned
+                atted asäl nak mos ned. <br />
+                Luk rä ned, gad erjav adis anned rejlöf hco oböjsmro ddöfni rä
+                gaj. <br />
+                Tnif hco lemmih ralk, sunim 62 tllak ted rä gad i. <br />
+                Tanna tån dem ardib gaj lliv ås, tkelaid åp svirks neggälni
+                eranes atself ed mosretfe. <br />
+                <br />
+                Retarmak almag hco nyb dem tkatnok arb nam rellåh ås, räh
+                revirks tllaröfmarf nem resäl edattylftu agnåm ås tta es hco,
+                ragninsläh asäl tta tgilor rä ted. <br />
+                <br />
+                Gninttästrof dog hco erasäl anejt.
+              </div>
+              <p class="gb-post-date">Ganska nära Ormsjö 2009-01-04 00:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                &quot;Kvälls-hojt... Kjell <br />
+                -26 ???? men nu lög du väll i alla fall? <br />
+                Jä prata nyss me syrran å hon hadd prata ve a Anny å hon hadd
+                sagt dä va barre 8-10 grader!!! <br />
+                Jä måst nog be a Anny å skriv in vickä vär dä ä för jäg ha svårt
+                för å tro att hon lög.... <br />
+                Hördu jäg ha jämt kalle byn &quot;&quot;Snake Lake
+                City&quot;&quot; på utrikiska..... <br />
+                n´Åke&quot;
+              </div>
+              <p class="gb-post-date">2009-01-03 13:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Hojt Åke! <br />
+                Jä har vöre ute å sparke nu ikväll, tro man mast ha dôbble
+                langkalsonga. Dä ä -26° nu i kväll. <br />
+                <br />
+                U R Welcome to West Snake! <br />
+                <br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2009-01-03 11:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt <br />
+                Jäg tro du slog huve på spiken Jan-Owe... <br />
+                n´Ove bo ju för faán mitt på gränsen de ä völ därför han ha
+                komme på a danne me mellabyssa. <br />
+                Å dessutom så va och ä ju allihop på n´dan gårn som na riktige
+                förmedlare - dom ä ju så snäll och vell ju ass allihop
+                vaul...... svårt att skriva dialekten ibland jag måste läsa på i
+                dialektbladet!!! <br />
+                <br />
+                Måst jäg ta på mä langkalsongen imararn då jäg ske komma
+                opp????? <br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">2009-01-03 09:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Hej alla glada, på det nya året 2009. <br />
+                Jä tro no itt att dä va na skillna på om man va yss, midd eller
+                vässbyssar. Man slogs no mella varann ändå! Vort man etret på
+                nan sä small ä?. Rätt mä om jä ha fel!
+              </div>
+              <p class="gb-post-date">V.Ormsjö, lappland 2009-01-03 08:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Jan-Owe Edström</h2>
+              <div class="gb-post-text">
+                Hej! <br />
+                Måst no hall vän Åke om e dannä ve mellanbyssa. De ha int jäg
+                heller <br />
+                hört talas om.Va jä kan minnes sä va Moarvägen gränsn mellan
+                väst o <br />
+                yssbyssa. <br />
+                Jä ä int säker på om jä mins rätt <br />
+                Män ärä non annan söm vet vart gränsn va sä skriv gärna o tala
+                om dä för <br />
+                oss.För de ske vara rolit o veta. <br />
+                Haä se bra .från en Janne
+              </div>
+              <p class="gb-post-date">2009-01-03 03:52</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell Wahlberg</a>
+              </h2>
+              <div class="gb-post-text">
+                Vill länka till en sida. <br />
+                <br />
+                <a href="http://hem.spray.se/kjellwa/blogg.html"
+                  >http://hem.spray.se/kjellwa/blogg.html</a
+                >
+                <br />
+                <br />
+                Samt god forsättning på det nya året! <br />
+                Sköt om er och ha det gott....
+              </div>
+              <p class="gb-post-date">V.Ormsjö 2009-01-02 12:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sune Edström</h2>
+              <div class="gb-post-text">
+                Hojt på je,måst fo lägg mä i hanne om ysstbyssa å
+                västbyssa,mellanbyssa va väll dömm sömm innt visst va dömm höllt
+                himme på för sie,å yttbyssa de va dömm sömm fäck skulldn för
+                allt jävulsskap sömm hänt i byn oavsett om dömm va himme eller
+                inte. <br />
+                Men oavsett falang väll jäg önsk je en god fortsättning på de
+                nye åre å uppman je täll å hannel i byns butik ji sömm innt jöre
+                nu. <br />
+                Hälsningar Sune i Oklahoma(Oxelösund)
+              </div>
+              <p class="gb-post-date">2009-01-02 05:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                &quot;Hojt på Er alla och en tillönskan om ett livligt 2009 i
+                denna gästbok med fler tervliga inlägg - gärna mer från er som
+                har lyckan att bo däruppe. <br />
+                <br />
+                Hördu Ove det där med mellanbyssa är väl något du
+                &quot;&quot;diktat ihop&quot;&quot; eller hur? Skulle vara
+                intressant att höra var gränserna i så fall gick? <br />
+                Jag tillhörde i alla fall västbyssa och vi bodde ju ganska nära
+                varandra. <br />
+                <br />
+                Beträffande vädret så vill jag ha hjälp av någon
+                väderbokföringskunnig som kan tala om när vi senast haft ett så
+                fantasiskt fint helgväder som vi hitills haft och jag hoppas att
+                det även håller i sig fram till tjugondaknut. <br />
+                <br />
+                Nästa vecka kommer jag att vara i Ormsjö och då kanske vi
+                ses.... <br />
+                n´Åke <br />
+                &quot;
+              </div>
+              <p class="gb-post-date">2009-01-01 09:43</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Eva-Lisa Persson</h2>
+              <div class="gb-post-text">
+                GOTT NYTT ÅR tillönskas alla Ormsjöbor och alla läsare av denna
+                hemsida. Ett särskilt stort TACK till Marie m.fl. på Ormsjö ICA,
+                som varje år hjälper till med en bra jullåda till Mamma Greta.
+                <br />
+                Hälsningar Eva-Lisa i Härnösand
+              </div>
+              <p class="gb-post-date">2009-01-01 08:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">OrmsjöDalensICA</h2>
+              <div class="gb-post-text">
+                VI vill tillönska alla kunder/besökare ett riktigt GOTT slut på
+                2008 och ett förhoppningsvis bättre 2009. <br />
+                <br />
+                Personalen på OrmsjöDalensICA. <br />
+                <br />
+                GOTT NYTT ÅR!
+              </div>
+              <p class="gb-post-date">2008-12-31 09:01</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:catarina.lindberg@dorotea.net"
+                  >Catarina lINDBERG -</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                &quot;Med hopp om ett Gott nytt år till alla på
+                &quot;&quot;annersia&quot;&quot;! <br />
+                Med tanke på att vi lever bara en gång och att det viktigaste vi
+                gör är att leva livet fullt ut och att älska våra medmänniskor
+                innan det är försent så vill jag ge er alla EN BAMSEKRAM från
+                mig i Lövstrand! &quot;
+              </div>
+              <p class="gb-post-date">Lövstrand 2008-12-31 03:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin Mikaelsson</h2>
+              <div class="gb-post-text">
+                Hojt Ove! <br />
+                <br />
+                Jä fo väl be deg å alle andrä mellabyssa om uschäkt, men jä
+                visst int ens att dä fanns mellabyssa. Jä föddäs ju fredsårä
+                femtitri sä de förklar väl bristn i kunnskapen, MEN jä minns
+                Yngves laern..... <br />
+                Å natuligvis vell jä önsk allä mellabyssa ett GOTT NYTT ÅR
+                åckså!
+              </div>
+              <p class="gb-post-date">Svanaby 2008-12-31 02:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Jan-Owe Edström</h2>
+              <div class="gb-post-text">
+                Jag vill önska alla gästboks läsare ETT GOTT slut och ETT GOTT
+                NYTT ÅR! <br />
+                från än Janne.
+              </div>
+              <p class="gb-post-date">2008-12-30 11:10</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/15">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <span aria-current="page">16</span>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/17">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

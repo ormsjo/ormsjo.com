@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 5 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                TACK till "uppslagsboken" Ove, Östen och Agneta D för er respons
+                i samband med mitt "rotande" i mormors historia.
+              </div>
+              <p class="gb-post-date">Lövånger 2013-04-13 08:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                a`Maja Hedberg berätta en djurfabel om tre skator: Dom flug å
+                sätte sä here en bjärk och den första säg dä`e kalas dä`e kalas.
+                Den andre fråg<br />
+                var då narch. Den tredje svarar oppi Knaften here Ante Larsch.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-12 20:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Erik Modin har även skrivit om andra djurfabler. Som när algen å
+                bäckern<br />
+                bytte skräppor(latin Scrotum). Algen hade förr den stora
+                skräppan som<br />
+                nu bäckern har. Lättfotad efter bytet sprang då algen till skogs
+                och ropade" Ding, dingeli, ding, dä va`n lätt`n ting tell å
+                sprang vä i skogen"<br />
+                Bäckern var inte lika nöjd med vad han bytt till sig och sa"
+                Tong ä`a,<br />
+                å tong vål`a, men hon du`g fäll å dra mella gåla"
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-12 17:17</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Kjell har på bild fångat när snön rasar från "loon". Det får mej
+                <br />
+                osökt att tänka på när Sellberg tydde vad kattorna sade på sitt
+                sätt. <br />
+                Den ena katten smyger fram långjamande viftande på svansen och
+                säger.<br />
+                "Var ske vi rå`kes?"<br />
+                Den andra katten kommer till och svarar.<br />
+                "Unner loon"<br />
+                Den förste som tydde kattornas språk var Tåsjöbon, prästmannen
+                och<br />
+                hedersdoktorn vid Uppsala Universitet Erik Modin.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-08 20:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Solen är varm och vindarna kalla, men nu är dom äntligen här.
+                Två dagar i rad har jag nu både hört och sett tranorna. Ett
+                annat kärt vårtecken är att dom har börjat sopa upp sand och
+                flis på våra gator. Hav för-<br />
+                tröstan där uppe i norr, våren kommer nu med stora kliv.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-08 13:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Den 28 mars var det 160 år sedan Anna-Brita Eliasdotter gifte
+                sig med <br />
+                Zakris Olofsson från Ringvattnet. Han hade hört att hon var
+                stor,stilig,<br />
+                vacker,dygdig, arbetsam och gudfruktig kvinna. Så han gick till
+                Ormsjö<br />
+                och knackade på dörren och där satt Anna-Britta vid spinnrocken.
+                Och han sa &quot;jag tyck om dej jä. Vill du följ mäg te
+                Ringvattnet&quot;? Hon reste sig upp och sa ja. Om Anna-Britas
+                märkliga liv har Emma Näsström skrivit.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-04-05 17:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Min son Pär med hustru Johanna och barnen Matilda, Alfred och
+                Oskar har firat påsken i min stuga "Anna-Britas". Det är en
+                längdskidåkande familj, och Pär har bett mig att framföra ett
+                TACK till den/de som "tillverkat" det förträffliga skidspåret
+                mellan Östra och Västra längs Ormsjöns strand.
+              </div>
+              <p class="gb-post-date">Lövånger 2013-04-03 15:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove och Erna</h2>
+              <div class="gb-post-text">
+                Önskar alla Ormsjöbor i när och fjärran en RIKTIGT GOD OCH
+                TREVLIG PÅSK.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-03-29 11:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                GLAD PÅSK! Önskar jag eder alla.....
+              </div>
+              <p class="gb-post-date">2013-03-28 19:59</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                jag kom ihåg när Isak Isaksson drunknade. jag tyckte att det var
+                bedrövligt att dom lade honom på en släpkärra och körde honom
+                till Dorotea. Skuld- ansvarsfrågan har varit en stor brist i
+                samhället än i dag 2013. <br />
+                <br />
+                har inbetalt medlemsavgiften till Idrottsföreningen och jag
+                hoppas att nu alla stöder föreningen som har givet många glädje
+                via fotbollen.<br />
+                <br />
+                Biljetten Sverige- Irland kostade 600 kronor. Idrott kostar!
+              </div>
+              <p class="gb-post-date">Sollentuna 2013-03-25 20:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Den 26 mars 1953 förolyckades min farbror Isak Isaksson i
+                samband med<br />
+                bygget av timmerränna i Västvattenbäcken. I år är det 60 år
+                sedan, där<br />
+                flottningen skulle skörda ytterliggare ett liv. De trauman som
+                Ormsjö-<br />
+                bygden under årens lopp drabbats av kan tyckas outhärdliga, inte
+                minst<br />
+                mot bakgrund av stora brister i skuld-ansvarsfrågan. För barn
+                som för-<br />
+                lorar en förälder, frågar nog alltid hur det hade blivit i
+                stället. På<br />
+                något sått så har livet gått vidare, antagligen för att det
+                måste det.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-03-24 10:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Ormsjö IF Uven</a>
+              </h2>
+              <div class="gb-post-text">
+                Ni som vill stödja Ormsjö IF Uven och lösa ett medlemmskort<br />
+                för år 2013 kan göra det på Pg. 369036-9 50 kr kostar det<br />
+                År 2012 var vi 145 medlemmar<br />
+                Vi saknar även folk i styrelsen,så är det någon som är huggad
+                att ställa upp så hör gärna av er <br />
+                <br />
+                Roland E
+              </div>
+              <p class="gb-post-date">Dorotea 2013-03-11 20:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Nu på söndag den 10 mars kl. 18.00 har lys och
+                intresseförenignen sitt<br />
+                årsmöte på affären. Vad jag har förstått så är det mycket
+                viktiga frågor<br />
+                om byns och byggdens föreningslivs framtid som skall diskuteras
+                och av-<br />
+                göras. Jag har också förstått att det glesnar i leden bland
+                frivilliga <br />
+                som vill och kan åtaga sig ett ideellt och ofta otacksamt
+                uppdrag. Men<br />
+                jag är fortfarande optimist och tror att vi på en något lägre
+                ambitions-<br />
+                nivå skall kunna ha mycket gemensam gemenskap även i
+                framtiden.<br />
+                <br />
+                Trots allt så finns det många yngre som skulle kunna finna ett
+                värde av<br />
+                att vi tillsammans kunde komma överens om att det är tevligare
+                att göra<br />
+                något tillsammans än var och en för sig. Under senare år har vi
+                fått <br />
+                många nya Ormsjöbor som har ärvt och köpt fatigheter i
+                Ormsjöbygden.<br />
+                Även bland dom måste det finnas ett intresse för bygdens
+                överlevnad.<br />
+                Hitintills i år så har det tillkommit nästan 100 nya medlemmar
+                på Face-<br />
+                book och intresset är ökande. <br />
+                <br />
+                Tycker att det är bra att man sätter sig ner och sätter igång
+                ett för-<br />
+                ändringsarbete efter nya realistiska förutsättnigar. Och att
+                fler säger<br />
+                att jag kan ställa upp på dom eller de villkåren, och på si
+                eller så lång tid. Själv så är jag en åldrande sjukpensionär och
+                har en gedig-<br />
+                en föreningskarriär bakom mej. Men skulle jag platsa för något
+                uppdrag<br />
+                så skulle jag inte bagna för det.<br />
+                <br />
+                Önskar er alla som kan och vill ett trevligt och framgångsrikt
+                möte<br />
+                nu på söndag den 10 mars.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-03-08 20:01</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:kjellwa@spray.se">Kjell Wahlberg</a>
+              </h2>
+              <div class="gb-post-text">
+                Vilken dag (20130224)! Har haft +5,4°C i skuggan och det droppar
+                från alla håll &amp; kanter. Undrar om det börjar bli vår? Vi
+                går dock till bättre tider, varmare &amp; mindre klädsel!
+                Skönt!!!!!
+              </div>
+              <p class="gb-post-date">DOROTEA 2013-02-24 13:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Bild nr 6 av 7 under "Gamla tider" visar en fäbodstuga. Kan
+                någon berätta stugans historia, vem som ursprungligen uppförde
+                den osv. (Jag "rotar" i min mormors historia!)
+              </div>
+              <p class="gb-post-date">Lövånger 2013-02-19 09:33</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej alla läsare.<br />
+                Jag upptäckte denna förmiddag till min förvåning, att
+                Västerbottens Kuriren tagit bort möjligheterna för Doroteaborna
+                och andra att på Doroteasidan i VK fritt och anonymt tycka till
+                och ha åsikter om sjukvården, politiken och annat i Dorotea
+                kommun. Man har raderat alla tidigare inlägg.<br />
+                Numera måste man för att kunna ha åsikter i frågor "logga in i
+                Facebok".<br />
+                Men jag hoppas att de flesta Ormsjö- och Doroteabor hunnit
+                uttrycka sin ståndpunkt tidigare.<br />
+                <br />
+                Slutligen i efterhand ett stort grattis till allas vår Lars-Erik
+                på födelsedagen. Du ställer upp för oss i alla väder. GRATTIS PÅ
+                FÖDELSEDAGEN.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-02-18 09:33</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Marianne Jacobsson</h2>
+              <div class="gb-post-text">
+                GRATTIS på födelsedagen Lars-Erik<br />
+                <br />
+                Från Marianne (Burström)
+              </div>
+              <p class="gb-post-date">2013-02-16 17:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.se">´nRolle å Íngrid</a>
+              </h2>
+              <div class="gb-post-text">
+                Ett stort grattis Lars-Erik vi fira när vi kommer hem <br />
+                Krammar<br />
+                Stig å Asta Hälsar också
+              </div>
+              <p class="gb-post-date">H-sand 2013-02-16 08:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:hrlind@bredband.net">Roine . L</a>
+              </h2>
+              <div class="gb-post-text">
+                Ett stort GRATTIS Lars-Erik<br />
+                <br />
+                Från Ann-Mari o Roine
+              </div>
+              <p class="gb-post-date">Uppsala 2013-02-15 20:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Martin J</h2>
+              <div class="gb-post-text">
+                Då får jag önska min farbro än trivlig födese dag i från kusten
+              </div>
+              <p class="gb-post-date">Torrböle 2013-02-15 19:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove och Erna</h2>
+              <div class="gb-post-text">
+                Vill också här på hemsidan skicka dom hjärtligaste gratulationer
+                till<br />
+                min kära broder Lars-Erik som i morgon den 16 februari fyller 67
+                år. <br />
+                Om ni hör något i luften som surrar så är det vi i Göteborg som
+                hurrar.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-02-15 14:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack, Erland och Ove! Jag läser så ögona blör!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-02-07 21:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erland</h2>
+              <div class="gb-post-text">
+                Sonja,på dena sait står det om Granliden<br />
+                <br />
+                HISTORIK ÖVER KROKÅ DOROTEA Google 1:sidan
+              </div>
+              <p class="gb-post-date">2013-02-07 20:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Ö.Ormsjös förste nybyggare var Elias Carlsson född 1726 i byn
+                Bölen.<br />
+                Han gifte sig 1750 med Juliana Israelsdotter född 1729 från
+                Ramsele.<br />
+                År 1752 blev dom kyrkobokförda i Tåsjö, och fick antagligen
+                rekomenda-<br />
+                tioner från bekanta i Bellvik om att söka nytt land i Ormsjö. År
+                1758<br />
+                ansökte dom om land i Ö.Ormsjö vid tingsrätten i Åsele.<br />
+                <br />
+                Elias och Juliana fick fem barn. Märta född 1763 gifte sig 1789
+                med<br />
+                nybyggarägaren Elias Johansson född 1761 från Norrby(Norråker).
+                De <br />
+                skulle senare flytta till V.Ormsjö och påverka mina arvsanlag.
+                Själv <br />
+                så har jag sedan diagnosen 1995 varit Hemokromatosgenen på
+                spåren, nu-<br />
+                mer så kallas den Ormsjögenen A2 B15 som jag är bärare av. Den
+                ursprung-<br />
+                liga mutationen inträffade för mer än 1500 år sedan. Tack vare
+                vår folk-<br />
+                bokföring och kyrkoböcker så har det varit möjligt att följa
+                generna<br />
+                bakåt i tiden. Gå gärna in på Google och sök information.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-02-07 19:35</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erland Isaksson</h2>
+              <div class="gb-post-text">
+                Hej Sonja,ser att du vill få diverse inf. om vår hembyggd.<br />
+                Ett tips Skriv Historik över Granliden i Dorotea
+                socken.(IGoogle)<br />
+                Du kan ange vilken by som helst.<br />
+                Hoppas att du mår bra.<br />
+                I Stockholms trakten har det snöat under natten ca. 15 cm<br />
+                I dag skiner solen<br />
+                Ha det så bra alla som läser i Gästboken
+              </div>
+              <p class="gb-post-date">2013-02-07 13:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Finns det någon tillgänglig dokumentation om byarna
+                Granliden/Mon/Knaften? Min mormors föräldrar Enok och Dorotea
+                (Tea) Andersson flyttade år 1878 från Granliden till Östra
+                Ormsjö (bytte hemman med Israel Sjöberg). Enligt en uppgift i
+                Östra Ormsjös gästbok hade Granliden 88 invånare vid
+                folkräkningen år 1890. En antydan om att det borde ha varit
+                trångt om saligheten där.
+              </div>
+              <p class="gb-post-date">Lövånger 2013-02-07 09:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack, Ove! Det är roligt att läsa sådant som handlar om byn och
+                den närmaste omgivningen!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-02-04 13:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Mitt i Ormsjö by finns vägskylten Granliden 4. Och när man kört
+                4 km <br />
+                kommer man till byn Mon. Om man sen kör 4 km till kommer man
+                till Gran-<br />
+                liden för att sen hamna vid vägs ände Granlidbrännan. Jag vet
+                att dom<br />
+                första nybyggarna slog sig ner i Granliden strax under
+                Blaifjället,men<br />
+                på grund av frostlänthet och missväxt så flyttade man och
+                bebyggde Mon.<br />
+                <br />
+                Men när bytte man ut namnet Mon mot Granliden? På alla kator jag
+                har,<br />
+                och även på Eniro och Hitta.se så heter fortfarande byn Mon, och
+                Gran-<br />
+                liden ligger norr om Västvattenbäcken. Själv säger jag alltid
+                Mon om <br />
+                byn och Moare till dom som byn bebor. Tycker dessutom att namnet
+                Mon <br />
+                är vackrare och mer poetiskt än Granliden som det säkert finns
+                ett<br />
+                tjugotal byar i Sverige som heter. <br />
+                <br />
+                I vilket fall som helst så har "Moara" startat en grupp på
+                Facebook<br />
+                som idag har 63 medlemmar där man byter fotografier från gamla
+                tider<br />
+                med varandra. Dessutom fins det många fina turistfoton från och
+                kring<br />
+                Ormsjö med omnejd.<br />
+                <br />
+                Under senare år så har det tillkommit många nya och unga
+                Ormsjöbor.<br />
+                Och då tänker jag på alla nya fastighetsägare, som genom arv
+                eller köp <br />
+                har upptäckt byn men som saknar byns historia och som nu visar
+                sitt<br />
+                intresse på olika sätt. Trots allt så kanske det ändå finns en
+                strimma hopp om en fortsättning. Inte minst genom dom sociala
+                medierna, så kan<br />
+                det skapas möjligheter till både kontakt och kontinutet. <br />
+                <br />
+                Hälsningar med ett säkert vårtecken från Båtmässan i Göteborg.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-02-03 17:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:lingelsson@hotmail.com">Lena</a>
+              </h2>
+              <div class="gb-post-text">
+                Kul med alla jättefina bilder från byn med omnejd!
+              </div>
+              <p class="gb-post-date">Stenungsund 2013-02-03 15:04</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:peo.hermansson@me.com">Peo</a>
+              </h2>
+              <div class="gb-post-text">
+                Några bilder på min blogg från mon i sommar där jag tillbringat
+                min barndoms somrar <br />
+                <a href="http://picbypeo.se/page/3/"
+                  >http://picbypeo.se/page/3/</a
+                >
+              </div>
+              <p class="gb-post-date">Gävle 2013-02-02 19:03</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webbmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                För information:<br />
+                Idag hade vår leverantör av webbhotell ett driftavbrott vilket
+                ledde till att ormsjo.com inte var tillgänglig en kort stund.
+              </div>
+              <p class="gb-post-date">2013-01-24 16:59</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:nalle_87@hotmail.com"
+                  >Jessica Karlsson fd Ingelsson</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Tänkte tacka Ove Isaksson för att du uppmärksammade vår stora
+                dag på nyårsafton.
+              </div>
+              <p class="gb-post-date">Dorotea 2013-01-22 20:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag sitter och läser ur några tidningsurklipp om Gösta Skoglund.
+                Hans berättelser är både dråpliga och äventyrliga. Hans taxi
+                körde såväl fotbollslagen som danslysten ungdom. Tydligen så var
+                det vanligt med minst 2 beställningar varje helg från Mon, om så
+                inte var fallet, så var det något fel, enl Gösta.<br />
+                En lördagkväll körde han några ungdomar till Skansnäset i Tåsjö
+                till dans, trodde man, men ingen dans där inte. De åkte vidare
+                till Hedbynäs, men där vara bara fest för RLF, de kom inte
+                in.<br />
+                Vidare till Hammerdal, anlände vid 12-tiden dit några danser
+                före slutet. En av de "glada" pojkarna blev bekymrad, när de på
+                hemresan skulle åka färja över Ström Vattudal i Strömsund.
+                "Färjkarlen måste ju få hjälp att vända färjan inna han åker
+                tillbaka".<br />
+                Vid en annan dansresa med bl a fotbollsspelare, blev 2 pojkar
+                kvar över natten hos sina nya tjejer. De vägrade åka hem. Gösta
+                fick lov att hämta dessa 2 lagom till matchstarten dagen efter.
+                "Varken förr eller senare såg jag någon av dessa 2 göra en så
+                helhjärtad insats på planen som just den gången" enl Gösta.<br />
+                Han var en hjälpsam, god och snäll taxiåkare, fotbollsledare och
+                medmänniska.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-01-13 18:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Minns de unga åren denna dag, TjugondaKnut! Vi samlades ett helt
+                gäng hos Iva och skulle dansa ut julen. Det var kakor/saft &amp;
+                godis. Det var också en massa lekar som hörde till, Ryska
+                posten, skrubb leken &amp; några till som jag ej minns. Tänk,
+                allt hemgjord godis som fanns hängande i granen. Det var tider
+                det!
+              </div>
+              <p class="gb-post-date">2013-01-13 10:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:larsove_karlsson@hotmail.com">larsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                RE:Åke Johansson. Gösta sålde sin rörelse till HansGöran
+                Bjärstig som drev den något år.efter ett uppehåll blev det Mats
+                Erik westerlund och därefter köpte Dorotea taxi av honom.
+              </div>
+              <p class="gb-post-date">Dorotea 2013-01-12 21:49</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                EN profil i byggden fyller år den 14 januari 2013. Det är BO
+                Bensemark som vi grattar! SE vidare i Östra Ormsjö hemsida
+              </div>
+              <p class="gb-post-date">sollentuna 2013-01-12 20:19</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Nog minns man Gösta Skoglund och pojkfotbollslaget fick plats i
+                hans stora Volvo "suggan" En fråga till Lars Ove och andra: Vad
+                hamnade hans bil senare när han slutade?
+                <br />
+                <br />
+                Synd att hans bostad få stå och förfalla. Det är väl en från
+                Sundsvall som är ägare enligt Karin Sundkvist född Ingelsson.
+              </div>
+              <p class="gb-post-date">Sollentuna 2013-01-12 19:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:larsove_karlsson@hotmail.com">LarsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                En ormsjöbo som har haft stor påverkan av mitt liv är Gösta
+                Skoglund våran Taxiåkare på byn.Göstas sätt att ratta och dela
+                med sig av yrket påverkade mig mera än skolan.Pojkdrömmen gick i
+                uppfyllelse jag satte min underskrift på ett köpekontrakt till
+                en taxirörelse 1980,då var jag Inlandets yngsta taxiåkare idag
+                33 år senare är jag nästan gammlaste Taxigubben ,men tycker det
+                är lika roligt fortfarande.Tack Gösta för det.
+              </div>
+              <p class="gb-post-date">Dorotea 2013-01-12 14:01</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sune.edstrom@telia.com">Sune Edström</a>
+              </h2>
+              <div class="gb-post-text">
+                God afton alla!<br />
+                Kom att tänka på nu när skolorna har börjat att när man gick i
+                byskolan skulle alla i klassen skriva ner på ett papper vad vi
+                hade fått i julklapp så skolläraren kunde ta del av det. Men det
+                ska väl erkännas att pennan skrev mera saker än man fått en del
+                gånger. Beträffande aktiveteterna här på gästboken kanske det är
+                så att dom har gått över till nått som heter facebook!? <br />
+                Ha det gött!
+              </div>
+              <p class="gb-post-date">Oxelösund 2013-01-08 19:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej, kusin Bengt, och alla andra!<br />
+                Vi är många som så gärna ville fira julen "på vår hembygds
+                torva" men det är lite jobbigt med utkylda "sommarhus" och
+                insnöade infarter. Det gläder mig att moster Greta fick
+                traditionella besök på julaftonen, och för övrigt är man på
+                äldre dagar ganska nöjd med lugn och ro. Det är bara att
+                konstatera att dagarna nu blir längre och ljusare och snart är
+                den ljuvliga våren här, när vi "utbyssar" dras mot våra
+                okrattade tomter och oputsade stugfönster. Alla hoppas vi att
+                Marie, Helén, Kjell och kanske Oskar m fl är still going strong
+                och kan förse oss med livsuppehållande förnödenheter m m! Vi
+                ses!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-01-05 22:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                God fortsättning på det nya året önskas till alla läsare.<br />
+                <br />
+                Jul- och nyårshelgen har varit lugn och fin. <br />
+                Mina barn och deras familjer har i omgångar besökt oss under
+                helgen.<br />
+                Erika med familj kom för julfirande lör- och söndag före
+                julafton, eftersom hon, som är kantor i Örnsköldsviks kyrka,
+                arbetade hela julhelgen.<br />
+                Richard med familj, vilka bor bara 1,5 km från oss, firade
+                traditionell jul med oss. Nyår firade de i Ljungskile hos sambon
+                Pernillas familj.<br />
+                <br />
+                Själv åkte jag till mor Greta på julafton för firande. Hon var
+                helt ensam just då. Kusinerna Astrid och Asta Forssgren kom på
+                kaffe. Bertil körde taxi i Vilhelmina hela helgen. Annars är han
+                hemma rätt ofta numera, efter att han köpt "Farfars" hus på vår
+                gård.<br />
+                Tyvärr så lade jag märke till att både på julafton och även
+                senare det knappast var några besökande hemma i byn under
+                helgerna. Några "obekanta" såg jag vid affären, men kanske bara
+                1 eller 2 bilar hemma med besökande. Trist med denna utveckling,
+                men sommaren blir väl bättre, får vi hoppas.<br />
+                <br />
+                Tyvärr har aktiviteterna här på VÅR GEMENSAMMA gästbok avtagit
+                betydligt det senaste året. Varför??<br />
+                Vi som varit så aktiva med att uppdatera varandra och dela både
+                glädje, hopp och sorg här. Vi är numera inte många som skriver i
+                gästboken. <br />
+                Vi kan bara hoppas, att vi alla kommer att hitta tillbaks hit.
+                <br />
+                Vi är ju barn av vår hembygd, Ormsjö, och har mycket gemensamt
+                sedan barndomtiderna. Vi får inte tappa kontakterna, då blir det
+                svårt att återuppta dem igen. <br />
+                Tiderna förändras, men så skall inte vi.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-01-04 18:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Önskar Jessica och Simon ett riktigt Gott Nytt År och många
+                lyckliga år när ni nu idag blir ett.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-12-31 13:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:jypen@telia.com">jan-yngve persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack, Beng jag ska googla en kväll för min ff o mfoch pappa låg
+                där ett tag.jag släktforskar på släkten.
+              </div>
+              <p class="gb-post-date">långås 2012-12-30 23:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                I fredags gjorde jag en resa i historien. Jag var i Hällnäs
+                utanför Vindeln i ett ärende, och fick då veta var Sanatoriet
+                var placerat.<br />
+                Detta stora sanatorium som under årtionden behandlade TBC-sjuka
+                patienter. <br />
+                Verksamheten lades ner under senare delen av 60-talet.<br />
+                Jag förmodar att många av familjerna i Ormsjö med omnejd
+                antingen var direkt berörda eller vet några som var inlagda som
+                patienter där.<br />
+                <br />
+                I kväll "Googlade" jag på detta ämne, "Hällnäs+sanatorium", och
+                blev verkligen berörd och förvånad över den grymma verklighet
+                som där infann sig för tusentals personer.<br />
+                Jag fick fram såväl bilder på husen och området, som filmklipp m
+                m. (Jag fotade f ö en hel del själv när jag var på plats.)<br />
+                Jag fick fram klipp från "You Tube", radioinslag med såväl
+                personal som patienter från 40-talet, tidningsartiklar m m.<br />
+                <br />
+                För den som känner igen ämnet och kanske tyvärr är berörd genom
+                släktingar och vänner, rekommenderar jag verkligen ett
+                "Googlande" på "Hällnäs+sanatorium".<br />
+                Det är ett stycke historia om den fruktade TBC-sjukdomen, som vi
+                inte får/skall glömma eller förneka.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-12-30 19:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Önskar Er Alla, Ett Gott Slut På 2012 Och Ett Gott Nytt 2013!
+              </div>
+              <p class="gb-post-date">2012-12-29 09:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ingrid &amp; Roland</h2>
+              <div class="gb-post-text">
+                Hej Alla Ormsjö bor i när å fjärran, Ett riktigt Gott Nytt År<br />
+                Främst Lars-Erik vår hustomte sedan Olle å Anne samt Ormsjö
+                ica<br />
+                en tillgång för bygden <br />
+                mvh I&amp;R
+              </div>
+              <p class="gb-post-date">Härnösand 2012-12-28 15:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:erland.karl@hotmail.com">Erland Karlsson</a>
+              </h2>
+              <div class="gb-post-text">
+                God fortsättning på julen samt Gott Nytt År till er alla
+              </div>
+              <p class="gb-post-date">Lidköping 2012-12-25 20:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Tänker på farbror Sjöströms julklappsbord i det "inre" rummet
+                och den lycka (och förmodligen i viss mån misströstan) man
+                vederfors vid åsynen av alla de härligheter som där
+                exponerades!<br />
+                God Jul!
+              </div>
+              <p class="gb-post-date">Lövånger 2012-12-23 18:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag vill önska alla er läsare av denna gästbok en riktigt GOD
+                JUL och ett GOTT NYTT ÅR 2013.<br />
+                Många av oss barnfödda i Ormsjö med omnejd kommer inte "hem"
+                till julen, så då är detta en utmärkt möjlighet att sända en
+                varm hälsning till er alla.<br />
+                <br />
+                Jag har f ö idag sänt en julhälsning till de "gamla" musikerna i
+                Thunderboys och Boncaz, nämligen Dan Zackrisson, Hans
+                Kaersgaard, systrarna Astrid och Ingrid Rönnberg,(andra
+                efternamn numera) och Börje Hagenvald.<br />
+                Jag hoppas att de liksom ni andra mår bra och har en trevlig
+                helg.<br />
+                <br />
+                Särskild julhälsning till all personal och frivilliga på ICA i
+                Ormsjö.<br />
+                Vad vore byn utan er och affären.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-12-23 16:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Önskar Mina Arbetskollegor &amp; Alla Andra, en riktigt GOD JUL!
+              </div>
+              <p class="gb-post-date">2012-12-22 13:36</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/4">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <span aria-current="page">5</span>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/6">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

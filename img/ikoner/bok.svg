@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 113" width="150" height="113">
+<title>Bok</title>
+<g fill="none" stroke="#3b3f3b" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round">
+<path d="M6 32 V100 C34 93 60 95 75 105 C90 95 116 93 144 100 V32" fill="#7a4a2a"/>
+<path d="M99 36 V8 L104 14 L109 8 V36" fill="#c0392b"/>
+<path d="M75 30 C60 19 36 17 13 23 V93 C36 87 60 89 75 99 Z" fill="#fbf6e6"/>
+<path d="M75 30 C90 19 114 17 137 23 V93 C114 87 90 89 75 99 Z" fill="#efe5c8"/>
+<path d="M75 30 V99"/>
+<g stroke-width="1.2" opacity=".55">
+<path d="M23 38 C38 34 52 35 66 41"/><path d="M23 50 C38 46 52 47 66 53"/>
+<path d="M23 62 C38 58 52 59 66 65"/><path d="M23 74 C38 70 52 71 58 74"/>
+<path d="M84 41 C98 35 112 34 127 38"/><path d="M84 53 C98 47 112 46 127 50"/>
+<path d="M84 65 C98 59 112 58 127 62"/></g>
+</g>
+</svg>

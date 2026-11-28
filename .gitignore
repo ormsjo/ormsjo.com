@@ -1,0 +1,15 @@
+# Skräpfiler från operativsystem och editorer
+.DS_Store
+Thumbs.db
+._*
+desktop.ini
+*.swp
+*~
+
+# Backupfiler
+*.bak
+
+# Verktyg
+node_modules/
+.netlify/
+.env

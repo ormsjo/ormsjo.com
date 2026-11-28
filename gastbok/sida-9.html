@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 9 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">Eirik Bakken</h2>
+              <div class="gb-post-text">
+                Finn det muligheter for å jakte storfugl , orre , tiur ved
+                Vestre Ormsjøen . <br />
+                Vi har en sommarstuga ved Bellviksjøen så overnating har vi .
+                <br />
+                ta kontakt med <br />
+                <br />
+                Eirik Bakken <br />
+                004741517559 <br />
+                eller mail bakkeneirik@hotmail.com
+              </div>
+              <p class="gb-post-date">2011-12-11 13:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:tommy.zaar@telia.com">tommy o miriam zaar</a>
+              </h2>
+              <div class="gb-post-text">
+                ormsjö är underbart härliga mäniskor o fin natur sorgligt med
+                kungen på knaften/härlig kille
+              </div>
+              <p class="gb-post-date">sundsvall 2011-12-08 14:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:svaltremmen@gmail.com">Bosse</a>
+              </h2>
+              <div class="gb-post-text">
+                😃evil: Jag håller med dig Kjell. Skivan var en besvikelse.
+              </div>
+              <p class="gb-post-date">Barnäs 2011-12-07 14:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Elis, en hedersman och särpräglad människa lämnade bygden för
+                exakt en månad sedan. <br />
+                <br />
+                ”Kraftarkungen” som han blev utnämnd till lämnade oss på en
+                speciell dag den 1/11 2011…lätt att komma ihåg för oss
+                ”undersåtar”. <br />
+                <br />
+                Han var en av de märkligaste personer jag träffat och jag kommer
+                alltid att minnas glimten i hans ögon och alla kluriga svar på
+                frågor man ställde till honom. <br />
+                I hans stuga på Sjulmyran var man alltid välkommen till en
+                pratstund och då åkte kaffepannan fram direkt. <br />
+                <br />
+                Till hans minne tillägnas denna dikt <br />
+                <br />
+                <br />
+                Du har funnit platsen där tystnaden bor <br />
+                När man lyssnar där <br />
+                lyssnar man in i evigheten <br />
+                Man känner hur ödemarkens själ <br />
+                tränger djup in i känslan <br />
+                obemärkt <br />
+                likt ugglornas ljudlösa vingslag <br />
+                när de flyger mellan granarna <br />
+                som står där som mörka pelare <br />
+                med ett hemligt dunkel under sina grenar <br />
+                Skogstjärnen blir likt vindstillhetens öga <br />
+                där den ligger i myrkantens doftande mosstäcke <br />
+                Här stannar tiden upp <br />
+                och allt som hörs är skogens milda sus <br />
+                Det känns som Du har förvandlats <br />
+                till en av de gråa torrfurorna på myren <br />
+                och står där för evigt <br />
+                i vindarna <br />
+                bortglömd <br />
+                finnas <br />
+                men ändå ej finnas mera <br />
+                <br />
+                n`Åke
+              </div>
+              <p class="gb-post-date">2011-12-01 02:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">sture lindberg</h2>
+              <div class="gb-post-text">
+                :ninja: hej hoppas ni har bra väder med lite snö till jul
+              </div>
+              <p class="gb-post-date">2011-11-22 03:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                &quot;God kväll! <br />
+                Jag gillar musik av nästan alla genrer. Men måste tillstå, att
+                JULSKIVAN som finns med Jill Johnson är nog den sämsta som jag
+                hört! <br />
+                Jag tycker att Jill är suverän, när det gäller Country, men
+                detta var en besvikelse. &quot;&quot; CD-JULSKIVAN&quot;&quot;
+                &quot;
+              </div>
+              <p class="gb-post-date">2011-11-19 12:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:annevi.edvall@gmail.com"
+                  >Annevi och Tommy Edvall</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Vi har just kommit hem från begravnings- och minnesstunden efter
+                Elis Persson. <br />
+                Denne store, lille man har lämnat många avtryck i mångas minnen.
+                <br />
+                Vi fick dela fantastiska minnen med varandra. Jag tror att Elis
+                skulle ha glatt sig åt det som berättades. <br />
+                En man som värnade Ormsjöbygden har gått ur tiden. <br />
+                En som gärna delade med sig till andra är inte med oss. <br />
+                Vi minns Elis som en mycket god medmänniska. <br />
+                <br />
+                Bureå den 17 november 2011 <br />
+                Annevi, Tommy, Joel, Stina och Stella
+              </div>
+              <p class="gb-post-date">Bureå 2011-11-17 14:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                God kväll! <br />
+                <br />
+                Just nu så har vi +8,6° C här i byn. Visst känns det som om att
+                sommaren är på väg tillbaks? <br />
+                <br />
+                Kan minnas, att det vid denna tidpunkt, Uppsala hade väl
+                snöstorm då? om jag inte minns fel! <br />
+                <br />
+                Ja, tomten har nog inte fått fram vinterskruden ännu, är för
+                varmt :icon41: <br />
+                <br />
+                Skulle nog själv, vilja ha lite vitt ute, så att det lyste upp
+                och inte varit så himla mörkt. Man blir piggare av ljuset
+                faktiskt. Ljusterapi kallas det väl! <br />
+                <br />
+                Ha det gott i höstmörkret i.a.f. <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2011-11-07 11:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Knaftarkungen är död - länge leve Knaftarkungen och hans minne.
+                <br />
+                <br />
+                Högaktningsfullt hans förtrogne undersåte <br />
+                Ove
+              </div>
+              <p class="gb-post-date">Göteborg 2011-11-02 12:10</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Förlåt mitt inlägg, svordom! <br />
+                Det läggs ut en j-vla massa pengar på Opera &amp; teatrar, men
+                vården får inget! Fy Fan....
+              </div>
+              <p class="gb-post-date">2011-10-29 09:22</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Till Ingers familj och släktingar. <br />
+                <br />
+                Jag beklagar den stora och tunga sorgen som drabbat er alla.
+                <br />
+                <br />
+                Inger var en fin och kul vän att träffa och prata med när hon
+                var &quot;&quot;hemma&quot;&quot; på somrarna. <br />
+                Jag träffade henne många gånger när jag var upp till brorsans
+                hus ibland, hon var ofta ute i solen, och pratade gärna och
+                mycket om gamla tider. <br />
+                Vi var skolkamrater på skolan i Ormsjö och växte upp tillsammans
+                med alla andra barn i byn. Inger hade alltid nära till skratt
+                och inte några sura miner, vad jag minns. <br />
+                <br />
+                Tyvärr försvann väl kontakterna under åren, men de återupptogs
+                på &quot;&quot;gamla&quot;&quot; dar, när hon började vara mera
+                i &quot;&quot;Gerdas stuga&quot;&quot;. Hon hade alltid ett
+                glatt tillrop när vi nägra gånger träffades på ICA-affären i
+                byn. <br />
+                När man såg den blåa lilla bilen där visste man att hon var i
+                faggorna. <br />
+                <br />
+                Det kommer att bli tomt nu när man inte kan se och träffa Inger
+                mera och saknaden kommer att finnas där. <br />
+                I somras var det någon som saknades uppe efter Knaftarvägen och
+                på affären, det var Inger. <br />
+                <br />
+                Tack Inger för den tid vi fick känna varandra och umgås både i
+                barndomen och ungdomen, men naturligtvis även nu under de sista
+                åren. <br />
+                <br />
+                Vila i frid Inger&quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-10-18 08:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Siv (Post-Isaks-Gerdas barnbarnet)</h2>
+              <div class="gb-post-text">
+                &quot;Kjell frågade mig i går kväll om han fick skriva något om
+                min mamma, men jag kände att jag vill skriva något själv också.
+                <br />
+                <br />
+                Mamma Inger avled ganska oväntat, men lugnt och stilla omgiven
+                av familj och bästa vänner, i går eftermiddag. Hon hade ju en
+                svår grundsjukdom och hade fått en infektion, men det var ingen
+                som kunde ana att den skulle slå så hårt och snabbt denna gång.
+                <br />
+                <br />
+                Jag vill tacka alla Ormsjöbor som varit så fina mot henne genom
+                åren. Hon ville så gärna komma upp den här gångna sommaren
+                också, men hon var sängbunden mesta tiden på grund av svåra
+                ryggsmärtor, så det gick inte att ta med henne upp. Alla ni som
+                känner henne vet hur hon älskade Ormsjö och hon pratade om er
+                och byn hela våren, sommaren och det hon nu fick av hösten.
+                <br />
+                <br />
+                Tack vare kusin Magnus och hans goa ungar kommer det ju ändå att
+                vara livat uppe i &quot;&quot;Gerdas stuga&quot;&quot; ibland.
+                Det känns fint.&quot;
+              </div>
+              <p class="gb-post-date">2011-10-18 01:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt...har just landat i Sundsvall efter att varit uppe i byn
+                några dagar och njutit av luften och de härliga höstfärgerna.
+                Dessutom kännt fridfullheten och lugnet som infinner sig då man
+                landat däruppe. Det är en skön känsla och ger energi även om
+                dagarna är fyllda med sysselsättning. <br />
+                Tyvärr hann jag inte denna gång göra några utflykter ute i
+                markerna...det får bli nästa gång istället...och då säkert med
+                den vita varan som underlag. <br />
+                En sak måste jag iaf ge utryck för efter att tagit en annan och
+                lite längre väg tillbaka till Sundsvall. Ormsjö är en fin by som
+                står sig väl i jämförelse med andra Norrlandsbyar och det först
+                och främst pga av den fina affären med dess enastående service,
+                utbud och personal. Vilken glädje det är att få gå dit och göra
+                sina inköp och alltid träffar man några från byn och får en
+                trevlig pratstund. Jag hoppas att alla ni som är fast boende
+                häruppe inser vilken tillgång denna affär är. Det finns inget
+                som är så tråkigt som att se alla dessa igenbommade affärer ute
+                i byarna...och tyvärr är det så det ser ut i de flesta
+                jämförbara orter. <br />
+                Vi ses igen innan tomten kommer <br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">2011-10-10 13:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                2011-10-08. <br />
+                Idag Lördag och en strålande fin höstdag! Temperaturen ligger på
+                ca: +8°. Kan man få det bättre än så?
+              </div>
+              <p class="gb-post-date">2011-10-08 03:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Hej alla djurägare! <br />
+                <br />
+                Kom hem och det visades att katten hade en fästing vid halsen.
+                Kontrollera så att inte era djur har sådant otyg på sig. Man
+                känner detta som en knöl i pälsen. <br />
+                <br />
+                Bara en information, så att man tar bort/dödar dessa fästingar,
+                så att de inte sprider sig mera än vad vi har idag! <br />
+                <br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2011-09-12 08:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt...länge sen sist jag skrev här...men jag har varit på plats
+                i byn lite oftare denna sommar, så det hoppas jag kompenserar
+                något. <br />
+                Sitter här uppe på gården nu och det har blivit lite ödsligare
+                nu när Ove och Erna lämnat byn för en lång vinter nere i
+                Göteborg. Jag hoppas dock att du Ove även i fortsättningen är
+                synlig på denna sida...så vi får ta del av dina kåserier,
+                historier, tillbakablickar och annan trevlig läsning. <br />
+                Tack för denna fina sommar och den goda pepparrotsgäddan som ni
+                tillagade och vi avnjöt tillsammans med er i början av sommaren.
+                <br />
+                Igår deltog jag med på jaktmötet inför dagens
+                jaktstart...optimismen var stor i laget och det lät som om
+                älgarna på Mocken i praktiken redan var fällda. Eftersom
+                grann-laget med Lars-Erik och kompani oxå börjar idag så lär väl
+                hur som helst älgarna få det hett om öronen. Jag önskar dem iaf
+                en lyckad jaktvecka...och ser fram emot att få ta några fina
+                foton och kanske själv komma över en bit älgkött i sinom tid.
+                <br />
+                För egen del så skall jag försöka få upp potatisen innan den
+                drunknar pga av allt regnande den senaste tiden...har inte sett
+                sjön så hög på länge. Gott om potatis och stora dessutom blir
+                det iaf av vad jag sett utifrån det jag hackade upp till
+                middagen häromdan...även om sorken och tranorna varit där och
+                tagit sin beskärda del. Men dom skall ju leva dom oxå...och det
+                är ju roligt att se dessa stolta fåglar samt alla rovfåglar runt
+                knutarna pga av detta. Inget ont som inte har något gott med sig
+                ...som man brukar säja. Hörde oxå av Olle H, som redan tagit upp
+                sina, att rysspärerna var stora som limpor. <br />
+                Nä nu får det vara nog för denna gång...det är dags att gå ner
+                och börja elda bakugnen för idag skall det bli tunn- och
+                hårdbrödsbak. <br />
+                n`Åke
+              </div>
+              <p class="gb-post-date">2011-09-09 23:33</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                &quot;Nu får vi allt hyfsa till språket på hemsidan. Att
+                diskutera hur intelligenta <br />
+                vi är och vad vi gör under &quot;&quot;täcket&quot;&quot; får vi
+                göra på annat håll. <br />
+                <br />
+                Vill däremot tacka alla trevliga Ormsjöbor som jag träffat under
+                min tio <br />
+                veckor långa sommarvistelse. Som vanligt så har vi fått den
+                bästa ser- <br />
+                vicen på Ormsjödalens ICA. Ett stort tack till alla på affären,
+                och till dom <br />
+                i styrelsen. <br />
+                <br />
+                Har under dom senaste dagarna vinkat av flyttfåglarna. Till min
+                stora <br />
+                glädje så har häckningen gått över förväntan. Är ändå lite
+                orolig för <br />
+                tranorna, verkar som dom tappat en del ungar. Fiskjusarna har
+                etablerat sig på allvar. Ugglorna och tornfalkarna har varit
+                mycket lyckosamma. <br />
+                &quot;
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-09-04 13:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                &quot;Om aftonen så dristade jag mig, trots en mulen himmel och
+                lätt regna- <br />
+                de ge mig ut på sjön. Sellvuer´n gick höga, och hade det varit
+                för 60-år <br />
+                sedan så hade nog n`Erik Olsson och jag lagt ut 30-40 nät i kamp
+                om dom bästa platserna mot n`Levi Vikner. <br />
+                Nu blev det i stället en kamp mot vädrets makter , och med två
+                regnbågar <br />
+                som paralellt gick ner och och speglade sig i Ormsjöns svarta
+                vatten. Då <br />
+                gick det upp för mig den gamla sägnen som Elis berättat . Om den
+                <br />
+                gamla samespåkäringen som spådde om stora rikedomar under Orm-
+                <br />
+                sjöns vatten . Och om regnbågarna skulle spegla sig så skulle
+                skatterna <br />
+                finnas mellan dess ändar på Ormsjöns djup. <br />
+                Denna afton en regnig sensommarkväll år 2011 så skulle jag själv
+                få <br />
+                uppleva något som berättats under många generationer tillbaka.
+                Jag <br />
+                vet nu platsen. Och jag tror att det blir svårt att somna i
+                natt. <br />
+                &quot;&quot;sellvuern&quot;&quot; (vågor som blir på vattenytan
+                när sillstimmen leker )&quot;
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-08-22 11:59</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Lena Ingelsson</h2>
+              <div class="gb-post-text">
+                Jag tycker att täckningen på min mobil med Telia kontantkort
+                samt på mitt mobila bredband hos Telia har varit hur bra som
+                helst fram till sommaren 2010. I somras var det helt värdelöst.
+                Knappt någon mottagningen på mobilen och datan så seg att det
+                nästan inte gick att maila. Vad har hänt? Hur kan täckningen bli
+                så mycket sämre?
+              </div>
+              <p class="gb-post-date">2011-08-19 13:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Therese Eriksson</h2>
+              <div class="gb-post-text">
+                Tack så mycket Bengt för gratulationerna i samband med vår
+                bröllopsdag! Vi hade en fantastisk dag i Ormsjö =)
+              </div>
+              <p class="gb-post-date">2011-08-19 06:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Denna regniga dag så hälsade jag på Elis och hans grannar på
+                Berg- <br />
+                vattengården. Hade min videospelare och en film från Klövsjö
+                fäbodar <br />
+                som jag visade på TV. Någon nickade till, men var ändå med i
+                dis- <br />
+                kussionen efteråt om hur det var förr i tiden. Frågade om jag
+                fick åter- <br />
+                komma och visa fler filmer och jag skall nog hinna några till
+                innan åter- <br />
+                färden söderut. <br />
+                <br />
+                Trots alla vedermödor som Elis råkat ut för, efter sin
+                100-årsdag. Så <br />
+                är han förvånansvärt pigg, och det skulle inte förvåna mig om
+                han får <br />
+                uppleva sin 101:a födelsedag. Trots ett fantastiskt äldreboende
+                med <br />
+                duktiga och fantastiska människor omkring, så blir det mycken
+                tristess <br />
+                och liten variation. Därför skulle det vara välkommet om fler
+                frivilliga <br />
+                kunde engagera sig någon timma i veckan. Ett gott skratt, sägs
+                för- <br />
+                länga livet. Om inte annat så bir det nog lite roligare. <br />
+                <br />
+                Elis tackar alla för hälsningar per tel. och brev och kort.
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-08-16 13:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Bengt Persson</h2>
+              <div class="gb-post-text">
+                Grattis till Terese (f d Eriksson) och hennes man på brölloppet
+                i Ormsjö idag. <br />
+                <br />
+                Fint väder med sol och värme, men tyvärr inget regn, det skall
+                ju för att bringa tur i äktenskapet även komma lite regn i
+                brudkronan, förutom de två andra sakerna för bruden, någonting
+                blått och någonting lånat, om jag nu minns rätt. <br />
+                <br />
+                Sedan hoppas jag att ni, kära brudpar, fick dansa den enda rätta
+                brudvalsen som finns. <br />
+                Lyckobringaren. Vilken annan vals kan passa bättre som brudvals
+                för de nygifta än just Lyckobringaren. <br />
+                <br />
+                Stort GRATTIS till brudparet, de leve HURRA, HURRA, HURRA HURRA.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-08-13 11:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Håller med Kjell om den dåliga täckningen. <br />
+                Det är märkligt att det är så dålig mobiltäckning i Ormsjö, när
+                Tåsjömasten syns helt fritt, i hela bygden, inga berg i vägen
+                för signalerna. <br />
+                Jag tror att sändaren för mobil inte kan vara runtomstrålande
+                från masten, i annat fall skulle vi ha full mottagning. Jag kan
+                stå hemma på gården och på bara några meters förflyttning, så
+                kan samtalet brytas. Mycket märkligt. <br />
+                Signalen försvagas redan efter vägen i Avaträsk och är ibland
+                obefintlig. <br />
+                <br />
+                Däremot är det bättre i Borga, MEN, det är ju en för kommunen
+                inkomstbringande turistort. <br />
+                <br />
+                Här bör Dorotea kommuns politiker AGERA. Ni ska bara veta vilket
+                herrans liv det är i Jämtland, och framför allt i Strömsunds
+                kommun över dålig täckning. Här agerar såväl kommunpolitiker,
+                landsting och länsstyrelsen, tidningar och övrig press SAMT
+                Räddningstjänsten. Det är ofta inslag eller andra reportage om
+                Telias usla telefoni. <br />
+                <br />
+                Vakna nu politiker och press. <br />
+                Det är ett typiskt ämnesområde för er samtliga. Ni skall ta till
+                vara kommunens innevånares intressen, skapa opinion och föra en
+                debatt med Telia. Driva på i ärendet och få till en förbättring.
+                <br />
+                Ser med förväntan och förhoppning fram mot att någon politiker
+                lämnar in en motion till fullmäktige för att väcka frågan
+                kommunalt och begära en förändring, samt att pressen vaknar
+                till, trots att det inte är ett ämne för bara kustreportrarna.
+                <br />
+                <br />
+                Sändaren finns på plats, signalen från Tåsjömasten fungerar
+                miltals åt alla andra.håll utom mot Ormsjösidan och i västra
+                Strömsunds kommun. <br />
+                <br />
+                Kräv en runtomstrålande signal.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-08-05 22:06</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Roger E</h2>
+              <div class="gb-post-text">
+                Håller med Kjell. <br />
+                Gjorde felanmälan oktober 2010, en ny i maj 2011 och en till i
+                måndags. <br />
+                <br />
+                Ring och felanmäl!
+              </div>
+              <p class="gb-post-date">2011-08-05 14:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Ser att det är dålig uppslutning av MITT inlägg! Men gäller det
+                något annat, då är Ni snabba att reagera. <br />
+                <br />
+                Mobilt är väl att prioritera? Eller skiter NI i det? <br />
+                Eller vill Ni vara ostörda? <br />
+                Skulle DU/NI sitta i sitsen av att få ett samtal från 112 och ej
+                kan nås, skall då denna person, ej kunna hjälpas på snabbaste
+                sätt. <br />
+                <br />
+                Sitter själv och har förjävligt dålig täckning, samt är en som
+                har trygghetslarm som prio... Skärpning ORTSBOR med omnejd, ring
+                och klaga till TELIA.
+              </div>
+              <p class="gb-post-date">2011-08-05 09:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                God afton! <br />
+                Hur många upplever att TELIA´S nät är oerhört dåligt? Tror att
+                VI måste vara flera som ringer in och påtalar detta problem, med
+                sändning/mottagning av mobiltelefonen. Är man bara 1, så skiter
+                dom totalt i anmälningen, men om 100/1000 som påpekar detta, så
+                måste väl TELIA reagera? <br />
+                <br />
+                Så, anmäl så fort som möjligt, detta problem! Jag är en av
+                dessa! <br />
+                <br />
+                Med vänliga hälsningar:Kjell
+              </div>
+              <p class="gb-post-date">2011-08-04 08:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Re Uvensympatisör</h2>
+              <div class="gb-post-text">
+                Mycket bra frågor,som säkert styrelsen tar till sig,men prio 1
+                vad jag förstår för dessa har varit att rädda våran kära Uven
+                ekonomiskt ur den situation tidigare styrelse försatt Uven i.Om
+                det fått fortgå har Uven varit ett minne inom kort tid.Som
+                tidigare skribent skriver jag annonymt
+              </div>
+              <p class="gb-post-date">2011-07-19 11:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Uvensympatisör</h2>
+              <div class="gb-post-text">
+                &quot;Jaa du herr ordf för Uven, Roland Edström. <br />
+                Eftersom du använder dessa brösttoner mot en gammal
+                &quot;&quot;Uv&quot;&quot; som Ove, som bara ställer en för
+                honom och kanske alla andra &quot;&quot;Uvar&quot;&quot; mycket
+                relevant fråga, så måste man få svara dig, men det blir anonymt,
+                för att inte här och inför alla läsare bli ifrågasatt av herr
+                ordförande Roland Edström. <br />
+                Även en tidigare fråga från Bengt mötte samma arroganta
+                bemötande från Herr ordf. <br />
+                Trampade Ove och Bengt på någon öm tå? <br />
+                Tål inte styrelsen och herr ordf Roland Edström att frågor
+                ställs? <br />
+                <br />
+                Vi är många gamla spelare, ledare och medlemmar, som varit med
+                om att bära Uvens fana högt och med stolthet. Då är det kanske
+                inte så underligt att väldigt många, möjligen herr Ordf Roland
+                undantagen, som ställer sig bakom förslagen och frågorna som Ove
+                tar upp: <br />
+                1. Förslaget om återkommande fotoutställning är bra- (besvaras
+                ej) <br />
+                2. Ägarförhållander klargörs av ordf. (bra) <br />
+                3. Är det inte styrelsens ansvar att förvara IF Uvens ägodelar
+                såsom protokoll, handlingar i övrigt samt anna egendom som
+                tillhör Uven? Varför tar inte Herr ordf och övriga styrelsen
+                sitt ansvar som invalda styrelseledamöter, och förvaltar och
+                förvarar ex Uvens fotoutställning, priser, diplom och kanske
+                annat? <br />
+                3. Oves fråga om samtliga diplom och pokaler samt andra priser
+                och utmärkelse för IF Uvens prestationer under gångna tider,
+                besvaras ej. Vet Herr ordf kanske inte om dessa ägodelar, och OM
+                han vet om dem, var förvaras de i så fall i dagsläget? <br />
+                4. Oves förslag att samla IF Uvens utmärkelse under åren i ett
+                utställningsskåp på Ormsjödalens Ica i fikarummet var otroligt
+                bra och fullt genomförbart. Vill Herr ordf och övriga styrelsen
+                ta på sig det ansvaret och vårda dessa dyrbarheter? <br />
+                Det ingår ju vissa skyldigheter att sitta i en styrelse, och
+                dessa skyldigheter kan ingen frånsäga sig. <br />
+                <br />
+                Att gamla Uvar och andra intresserade enskilt måste ringa Herr
+                ordf Roland Edström för att få svar på allas funderingar, är
+                ingen bra lösning eller bra förslag. <br />
+                Alla frågor som Ove tar upp är av allmänt intresse och, om det
+                nu finns några rediga svar och klargörande förhållanden att
+                lämna från stryrelsen och dess ordf, så bör de lämnas här, så
+                att alla får veta vad styrelsen vet eller inte vet, och vad
+                styrelsen tar för ansvar för alla Uvars gemensamma intresse i
+                dessa frågor. <br />
+                <br />
+                Kom igen nu herr ordf Roland Edström och besvara Oves och Bengts
+                frågor och ämnen här på Ormsjösidan, så att alla läsare får
+                samma information samtidigt, och gör det i en hygglig ton och
+                tonläge denna gång. <br />
+                <br />
+                Vi hoppas att allt reder ut sig och att allt blir till det för
+                Uvens och dess medlemmars bästa.&quot;
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-07-17 15:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Roland Edström</h2>
+              <div class="gb-post-text">
+                För kännedom till er som inte känner till vem som <br />
+                som är ägare till dessa foton från 250 års jubileumet <br />
+                kan jag meddela att det finns och har bara funnits <br />
+                1 ägare och det är Ormsjö IF Uven <br />
+                Så istället för att ifåga sätta ägareförhållande och andra
+                spörsmål ang. <br />
+                Ormsjö IF Uven kan ni ringa mig på <br />
+                tel.070-3263495 så skall jag mot bästa förmåga besvara era
+                frågor <br />
+                <br />
+                ordf för Ormsjö IF Uven <br />
+                Roland Edström
+              </div>
+              <p class="gb-post-date">Dorotea 2011-07-17 11:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Tack, alla ni som än en gång gjorde en Ormsjödag möjlig. Det är
+                all- <br />
+                tid lika roligt för oss hemvändare att få träffas och prata om
+                gammeltin <br />
+                och alla minnen därifrån. Ett speciellt tack till Lys och
+                intresseförening- <br />
+                ens styrelse för sitt stora engagemang och arbete för byn och
+                bygden. <br />
+                <br />
+                Hade hoppats att den fotoutställning som framtogs till
+                250-årsjubileet <br />
+                1983 hade kunnat visas. Hoppas att det går ordna till ett annat
+                år, och <br />
+                att äganderätten utreds och beslutas. <br />
+                <br />
+                Det skulle också vara intressant att få veta var alla IF Uvens
+                priser finns <br />
+                och om man kunde ordna en monter ex.vis affären där man kunde
+                visa <br />
+                gamla lagkort och priser som IF Uven erövrat genom tiderna.
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-07-17 04:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erik Jonsson</h2>
+              <div class="gb-post-text">
+                Böcker om utvandringen till Amerika <br />
+                <br />
+                Cirka 160 personer lämnade denna bygd. Första boken De första
+                Ormsjö utvandrarna skildrar de som utvandrade under slutet av
+                1800-talet. <br />
+                Andra boken Ormsjö utvandrarna Andra delen skildrar de som
+                utvandrade i början av 1900-talet. <br />
+                Böckerna kan beställas per telefon 0942-20052 eller genom mail:
+                erik.b.jonsson@spray.se
+              </div>
+              <p class="gb-post-date">Västra Ormsjö 2011-07-16 12:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Ho-hoou på er! Det är säkert många Ormsjöbor som den senaste
+                veckan <br />
+                sovit med öppet fönster och störts av ett ihärdigt psiee-
+                skrikande från tre <br />
+                hornuggleungar. Mamman ses också varje natt i sitt ihärdiga
+                sökande <br />
+                efter sork till sina ständigt skrikande och hungriga ungar.
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-07-09 03:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sune Edström</h2>
+              <div class="gb-post-text">
+                Bengt, går det inte att montera knivarna på snöslungan så
+                slipper du byta från vinter till sommar, för det står inte på
+                förren det är dax för denna maskin igen.På tal om stora
+                gäddor,kan jag intyga att dom fans, i Ormsjön.På min tid vid en
+                av fiskeflottorna berättade båtens ägare att han var ute och
+                rodde drag, plösligt högg det till i reven, när han vevade in
+                såg han att det var storgäddan, i försöket att ta upp den blev
+                han nerdragen i sjön och sen gick linan av.Fiske rivalen i byn
+                försökte, men dom fick bara småfisk,han påstod att det var bara
+                att följa kappsylerna så viste han var vi fiskade,va han nu
+                menade med det.30kilos gäddor fiskade vi till måsar och byns
+                katter,som matfisk tog vi upp laxar men den tog ju också
+                slut.Den har kanske återhämtat sig sen dess får jag hoppas.
+              </div>
+              <p class="gb-post-date">Oxelösund 2011-07-04 12:52</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Apropå gädda! Detta lär ju vara en delikatess i Frankrike, dom
+                lär betala goa pengar för gäddan. <br />
+                <br />
+                Riktigt tillagad, så är det en fin fisk, med pepparrot till
+                också. Näst efter surströmming, kan man väl tillägga. <br />
+                <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2011-07-02 04:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Tack Åke och Ulla för den fådda gäddan , som vi bådda
+                hjälptes, att <br />
+                flådda. Det blev lite av bådde Kurt Olsson och Martin Ljung för
+                att be- <br />
+                skriva denna kulinariska läckerhets tillblivelse och avnjutande
+                med <br />
+                &quot;&quot;rysspären&quot;&quot; och egenhändigt bakat tunnbröd
+                från Ìljasgården. Ormsjö- <br />
+                gäddan är en underskattad mat-sportfisk. För 300-år sedan så var
+                <br />
+                gäddan det viktigaste betalmedlet både bland samer och
+                nybyggare. <br />
+                Så upp till försvar för gäddans anseende och exsistens. Nyblivna
+                och <br />
+                kommande gäddans vänner är välkomna med recept och tips hur man
+                <br />
+                skall fånga och tillreda den
+                lappländska&quot;&quot;krokodilen&quot;&quot;. Det lär ska
+                finnas <br />
+                gäddor på över 30kg , eller som man i Östersund säger
+                &quot;&quot;storsjöodjur&quot;&quot; <br />
+                n´Karl-Gunnar lär ske ha sett´na tuckenadan&quot;
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-07-01 15:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Sommarbestyren hopar sig, allt skall hinnas med under
+                dessa korta ljuva och varma veckor. Ledighet, njutning av livet
+                och plikter. <br />
+                <br />
+                För min del börjar det snart en hektisk tid. För det mesta kan
+                jag som statsanställd bestämma mina egna arbetstider, men nu
+                kallar snart plikterna. <br />
+                Gräset och framförallt höet på åkermarken växer så det knakar.
+                Jag skall snart börja med slåttern,
+                &quot;&quot;slåttanna&quot;&quot;. Potatisarna har kommit i
+                jorden och potatisblasten växer, men slåttanna väntar som sagt.
+                <br />
+                Jag skall nu börja gå igenom rotorslåttern, byta ut slina knivar
+                och smörja och serva den. Dessutom skall traktorn servas och få
+                en liten översyn. Det kommer att bli många traktortimmar
+                framöver, allt måste fungera, men njutningen överväger
+                arbetsinsatsen. Njutningen av att se öppna landskap, att få se
+                nyslagen åkermark. <br />
+                Den största njutningen är ändock att få ta en paus i arbetet och
+                sitta ner med en kopp kaffe och titta ut över nyslaget hö, känna
+                doften av när höet torkar. Vem minns inte den gamla goda tiden,
+                när alla grannar var ute med hela sina familjer på åkrarna,
+                någon körde släpräfsan med hästen, några hässjade höet och
+                kvinnor och barn räfsade &quot;&quot;blåräfsen&quot;&quot;.
+                Husmor lagade maten, kokade kaffet och kom ut på åkern med
+                saften, svagdrickan i 5-liters flaskorna och kaffet, allt intogs
+                oftast på skuggsidan av höhässjan. Man fick &quot;&quot; 5
+                minuter&quot;&quot;, Man fick njuta den underbara doften av
+                nyslaget hö. Arbetsdagarna var ofta långa och hårda, tiden för
+                slåttanna var kort, allt skulle ske i fint väder. Men njutningen
+                och tillfredsställesen när det var klart kan inte beskrivas.
+                <br />
+                <br />
+                Numera så slår jag bara ner höet på lägdan, det får ligga kvar
+                och ruttna, bli gödsel till nästa år. Ingen vill ta rätt på
+                höet, ingen vill ha det, jag har försökt bjuda ut det gratis,
+                men icke. <br />
+                Vad som gläder mig är att flera och fler numera slår ner höet,
+                byns åkermarker hålls mera öppna, slyet hålls borta och
+                blomsterprakten på åkrarna kan visa sig. <br />
+                <br />
+                Min förhoppning är att flera ansluter sig till oss trotoarbönder
+                och håller byns åkermarker och andra marker öppna, det är en fin
+                by vi skall vårda, en by med öppna landskap och en by som skall
+                vara inbjudande och intressant för besökare, hemvändare men
+                framförallt för de som bor kvar i Ormsjöbygden. <br />
+                <br />
+                Väl mött på lägdan och i skuggan bakom höhässjorna i
+                sommar.&quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-06-30 00:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt <br />
+                Vill bara säja att gädda är en mycket underskattat fisk både ur
+                fiske- och matsynpunkt. Hade förmånen att i en ädel kamp få
+                bärja en av dessa predatorer igårkväll och få den tll middag
+                idag. <br />
+                Har just kommit hem från en suveränt god middag på denna
+                enastående delikatess avslutad med en ypperlig rabarberpaj med
+                tillbehör och efterföljande ömsesidigt utbyte av minnen och
+                historier ur våra egna, gemensamma och förfäders liv. <br />
+                TACK Erna och Ove för allt i den underbara sommarkvällen :yeah:
+                <br />
+                n´Åke och a´Ulla
+              </div>
+              <p class="gb-post-date">Snakelake 2011-06-29 15:22</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt <br />
+                Kan rapportera att midsommarfirandet gick väldigt lugnt till i
+                byn. Bortsett från några gräsklippare som fick bråttom inför det
+                stundande regnet och några skällande hundar så var det väldigt
+                fridfullt. <br />
+                Dagen innehöll en mängd lyckade aktiviteter även om vi fick
+                skjuta på midsommarstångsbygget. Frukosten intogs ute i det
+                vackra sommarvädret och därefter fick damerna sitt lystmäte
+                tillfredställt med ett långt och trevligt besök hos Barbro på
+                Fyra Händer medan vi grabbar kollade in badplatsen och drog
+                några abborrar innan regnet kom. <br />
+                Midsommarbrunschen vart enastående med en antal läckerheter och
+                avslutades med glass och fäska jordgubbar. <br />
+                Dagen avslutades med ett perfekt metarväder och därför åkte vi
+                upp till Ormbäcken där fiskelyckan var fullständig. Smågrabbana
+                på 6 och 8 år, som jag fick introducera i bäckfiskets ädla
+                konst, fick var sin fin bäcköring varav den ena vägde över
+                halvkilot. <br />
+                Jag kan berätta att fiskarnas magar var välfyllda och pojkarnas
+                nyfikenhet stillades med en ingående dissektion av
+                maginnehållet, som uteslutande bestod av insekter av allehanda
+                slag. <br />
+                Väl hemkomna avslutades kvällen i Iljasgården s kök i det
+                härliga knastret från den gamla vedspisen Zenit nr 21 som tjänat
+                sitt syfte i 110 år nu. Dom gjorde bra grejer på den tiden på
+                Sundsvalls Förenade Verkstäder AB, numera Emhart Glas AB och
+                tillverkar maskiner för glastillverkning. <br />
+                Med önskan till alla om ett fortsatt fint och lugnt firande
+                <br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">Snakelake 2011-06-24 22:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                &quot;Hojt <br />
+                Känns som länge sen sist men ni skall veta att jag är nog inne
+                och tittaa allt som oftast...roligt med alla inlägg och främst
+                då Oves och Bengts lite längre kåserier. <br />
+                <br />
+                Först och främst GLAD MIDSOMMAR till er alla! <br />
+                <br />
+                Tack Bengt för de fina orden och att vi får och kan hälsa på
+                &quot;&quot;tant Greta&quot;&quot;. Väldigt roligt oxå att få
+                träffa din lugne bror Bertil efter så många år...har inget minne
+                av att han var så lugn då han var liten... och måste säja att du
+                var en mästare att koka kaffe samtidigt som du tog hand om allt
+                annat inkl potatissättning och maskinhantering och ändå hann med
+                att sitta ner och äta lite av tårtan samt prata lite. <br />
+                <br />
+                Tack &quot;&quot;christin&quot;&quot; för uppvakningen...lite
+                tidigt tycker jag dock :icon41: <br />
+                <br />
+                Tack Rolle för att du slår hemmanet :beerchug: <br />
+                <br />
+                Tack Elis för att du ännu är på benen och hoppas att vi ses här
+                i byn oxå <br />
+                n´Åke&quot;
+              </div>
+              <p class="gb-post-date">2011-06-24 07:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Glad midsommar alla Ormsjöbor i när och fjärran. n´Elis hälsar
+                och <br />
+                skall försöka åka upp till frisören i Ormsjö samt hälsa på i
+                Butiken till <br />
+                veckan.
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-06-24 05:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.com"
+                  >Roland &amp; Ingrid</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Vi vill önska alla Ormsjö bor en härlig midsommar å en lika fin
+                sommar kommer snart opp vi också! <br />
+                GM/ n´Rolle
+              </div>
+              <p class="gb-post-date">M-sel 2011-06-23 12:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Önskar alla läsare på denna sida, en riktigt fin Midsommar!
+              </div>
+              <p class="gb-post-date">2011-06-22 10:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">christin</h2>
+              <div class="gb-post-text">
+                HIPP, HIPP HURRAAAAA!!!!!!! För Åke på hans stora dag.
+              </div>
+              <p class="gb-post-date">svanaby 2011-06-15 23:44</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Det är så här att om man råkar ha till granne, ha som kompis
+                eller till och med som moster en sådan förunderlig människa som
+                a´Greta så är det vi som har förmånen att besöka henne som ska
+                tacka!!!!
+              </div>
+              <p class="gb-post-date">Östra Ormsjö/Lövånger 2011-06-15 10:52</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Jag vill här och nu tacka de otroligt vänliga och snälla
+                grannar, som mor Greta har i Ingrid och Roland, Ulla och Åke
+                (Helges och Ainas ättlingar. <br />
+                Ofta när de är hemma i Ormsjö, så besöker de morsan och har med
+                sig sitt eget hembakta tunnbröd. <br />
+                Även när de kommer utan tunnbrödet är de lika snälla och
+                omtänksamma. <br />
+                <br />
+                Nu idag när jag var hemma i Ormsjö för att sätta potatisarna i
+                jorden, så vilka är det som kommer till mor Greta om inte just
+                dessa trevliga grannar. <br />
+                De sjöng i farstun så det ekade, de kom med en hembakt
+                jordgubbstårta och bjöd på, (även jag och Bertil fick smaka).
+                <br />
+                Ingrid och Ulla dukade fram porlinet och serverade oss alla
+                detta goda fika. <br />
+                Tack så hemskt mycket för er godhet och omtanke för morsan.
+                <br />
+                Hon lever länge på dessa glada pratstunder med &quot;&quot;Ainas
+                barn&quot;&quot;, hon berättar gärna om dessa besök.&quot;
+              </div>
+              <p class="gb-post-date">Kyrkståsjö 2011-06-11 09:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Ja, då var Vi inne i början av Juni. +25° och inte ens
+                skolavslutning, häggen blommat färdigt. Hur ofta har detta hänt?
+                Hörde att Vilhelmina hade 11° varmare än normalt denna tid. Som
+                dom förutspått, så verkar det då inte stämma, att vi är på väg
+                mot en ny istid..... <br />
+                <br />
+                Hoppas att Ni/Vi alla får en sådan fin sommar som man hade som
+                liten, var på badstranden hela dagarna och blev gyllenebrun.
+                Morsan kom och leta oss, trodde nog att vi rymt. Det var tider
+                det. <br />
+                <br />
+              </div>
+              <p class="gb-post-date">2011-06-08 11:06</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Hej på er alla läsare av gästboken. <br />
+                Solen skiner i den kalla vinden, försommaren är här, men inte
+                värmen. <br />
+                Ändå växer gräset och träden står gröna, skolavslutningarna
+                närmar sig och sommaren kommer, det är ett som är säkert. <br />
+                <br />
+                Jag har idag fått en tidning i min hand, en tidning som kanske
+                inte alla känner till eller läser/läst. <br />
+                Den heter &quot;&quot;Kvällsstunden&quot;&quot;, och är en
+                veckotidning i tablioidformat. Mycket läsvärt och intressant
+                läsning i den. <br />
+                <br />
+                Den 13 maj utkom nummer 19 av tidningen. Orsaken till att jag
+                fick just denna tidning var, att det är ett helsidesreportage om
+                den förfärliga Ormsjöolyckan 1936. <br />
+                De har skrivit om olyckan eftersom det i år är 75 år sedan många
+                familjer i Ormsjö med omkringliggande byar drabbades av det
+                förfärligaste man kan tänka sig. Att förlora en familjefar, en
+                make, en son är vad jag kan tänka mig det värsta som kan hända
+                alla nära och kära. <br />
+                <br />
+                Tyvärr har jag kanske i likhet med många andra i bygden inte
+                kommit ihåg denna dag, den 12 maj, 75 års-dagen av
+                olyckshändelsen. Jag skäms ganska mycket över detta, man borde
+                ha haft de omkomna och de överlevande, de drabbade familjerna i
+                tankarna denna dag. <br />
+                <br />
+                Jag kan varmt rekommendera de som ännu inte köpt eller på annat
+                sätt läst boken om Ormsjöolyckan, att den finns att köpa på
+                Ormsjödalens ICA för en billig penning. <br />
+                Nu i hemvändartider och semestertider är det tillfälle att köpa
+                den på affären. <br />
+                Den är ett historiskt dokument över den största tragedi, som
+                drabbat så många i Ormsjöbygden. <br />
+                När man läser den och med eftertanke försöker sätta sig in i
+                just den dagens stora tragedi som drabbade familjerna i bygden,
+                så kommer en respekt, saknad och förtvivlan fram i sinnet.
+                Tankarna går till de drabbade familjerna <br />
+                <br />
+                Tanken som jag ofta får fram och frågor, som jag inte kan låta
+                bli att ställa mig är: &quot;&quot;Hur hade de drabbade
+                familjerna utvecklats och varit sammansatta då och nu, hur hade
+                bygden utvecklats och hur hade glädjen och sammanhållningen i
+                bygden varit då och nu, om inte tragedin inträffat?&quot;&quot;
+                <br />
+                <br />
+                Om någon läsare av detta inlägg vill komma i kontakt med
+                redaktionen för &quot;&quot;Kvällsstunden&quot;&quot; för ev
+                efterbeställning av nummer 19 av den 13 maj, så är deras
+                hemsida: <br />
+                <a href="http://www.kvallsstunden.se">www.kvallsstunden.se</a>
+                <br />
+                Tidningen kostar ca 20 kronor. <br />
+                <br />
+                God fortsättning på sommaren.&quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-06-04 11:15</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Roland Edström</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej på dig Ove <br />
+                <br />
+                ang.foton slå en signal till mig <br />
+                ordf.för O.IF.Uven Roland E <br />
+                070-3263495
+              </div>
+              <p class="gb-post-date">Dorotea 2011-05-31 13:03</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Med hänvisning till föregående
+                &quot;&quot;talare&quot;&quot;: Finns den boken att köpa och i
+                så fall var?&quot;
+              </div>
+              <p class="gb-post-date">Lövånger/Östra Ormsjö 2011-05-29 10:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                I söndags kom tornsvalorna, och dom undrar också om det blir
+                någon <br />
+                sommar med Ormsjödag i år. Skulle va kul att få veta något om
+                fotona <br />
+                från 250-årsjubileet. Eller om man kan använda dom som dom är
+                för <br />
+                en ev. utställning. Kan själv tänka mig att hjälpa till med en
+                sådan. <br />
+                <br />
+                Vill också slå ett slag för Erik Jonssons bok De första Ormsjö
+                utvandrar- <br />
+                na. Kanske det skulle gå ordna en träff där Erik kunde berätta
+                något om <br />
+                våra förfäder och deras öden och äventyr. Men även andra skulle
+                kunna <br />
+                berätta om händelser i sin släkt eller om byn.
+              </div>
+              <p class="gb-post-date">Göteborg 2011-05-24 03:39</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/8">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <span aria-current="page">9</span>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/10">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

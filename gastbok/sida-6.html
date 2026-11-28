@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 6 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:osten@ormsjo.com">Ekonomiska föreningen</a>
+              </h2>
+              <div class="gb-post-text">
+                En GOD JUL och ett GOTT NYTT ÅR tillönskas Er alla. <br />
+                <br />
+                Ormsjödalens Ekonomiska förening<br />
+                och Ormsjödalens ICA<br />
+                <br />
+                Östen
+              </div>
+              <p class="gb-post-date">Sandared 2012-12-20 12:37</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin Mikaelsson</h2>
+              <div class="gb-post-text">
+                En God Jul och Ett Gott Nytt År önskar jag alla som jag känner
+                och som känner mej!!<br />
+                <br />
+                En speciell hälsning till Niklas, så himla glad Morbror Evert
+                skulle vara och är när han ser hur fint hans lilla hus har och
+                kommer att bli!!<br />
+                <br />
+                Köper man en glad gris ifrån Andersnäset så är den lika god som
+                grisarna "Himmifrån". Vi hade Faff som slaktare och det var
+                också en fröjd att få vara med, bara man fick tag på rompdraget
+                nog fort så att man inte missade så mycket.
+              </div>
+              <p class="gb-post-date">Svanaby 2012-12-19 08:41</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:evacat59@hotmail.se">Evacatrin</a>
+              </h2>
+              <div class="gb-post-text">
+                Önskar,den alltid så trevliga/hjälpsamma,personalen på
+                Ormsjödalens ICA-handel en God Jul och ett Gott Nytt År !!!<br />
+                Evacatrin
+              </div>
+              <p class="gb-post-date">Dorotea 2012-12-17 22:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Förr i tiden så hade man slaktat den eget uppfödda grisen lagomt
+                till<br />
+                jul. Ville Larsson i Knaften var gårdsslaktare, och som seden
+                var på den<br />
+                tiden så skulle det vara både en eller flera slaktarsupar. När
+                det var<br />
+                färdigt så brukade Ville alltid säga, att det var en ovanligt
+                trevlig gris i år. Och om inte grisarna var trevligare förr, så
+                var dom betyd-<br />
+                ligt godare. Önskar alla Ormsjöbor i när och fjärran en riktigt
+                Trevlig<br />
+                Jul och Ett Gott Nytt År.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-12-17 13:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Lucia-morgon: Vid 6 tiden så snöade det och var -7,5°C. Nu vid
+                skrivande stund har tempen blivit -4,3°C och faller bara några
+                flingor, börjat blåsa lite också.<br />
+                <br />
+                Ha en bra Lucia-dag!
+              </div>
+              <p class="gb-post-date">2012-12-13 07:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                En liten väder-rapport från Västra Ormsjö.<br />
+                Lördag: -8,7°C och det faller lite flingor av snö, nordlig
+                vind.<br />
+                <br />
+                Torsdag: Det SNÖAR!!! Behövs, för att isolera marken från
+                svallis!<br />
+                Samt isolera husgrunden.<br />
+                <br />
+                Just nu så befinner sig temperaturen på -15,3C och det är
+                halvklart. Solen har dock kunna visa sig i några timmar
+                iaf....<br />
+                <br />
+                Snödjupet: Några få centimeter finns det väl. Mera verkar det
+                vara söderut! Vi vill också ha snö, så att marken isoleras och
+                inte bara djupfryses. Var upp till Bäcka och det verkar som att
+                det kommer att bli problem i vattendrag, om inte det kommer
+                SNÖ!!! Sväis kallas det väl för... God fortsättning till er
+                alla!
+              </div>
+              <p class="gb-post-date">2012-12-04 12:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:larsove_karlsson@hotmail.com">LarsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack Bengt.Bra avslut på detta.En GodJul till alla
+              </div>
+              <p class="gb-post-date">2012-12-04 10:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Heder och stort TACK till samtliga personer, boende och
+                hemvändande Ormsjöbor, som under hela året i olika former
+                engagerar sig i vår hemby.<br />
+                <br />
+                Vi skall samtliga vara glada och tacksamma, att det finns
+                eldsjälar som vill arbeta både inom och utanför föreningarna,
+                frivilligt och utan egen vinning för byns bästa och byns trevnad
+                och bevarande.<br />
+                Vi som inte är bofasta i byn, men ändå med kär och längtande
+                känsla, åker hem och besöker våra nära och kära, eller turistar
+                under årets olika tider, kan inte nog uppskatta er engagerade
+                frivilliga.<br />
+                Tänk bara på hur många timmar och dagar som läggs ner på
+                affärens bevarande, på skolans drift, FH:s drift m m.<br />
+                De eldsjälar som inte direkt märks utåt i allas ögon, men vi vet
+                att ni finns, får sällan eller aldrig något beröm, men ni skall
+                veta, att även ert arbete och intresse märks. Detta beröm förtar
+                inte samma beröm till alla er som vi ser och vet arbetar
+                synligt.<br />
+                Jag vet, att mycket arbete ligger i planeringar, administration,
+                möten och personliga kontakter under året, bara för att vi,
+                hemvändare och alla fast boende, skall få njuta av och kunna
+                beskåda vår fina hembygd.<br />
+                <br />
+                Dessutom har vi frivilliga enskilda personer i byn, vilka på
+                olika sätt hjälper de äldre boende i Ormsjö. Det kan vara för
+                dessa frivilliga "småsaker, självklart och naturligt" (enligt
+                dem själva), men inte för oss andra. Vi, som har förmånen att få
+                denna hjälp, kan inte nog uppskatta er. Ni ger oss "på avstånd"
+                en trygghet och glädje. Ni är guld värda för oss, som inte bor
+                hemma jämt.<br />
+                <br />
+                Jag vill se en positiv och gemensam uppslutning kring allt som
+                rör Ormsjö och all den service i olika former vi kan njuta av
+                och använda oss av, ICA-affären, skolan, Folkets Hus, kapellet,
+                fotbollsplanen, skidspår, minnesmärket m m, m m.<br />
+                <br />
+                Tack alla ni eldsjälar, ni är ett föredöme.<br />
+                <br />
+                Glad och fridefull advent och God Jul och Gott Nytt År till er
+                alla.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-12-03 11:02</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:Larsove_karlsson@hotmail.com">LarsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                RE: Åke Johansson.<br />
+                Du säger att folk sitter i stugvärmen och gnäller och inget
+                gör.Tror du får be Ormsjö folket om ursäkt.Ett exempel sommar
+                utvandrarana som kommer hem på sommaren och tycker vissa saker
+                som att det ska vara dans på sommaren så man får träffas,det
+                fiaxades dans i sommar ,det kom ca 50 st,det blir Ebberös bank
+                till slut,då alla verkar ha roligt hemma när det ordnas något.
+              </div>
+              <p class="gb-post-date">2012-12-03 07:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Svar till Lars-Ove och de övriga.<br />
+                Jag vet att frivilliga krafter har gjort ett bra arbete.<br />
+                <br />
+                Det verkar som att kommunen inte ska äga fastigheter för de
+                låter de förfalla. Samma sak gällde Borga hotellet att de sålde
+                i tid. Enligt uppgift bl.a från min fader som var ordförande i
+                byggnadsnämnden och vi hade hårda duster om underhåll mm. Han
+                erkände att hotellet höll på att förfalla och detbehövdes
+                reperation under hans tid och att vissa fönster höll på att
+                "ramla" ut. Han erkände att det var ekonomin som styrde, men en
+                stor motståndare var ideologin inom ett viss parti<br />
+                att samhället skulle äga. det kan ju diskuteras, men man får
+                inte tumma på underhållet.
+              </div>
+              <p class="gb-post-date">sollentuna 2012-12-02 21:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:LarsOve_karlsson@hotmail.com">LarsOve</a>
+              </h2>
+              <div class="gb-post-text">
+                RE: Åke Johansson.<br />
+                Beträffande att ta fram papper och penna och söka bidrag,vill
+                jag informera dig att det är precis det styrelsen för Uven har
+                gjort,det är instalerats luftvärme pumpar i ormsjö Folkets
+                hus,frivilliga personer har målat om toaletter mm.Många idiella
+                timmar har Lars Erik,Ulf med flera gjort.
+              </div>
+              <p class="gb-post-date">2012-12-02 13:02</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjödalens ekonomiska förening</h2>
+              <div class="gb-post-text">
+                Med anledning av frågetecknen angående Ormsjö skola så kommer
+                här<br />
+                några klargörande.<br />
+                Skolan ägs av Dorotea koommun.<br />
+                Ekonomiska föreningen har en överenskommelse med kommunen
+                angående <br />
+                driften som bl.a. innebär att kommunen skall svara för yttre
+                underhåll.<br />
+                Kommunen har nu sagt upp avtalet som går ut 2014-01-01.<br />
+                Anledningen är att kommunen skall sälja skolan. Kommunen räknar
+                väl<br />
+                med att få in några kronor på försäljningen.<br />
+                Kommentar:<br />
+                Skolan är en viktig del av besöksnäringen i kommunen, besökarna
+                är<br />
+                mycket köpstarka norrmän, italienare, tyskar m.fl.<br />
+                De är en viktig del som underlag för ICA-affären i byn, men är
+                också<br />
+                en viktig del för affärer i Dorotea och för näringar runt
+                besöks-<br />
+                verksamheten.<br />
+                Det kan också tilläggas att allt sköts av Lars-Erik och hela
+                ekonomiska<br />
+                föreningens styrelse. Detta utan ta ut en enda krona i
+                ersättning <br />
+                eller arvode. Det kan ju jämföras med vad turistbyrån i Dorotea
+                kostar.<br />
+                För affären och hela bygden är det en stor förlust om
+                kommunen<br />
+                genomför beslutet angående skolan<br />
+                <br />
+                Ormsjödalens ekonomiska förening<br />
+                Östen Frännlid<br />
+                ordf.
+              </div>
+              <p class="gb-post-date">Sandared 2012-12-02 12:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Du har rätt Ove, det blir allt för fort tyvärr tomma hus i byn
+                med omnejd. Och detta går fort. Den minskande befolkningen gör
+                ändå storverk och underverk med alla frivilliga insatser utifrån
+                vars och ens möjligheter på allas vår ICA-affär. Det är
+                glädjande att, när man är hemma och går på affären, få se den
+                iver och glädje som sprids både av den fina personalen och, vid
+                olika tillfällen, alla de frivilliga krafterna.<br />
+                Stort tack till alla dessa, ingen nämnd och ingen glömd.<br />
+                <br />
+                Vad gäller de lokaler som byn har tillgång till och som ägs av
+                olika sammanslutningar genom medlemsskap eller andelsbevis, så
+                kan en första tanke uppstå: Behöver byn dessa?<br />
+                Ja, svarar jag, utifrån det förflutna, dagens och
+                förhoppningsvis framtidens perspektiv. Alla våra föräldrar och
+                tidigare generationer har på olika sätt bidragit till såväl
+                skolans, Folkets Hus som Kapellets tillkomster och användande.
+                De arbetade och slet för byns bästa, gjorde stora uppoffringar.
+                Det är kanske vårt ansvar och vår plikt att förvalta det som
+                våra förfäder under olika tider och förutsättningar givit till
+                oss <br />
+                Folkets Hus har sina lokaler som används i olika sammanhang,
+                fester, träffar, danser m m. <br />
+                Kapellet har sin speciella plats, används tyvärr alltför lite,
+                men detta beror oftast och till stor del på pastoratets minskade
+                intresse och utbud. Det har dock under senare tid använts av
+                byborna både i glädje och sorg.<br />
+                Skolan är väl den av dessa tre byggnader som numera används
+                kanske oftast, boende, fester och familjesammankomster.<br />
+                <br />
+                Håller med dig Ove om att det frivilliga ledningsarbetet för
+                dessa tre byggnaders bevarande har avtagit. Det är svårare och
+                svårare att rekrytera, kanske beroende på den minskande och
+                åldrande befolkningen i byn.<br />
+                Dock kan vi "utflyttade" ormsjöbor på olika sätt visa vårt stöd
+                till alla de frivilliga, som drar det stora och tunga lasset för
+                byns bevarande och fortsatta trevnad.<br />
+                Själv har jag under lång tid och vid olika tillfällen lovat att
+                ställa mig till förfogande och ställa upp för kapellets
+                bevarande. Många bybor och utflyttade kommer till mig och frågar
+                hur det går. Många är intresserade av historiken och
+                framtiden.<br />
+                Jag har dock tillsammans med Ulf, Mats-Erik och Anna-Märta stått
+                ganska ensam, kan bara hoppas på en förändring.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-12-01 06:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Tycker nog att det är smula förmätet att vi utflyttade Ormsjöbor
+                börjar<br />
+                kräva att allt ska vara som förr, utan att ta hänsyn till att
+                det har <br />
+                blivit många tomma hus under senare år. Trots detta har byn
+                kunnat hålla<br />
+                affären öppen och det med tusentals ideella arbetstimmar. <br />
+                <br />
+                Vid den trevliga middagen som lys och intresseföreningen bjöd
+                byn på i<br />
+                höstas kom frågan upp om att det behövs fler som ställer upp och
+                åtar <br />
+                sig uppdrag för att besätta dom styrelser som verkar i bygden.
+                Tyvärr<br />
+                så var intresset mer än svalt. Den fråga som kom upp var att att
+                lägga<br />
+                ner, omorganisera och slå ihop. Frågan kvarstår dock om det ändå
+                finns<br />
+                tillräckligt många intresserade för att driva verksamheten på
+                färre styrelser. <br />
+                <br />
+                Tycker att dom som kräver skolans och kapellets bevarande bör
+                åta sig <br />
+                jobbet i dom styrelser som skall sköta densamma. Tycker själv
+                att prio<br />
+                för Ormsjöbygden bör vara att lägga all kraft åt att behålla
+                byns affär<br />
+                och Folkets hus som båda är omistliga för bygden och väl
+                underhållna.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-11-30 22:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Det är bedrövligt när jag läsar om alla insändare angående
+                Kapellt och Skolan. I stället för att kasta "skit" mot varandra
+                så måste Ni i byn göra något åt eländet. Man kan inte sitta i
+                stugvärmen och väntar att någon annan ska utföra arbetet som
+                väntar. <br />
+                <br />
+                Många andra byar söker medel för att ågärda något i byn och de
+                ska Ni också göra.Det är bara ta fram papper och pennan. <br />
+                <br />
+                Vem äger egentligen Skolan? Det måste finna några handlingar som
+                visar vem som är ägaren. Ägaren är skyldig att vårda egendomen.
+              </div>
+              <p class="gb-post-date">Sollentuna 2012-11-30 18:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Vill passa på att hälsa alla läsare: EN RIKTIGT TREVLIG 1:A
+                ADVENTSHELG!<br />
+                <br />
+                Just nu i skrivande stund, är det -7,9°C och några flingor som
+                faller och en ostlig vind!
+              </div>
+              <p class="gb-post-date">2012-11-30 16:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Hojt Åke och alla andra.<br />
+                Idag torsdag har vi ca - 7 och snålblåst, ruggigt kallt att vara
+                ute och sätta upp adventstillbehören på granar och annat.<br />
+                Ingen snö, kanske 1 cm, i början av veckan hade vi barmark, och
+                detta sedan 2 - 3 veckor tillbaks.<br />
+                <br />
+                Nog väderprat nu och till viktigare saker.<br />
+                Du Åke tar upp två viktiga ärenden för oss i och från Ormsjö.
+                Skolan och kapellet.<br />
+                Vad gäller skolan så verkar ingen vilja prata klartext, det
+                insinueras och spekuleras, vilket bara förvärrar allas tankar
+                och misstankar. <br />
+                Det vore hedervärt av den eller de som har saklig och riktiga
+                fakta om skolan, pengar, ägande och ev försäljning om de kunde
+                prata klarspråk.<br />
+                Utan relevanta och riktigt underbyggda fakta, så är det hart när
+                omöjligt för oss andra att ta ställning och försöka påverka
+                skolans bevarande i Ormsjö, en skola som vi alla har en
+                anknytning till.<br />
+                Jag röstar för skolans bevarande.<br />
+                <br />
+                Så till ditt andra ärende, kapellet.<br />
+                Som de flesta känner till så är det bara en tidsfråga innan det
+                går till förgängelsen, men vi har några år på oss att förhindra
+                detta.<br />
+                Ett ovillkortligt förbehåll i så fall, är att det finns enighet
+                om att denna kulturskatt skall bevaras till eftervärlden och
+                kommande generationer.<br />
+                Jag har flera gånger försökt sprida information om kapellet och
+                dess historia. För intresserade kan ni läsa en kortare version
+                av historien under länken till vänster, "Ormsjö kapell".<br />
+                Vidare har jag i många inlägg på "Forumet" och här redogjort för
+                alla de möjligheter som då fanns och kanske fortfarande finns
+                för ekonomiska bidrag till upprustning. Detta förutsätter dock
+                att Dorotea-Risbäck pastorat samarbetar med Stiftelsen Ormsjö
+                kapell fullt ut med ansökningar och annat.<br />
+                Redan 2004 tog jag upp frågan vid årsmötet för Ormsjö Byamän,
+                fick visst stöd, men ifrågasattes av någon eller några
+                deltagare.<br />
+                Något år efter detta, på sommaren,så inbjöd jag och några andra
+                till information om kapellet och möjligheterna. Det kom 2 från
+                Kristinehamn, 1 från Mellansel, 1 från Ormsjö och jag. <br />
+                Större var inte intresset då. Efter dessa motgångar avtog
+                åtminstonde mitt intresse gradvis. Som tur är har vi Anna- Märta
+                som den stora eldsjälen för kapellet. Tack Anna - Märta för ditt
+                stora engageman.<br />
+                <br />
+                Jag står gärna till förfogande om intresset skulle vakna i sådan
+                omfattning att det är meningsfullt, inte bara 4 deltagare.<br />
+                <br />
+                Debatten bör fortsätta.<br />
+                <br />
+                Ha en bra 1 advent alla läsare.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-11-29 18:09</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ullaakeban@live.se">Åke Ban&#039;er</a>
+              </h2>
+              <div class="gb-post-text">
+                Hojt Kjell och alla andra Ormsjöbor i när och fjärran <br />
+                Nu är visst vintern i antågan med värsta busvädret...åtminstone
+                om man ska tro kvällspressens braskande löpsedlar. Läste till
+                min förvåning att Sverige anfalls av oväder med kaosförtecken
+                från tre olika håll, så gott folk håll i hatten. 😉<br />
+                Norrut kommer det från Norge och söderut från England och här i
+                mitten kommer det som vanligt från Ryssland.<br />
+                Har sett dessa löpsedlar med lite olika varianter om det
+                kommande ovädret några dagar nu och blir lika förvånad. <br />
+                Tydligen händer det inget annat som är värt att skriva om iaf
+                enligt kvällspressens redaktörer...tur att man inte kastar bort
+                pengar på dessa skräptidningar.<br />
+                <br />
+                Jag litar på dig Kjell...och du har inte gått ut med några
+                varningar än iaf.<br />
+                Blir iaf härligt med lite vinter och kyla nu lagom till första
+                advent och skyltsöndagen...då infinner sig julstämningen.<br />
+                Själv har jag passat på att hugga julgranarna idag...innan snön
+                kommer så att de blir godkända då de kommer in.<br />
+                Jag kommer alltid ihåg de gånger man tvingades ta granen då den
+                var täckt av snö. De kunde se väldigt fina ut där ute i skogen
+                täckta med snö, men då de kommit in och tinat av hände det
+                ibland att de ej blev godkända då det saknades kvistar och
+                färgen gick mer i rött än grönt. Förresten så skall vi inte ha
+                någon gran inne...men däremot två stycken ute istället. De lyser
+                upp så fint ute på altanen bakom huset där alla tomtar och troll
+                håller till och firar hela tiden ända in på det nya året. Har
+                dock huggit en väldigt grön, jämn och fin gran åt dottern som
+                bor i Nolby och där skall vi fira julen i år.<br />
+                Granarna tar jag på lämpliga ställen där det behöver röjas lite
+                på "vår egen mark", dvs inom kommunens skogsskifte. Tycker mig
+                kunna göra så med gott samvete efter att ha bott och betalt
+                skatt i denna kommun i snart femtio år.<br />
+                <br />
+                Nog om väder och julgranar men jag blev lite orolig då jag läste
+                dialogen på Forumet om skolan!? Vad är på gång?<br />
+                Mina tankar kommer då osökt in på kapellet och klockstapeln som
+                också är i stort behov av underhåll.<br />
+                Uppenbart är att både skolan och kapellet, som båda är en stor
+                del av byns historia, kräver omfattande åtgärder för att de
+                skall kunna bevaras och nyttjas i framtiden. Detta medför mycket
+                stora kostnader och för genomförandet behövs en samsyn och stort
+                engagemang från främst alla verksamma bybor men även support
+                från alla i förskingringen. <br />
+                Vad jag kan förstå så är möjligheterna små att uppbringa de
+                resurser som krävs för ovanstående!?<br />
+                Vilka andra möjligheter finns för att rädda denna del av byns
+                historia?<br />
+                Tvingas vi att börja vänja oss vid tanken att denna del av
+                historien måste gå i graven till förmån för alla de andra
+                objekten förvaltas av byborna genom de olika föreningarna?<br />
+                Eller finns det någon annan lösning runt hörnet?<br />
+                <br />
+                Bävar inför svaren och kommentarerna på detta...vill iaf önska
+                alla en fin 1:a Advent med många ljus och mycke värme.<br />
+                n&#039;Åke
+              </div>
+              <p class="gb-post-date">Sundsvall 2012-11-27 21:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Lördag: Det spöregnar: TREVLIG HELG!!!!!
+              </div>
+              <p class="gb-post-date">2012-11-24 14:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Det är nu fredagen den 23:e november och kan meddela, att det är
+                +3,4°C ute och den snö som fallit, tinar bort så sakteliga.
+                Otroligt mörkt &amp; tråkigt väder, kan detta påverka trötthet?
+                Själv, så är jag så kvällstrött och känner när jag stiger upp på
+                morgonen, att jag ej sovit ut rejält!<br />
+                <br />
+                Bäckar, myrar, åar, -ja, alla vattendrag är fyllda till brädden!
+                Hua, det närmar sig advent, då skall det ju vara vitt &amp;
+                fint, plus att det är några minusgrader iaf......<br />
+                <br />
+                Ha en fin helg!
+              </div>
+              <p class="gb-post-date">2012-11-23 18:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                PS: Jag har varit i kontakt med Banken och meddelat detta falska
+                mail som cirkulerar. Skickade in en logg på spårningen. Dom blev
+                glad att få loggen! DS:<br />
+                <br />
+                VARNING: Det har skickats ut ett mail från Handelsbanken. Det är
+                så att dom vill att man skall uppgradera kontot, men detta är
+                inte Handelsbanken själva. Detta mail är utskickat från
+                Singapore.<br />
+                <br />
+                Så, var vänlig att INTE öppna detta mail och INTE fylla i något!
+                Kallas PHISHING detta, konton kapas och pengarna försvinner från
+                kontot.<br />
+                <br />
+                RADERA MAILET OMEDELBART!<br />
+                <br />
+                Fortsatt bra kväll/helg iaf...
+              </div>
+              <p class="gb-post-date">2012-11-16 17:22</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                VARNING: Det är så att ICA har blivit kapat och lovar pengar
+                till kund/kunder på Facebook! Kan också hända att någon/några
+                får mail om detta ? Rekommenderar att INTE öppna/dela detta, då
+                det kan förekomma spam/virus.<br />
+                <br />
+                Mer läsning finns på Aftonbladet! Bara en information:<br />
+                <br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2012-11-12 17:43</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Nu 3,3° C, kl. är nu 16,35.............<br />
+                Vädret växlar snabbt, ju i skrivande stund, så visar tempmätaren
+                +2,4° C. Prognosen säger att det kommer att vara varmt denna
+                helg!<br />
+                <br />
+                Är det vinter, så skall det vara lite snö iaf. och ca: 5-10°,
+                samt vindstilla. Då är vintern som bäst.😉
+              </div>
+              <p class="gb-post-date">2012-11-10 13:04</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Fredag kväll: -4,1° C och det snöar, små flingor, men tätt
+                mellan dessa....... :-(<br />
+                Fredag morgon: -17° C, tur man hitta motorvärmarkabeln! Bredsele
+                mätstation registrerar -22,5° C<br />
+                <br />
+                Torsdag morgon: -7° C och vitt, vitt ute, ljust &amp; fint,
+                solen håller på att stiga upp i horisonten.<br />
+                <br />
+                Onsdag morgon: +0,8° C och har snöat på bra, kommit ca: 20 cm
+                blötsnö.<br />
+                <br />
+                Måndagen den 5:e November! Har varit en strålande fin dag med
+                sol, lite nysnö som fallit och gav en ljusare ton. Nu i kväll så
+                kryper -tecknet vidare. Just nu -7,5° C och det har sagts, att
+                det kan bli upp emot -20° C.<br />
+                Hm.... Måste nog leta fram kabeln för motorvärmaren till
+                bilen.<br />
+                Ja, Vi har ju inget annat att vänta oss, snö &amp; kyla,
+                tyvärr!<br />
+                Ha en fortsatt fin vecka framöver: Trots kylan, så sänder jag
+                VARMA hälsningar till er alla.
+              </div>
+              <p class="gb-post-date">2012-11-05 17:04</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Trevligt att ni två, Kjell i första hand och du Ove, håller
+                denna gästbok "gående". Jag tycker om att läsa om "dagens
+                väder", som förflyttar mig till "Anna-Britas" och låter mig på
+                håll uppleva hur det är där i läsande stund. Det är också,
+                ibland...., trevligt att höra hur ni göteborgare har det,
+                beskrivningarna om tidiga blåsippor och krokusar till trots. Vi
+                här uppe vet ju att det blåser småspik där nere ibland, så det
+                blir till syvende og sist en sorts balans. Ha det gott!
+              </div>
+              <p class="gb-post-date">Lövånger 2012-11-01 21:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Idag är det Allahelgonadagen och på lördag Alla helgons dag.
+                Själv så<br />
+                brukar jag förlägga båda dessa dagar på sommaren, där jag under
+                några timmar på Dorotea kyrkogård brukar hälsa på mina
+                släktingar, vänner och<br />
+                bekanta. På något vis bevarar man minnet bättre från människor
+                som man<br />
+                träffat för mycket länge sedan och normalt inte tänker så ofta
+                på.<br />
+                <br />
+                Idag är också en speciell dag. Idag för 1 år sedan så avled
+                "Knaftar-<br />
+                kungen" Elis Persson. Han var född den 26/1 1911 och dog 1/11
+                2011.<br />
+                Elis är begravd i familjegraven, men har ännu inte fått någon
+                egen sten.<br />
+                Trots att vi inte var släkt, så satte Elis outplånliga intryck
+                på mig.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-11-01 13:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Sådärja. Nu har det blivit lite vitt på marken. Dock ej mycket,
+                men lite ljusare blev det.<br />
+                Typiskt, att efter man har sett sidensvansen, så kommer det
+                snö.<br />
+                Ha en fortsatt bra vecka!<br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2012-10-16 16:10</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Snö i antågande? Sidensvansen är nu här och äter upp alla
+                överblivna vinbär! Laddar energi, för att flyga söderut. Såg att
+                Borgafjäll fått helvit matta i morse. (God syn)😉<br />
+                <br />
+                Nä, det var på VK-sidan, som Bertil hade tagit fotot!<br />
+                Önskar alla en fin höst!
+              </div>
+              <p class="gb-post-date">2012-10-14 11:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Efter 10 veckor i Ormsjö har jag nu återvänt till mitt
+                vinterviste. Med<br />
+                en kall inledning och avslutning får jag nog ändå vara nöjd med
+                vädret<br />
+                i denna sommar. Växtligheten har slagit rekord och småfåglarna
+                har varit<br />
+                mycket lyckosamma med sin häckning. Värre har det varit med
+                ugglorna som<br />
+                inte fick några ungar i brist på gnagare. Tornfalken har däremot
+                klarat<br />
+                sig bättre. Tranorna och fiskgjusen har nog legat på status quo.
+                Höjd-<br />
+                punkterna denna sommar var att få se fiskgjusen dyka från 40 m.
+                höjd<br />
+                och fånga ett byte. Och att på 5 m. håll få sällskap med en
+                simmande<br />
+                bäver 200 m. vid sidan av motorbåten.<br />
+                <br />
+                Vill även tacka alla Ormsjöbor för stor gästfrihet och trevliga
+                möten.<br />
+                Ett speciellt tack, till er som jobbar och kämpar med och för
+                affären.<br />
+                Ett stort tack, även till er alla som håller byn öppen och
+                underhåller<br />
+                husen. Förhoppningsvis så får vi träffas nästa sommar, och då
+                skall vi<br />
+                önska oss lite bättre väder. Min fru Erna och jag önskar er alla
+                en fin<br />
+                höst till att börja med.
+              </div>
+              <p class="gb-post-date">Göteborg 2012-09-23 11:12</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Västra Ormsjö den 22:a September!<br />
+                Natten har bjudit på frost, närmare bestämt -2,5°C. Morgonen
+                började med dimma över sjön och på höglänt terräng, så
+                småningom, så började solen att värma upp luften en aning och
+                det har idag, erbjudits SOLSKEN som aldrig förr.<br />
+                Just nu så var det +10,3°C i skuggan, inte fy skam det, denna
+                ljuva höstafton.<br />
+                <br />
+                Önskar eder en fin helg och sola inte för hårt bara!<br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2012-09-22 13:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin</h2>
+              <div class="gb-post-text">
+                NU är det bäst att jag gör rättelse angående H U R många ungar
+                björnhonan hade innan någon annan gör det...<br />
+                <br />
+                Det var 1 björnhona med 3 ungar och det räcker till det
+                också...<br />
+                <br />
+                Kram!
+              </div>
+              <p class="gb-post-date">2012-09-22 08:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin</h2>
+              <div class="gb-post-text">
+                Kära hjärtanes, det är nästan så att man inte riktigt förstår
+                vad man läser.... fast å andra sidan så får ni tänka positivt,
+                det finns några som haft lite att göra med att påpeka
+                stavfelet.<br />
+                Annars så hoppas jag att ni har lika fint väder som vi har i
+                Svanaby, det är helt fantastiskt ute. Jag har alldeles nyss
+                kommit hem efter att ha varit ute med min lapphund Moppa och vi
+                har mött en björnhona och 4 ungar!!! Som ni förstår så gick det
+                bra men det känns häftigt fortfarande. Hon tog det förnuftiga
+                beslutet att vända med sina ungar och det gillar jag. Fick inget
+                "bendaller" det hade jag nästan trott.<br />
+                <br />
+                Kramar till dej Helén och alla andra som jag känner!!
+              </div>
+              <p class="gb-post-date">Svanaby 2012-09-22 07:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ica Nära Ormsjödalen</h2>
+              <div class="gb-post-text">
+                Ang. Strömavbrottsmeddelandet så beklagar vi stavfelet, för fram
+                stavas bara med ett m, men vi hoppas att budskapet förstods
+                ändå.<br />
+                Och till er som påpekat stavfelet, kan vi bara säga förlåt att
+                ni inte förstod vad vi menade.<br />
+                Mvh <br />
+                Styrelsen/ Helén
+              </div>
+              <p class="gb-post-date">2012-09-18 16:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Styrelsen</h2>
+              <div class="gb-post-text">
+                Det är ett planerat strömavbrott i vissa delar av Västra Ormsjö
+                torsdagen den 20 september kl. 10,00 - 14,00. Därför tvingas vi
+                att hålla butiken stängd framm till kl, 14,00 och du kommer ej
+                hellre att kunna tanka under den tid strömavbrottet pågår.<br />
+                <br />
+                Styrelsen
+              </div>
+              <p class="gb-post-date">V.Ormsjö 2012-09-18 06:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Det finns något som heter Artificiell intelligens! Ett program
+                som läser in vad som skrivs och kan då spara denna information.
+                Den/De som testat Telia´s Hemsida, ser att det finns en gumma
+                där, som svarar på frågor och man kan få svar, om inte det är
+                ett nytt ord man skriver in och hon ej detta kan tolka, så
+                frågar hon igen. I och man har skrivit in ett ord, så sparas
+                detta i datorn och kan visas/svara på nästa inlägg. Så där har
+                SPAMMARE ett visst övertag, som skickar ut ett antal FALSKA
+                meddelanden, som även kan se äkta ut. Svåra att knäcka är dock
+                dessa utskick. Kan dock behövas, att sidan ej visas, innan
+                Webmaster har godkännt inlägget. Då till frågan! Hur länge
+                väntar man, tills inlägget är publicerat? En WebMaster är ju ej
+                heller sekundervis satt framför datorn, så ett inlägg kan ju ta
+                tid att bli godkännt. Så, vad tycker NI är det bästa? Att se
+                tokinlägg, eller få vänta ett tag, så att det blir borttaget
+                skräp innan publicering!<br />
+                Bara en kort sammanfattning av det hela.<br />
+                Ha det gott! MVH// Kjell
+              </div>
+              <p class="gb-post-date">2012-09-11 12:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Jodå, det måste även roboten göra. Det är meningen att siffrorna
+                försvårar för roboten. Dock är vissa robotar så avancerade att
+                dom utan problem kan läsa siffrorna. Hursomhelst, det är ett
+                ständigt pågående arbete att stoppa dessa robotar, de hittar
+                sätt att ta sig runt filter så jag kommer fortsätta att lägga in
+                nya.
+              </div>
+              <p class="gb-post-date">2012-09-10 19:25</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Irriterad läsare</h2>
+              <div class="gb-post-text">
+                Måste inte även "roboten" skriva in siffrorna i rutan under
+                meddelandet innan detsamma kan publiceras?<br />
+                <br />
+                Är det inte ändå en levande typ bakom detta?<br />
+                En dator kan inte läsa siffrorna
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-09-10 19:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:info@ormsjo.com">Webmaster</a>
+              </h2>
+              <div class="gb-post-text">
+                Ja, visst är det irriterande. Som Kjell skrev så är det en dator
+                - "robot" som gör dessa konstiga inlägg, tyvärr hjälper det inte
+                att spärra ip nummer då det kommer från nya ip nummer varje
+                gång. Men jag jobbar hela tiden med att förbättra filtreringen
+                så att dom stoppas.
+              </div>
+              <p class="gb-post-date">2012-09-09 19:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                <a href="http://www.youtube.com/watch?v=x2-k59xUSQI"
+                  >http://www.youtube.com/watch?v=x2-k59xUSQI</a
+                ><br />
+                <br />
+                Dä ä Norrland dä! Lyssna &amp; njut till Erik Törnqvist.
+              </div>
+              <p class="gb-post-date">2012-09-08 10:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Håller med irriterad läsare: Men det är inte så att NÅGON
+                skriver dessa tokiga inlägg, det är en dator som sätter i hop en
+                massa skräp och skickar runt. Har pratat med WEBMASTER om detta
+                och han filtrerar så gott det går.<br />
+                Mvh// Kjell
+              </div>
+              <p class="gb-post-date">2012-09-07 15:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Irriterad läsare</h2>
+              <div class="gb-post-text">
+                Nu får det väl ändå vra nog!!!!!!!!!!!!!!!!!!!!<br />
+                <br />
+                Denna skit som någon roar sig med att lägga in här skall
+                bort.<br />
+                Nog måste väl webbmaster eller någon anna som man kan inköpa
+                tjänsten från, spärra dessa idiotiska inlägg på vår hemsida.<br />
+                <br />
+                De fyller inge funktion och är inte läsvärda.<br />
+                Ingen vettig människa skulle "visa sig duktig" med dessa
+                skitinlägg.<br />
+                <br />
+                Att dessutom kanske lura någon läsare att öppna en bifogad fil
+                kan visa sig vara rena dödsstöten för datorn.<br />
+                <br />
+                KRAV PÅ WEBBMASTER:<br />
+                Spåra avsändarnas adresser och IP nummer, spärra dem från denna
+                fina sida.<br />
+                Gör det definitivt.
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-09-07 13:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Sitter och ser en massa som INTE har sina datorer säkrade på
+                InterNet. Kan råda ER att ladda ner ett program, som heter WOT =
+                Web of trust! Finns här:<a href="http://www.mjukvara.se/wot"
+                  >http://www.mjukvara.se/wot</a
+                ><br />
+                <br />
+                När man är ute på sidor och söker, så ser man vilka som är gröna
+                och säkra. Är ringen röd, skall man dock stänga sidan, för att
+                undvika skräp. Bara ett förslag i röran på InterNet.
+              </div>
+              <p class="gb-post-date">2012-08-25 12:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Ett litet tips: Har Du modem och tar emot signaler från
+                leverantör via mast. Ställ modemet nära ett fönster och så högt
+                upp som det bara går, har Du yttre antenn, rikta in antennen så
+                noggrant som det bara går.<br />
+                <br />
+                En liten guide: Logga in på modemet: Normalt: 192.168.0.1 och så
+                logga in som admin: Där finns en rad = Network Information.
+                Visar signalstyrkan i dBm. Så nära som -40dBm man kan komma är
+                perfekt! Har man ett yttre antenn, så är detta enkelt att
+                justera, man kan se, hur dBm ändras när man vrider och söker på
+                masten!<br />
+                <br />
+                PS: Nätverkskabeln måste vara så lång, att från bästa stället
+                för modemets plats också! Kör man WIFI (trådlöst), så spelar
+                detta ingen roll. DS:<br />
+                Lycka till med sökning och bra mottagning!
+              </div>
+              <p class="gb-post-date">2012-08-18 13:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Sänder dom hjärtligaste gratulationer till n´Israel på annersia
+                sjön på<br />
+                90-årsdagen den 13 aug. Enligt gammal Lövstrands tradition så
+                brukade <br />
+                man slänga jubilarerna i sjön. Sjonke dom så blev det ingen bra
+                fest.<br />
+                Men flöt dom upp så blev det ett jävla kalas. Så ta på dig
+                flytvästen <br />
+                Israel, vi blir en hel hop som kom i maran.
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-08-12 20:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Lördag &amp; varmt för en gångs skull. Just nu +20,5°C.....<br />
+                Trevlig fortsättning på 1:a Augusti-Helgen!!!
+              </div>
+              <p class="gb-post-date">2012-08-04 12:05</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Tack Bengt och alla ni andra som slår och håller byn öppen. På
+                något vis<br />
+                så känns byn mer levande, trots att man inte ser några
+                höhässjor. Kan<br />
+                även hålla med Bengt om att det fanns tillfällen under slåttern
+                som man<br />
+                minns med glädje. Men samtidigt så var det ett fruktansvärt slit
+                när<br />
+                varje höstrå skulle tas tillvara. Värst var det med lieslåttern,
+                när<br />
+                man skulle räfsa bland alla tuvorna på storraningen eller uppe
+                vid rået.<br />
+                Även höladningen var jobbig när man skulle bära in allt hö på
+                bårar och<br />
+                dra det under det spikförsedda taket. Och var det en bra sommar
+                så kunde<br />
+                vi få ihop hö så det räckte till 4 kor med småfän. Och det var
+                vad vår<br />
+                familj skulle klara oss på till nästa sommar. <br />
+                <br />
+                En slåtterhistoria: Min morfars far "Kalle Pettra" var på
+                slåtter uppe<br />
+                vid storraningen. Vid en matpaus så hoppade en groda ner i
+                grötkitteln<br />
+                och blev kokt. Och för att inte behöva slänga gröten så sa han "
+                att<br />
+                allt som i mat`n kom är mat" och åt med förtjusning.
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-08-03 19:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:berit.g.burman@gmail.com">Berit Burman</a>
+              </h2>
+              <div class="gb-post-text">
+                Vi fick också stå på vägkanten och ta farväl av Elis stuga när
+                den lämnade Knaften. Det kändes lite vemodigt och tomt
+                inombords. Jag tro nog som Ove att Elis kommer att titta till
+                sin stuga lite då och då för att förvissa sig om att allting går
+                hederligt till även i fortsättningen. Elis var noga med
+                rättvisan, han var en lagens man, honom kunde man lita på. Det
+                är tomt i Knaften utan honom.<br />
+                Knaften den 2 augusti 2012
+              </div>
+              <p class="gb-post-date">Skellefteå 2012-08-02 17:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Person</a>
+              </h2>
+              <div class="gb-post-text">
+                Sommarmånaderna börjar avta i antal nu. Vi är redan inne i
+                augusti, som verkar ha startat bra vädermässigt. Idag soligt
+                varmt och lite fläktande vindar. Bra arbetsväder för oss utomhus
+                alltså.<br />
+                Idag fortsätter "slåttanna" för min del.
+                <br />
+                Jag har tidigare gjort färdigt i Ormsjö, och har börjat i
+                Kyrktåsjö på min sons fastighet. Tyvärr så körde jag sönder
+                maskinen för nån vecka sedan, så det blev verkstadsbesök och
+                fördröjningar. I dag har jag återupptagit arbetet. Jag har väl
+                kanske 2 dagars arbete kvar nu i år, sedan blir det "ledigt" ett
+                tag.<br />
+                Jag saknar slåtterarbetet från fornstora dar. Oftast så startade
+                slåttern omkring helgen efter gränsmötet i Rörström, det var vad
+                som väntade när man cyklade hemåt på söndagen. <br />
+                Tänk när man började morronen med att sätta upp hässjorna i
+                ordning på lägdan, koppla hästen för släpräfsan, köra ihop och
+                hässja höet. Efter några timmars gott slit kom morsan med fika,
+                kaffe, bullar och hemkokt saft, oftast gul eller röd
+                apelsinsaft. Men det bästa av allt var när vi ibland hade
+                svagdrickan. Fikapausen i skuggan av höhässjorna var en
+                upplevelse med lukter och smaker som jag saknar. Dock inte alla
+                flygfän som letade sig fram när man satt där.<br />
+                Kanske var vi den sista generationen som fick nöjet att uppleva
+                detta. Då var det kanske inte ett nöje, men nu kan man ta det
+                som ett sådant. Det var hårt arbete för oss alla med slåttern,
+                men en upplevelse som jag i nutid inte skulle vilja vara utan.
+                En upplevelse, intensitet och aktivitet i byn som knappast finns
+                i dag eller återkommer för våra efterföljande generationer.
+                Saknade finns, minnena finns.<br />
+                <br />
+                Nu skall jag tillbaks till traktorn och fortsätta ett tag till
+                idag.<br />
+                Synd att ingen vill ta rätt på höet nu för tiden. Många ton hö
+                förgås, men samtidigt finns behov av mycket hö hos vissa.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2012-08-02 12:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                I dag har Per sin dag. Och just nu blommar älgörten som bäst.
+                Min granne<br />
+                Aina Eriksson kallade den alltid för persmässgräset. Persmäss är
+                sedan<br />
+                länge en kristlig högtid som man ännu på vissa platser firar. Än
+                om vi inte firar apostlarna så kan vi ändå fira och beundra
+                persmässgräset som<br />
+                nu står i sin vackraste blom. Och tillsammans med allmeckä eller
+                mjölk-<br />
+                örten så kan dess färger giftas ihop till det nästan vackraste i
+                blom-<br />
+                sterväg. Just nu till kvällssolen så kan dom beundras på många
+                platser<br />
+                i byn.
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-08-01 16:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Med stort vemod, fick jag idag se Eriks och Elis pensionärsstuga
+                på<br />
+                lastbil till nya ägare upp mot Borgafjäll. På något vis har den
+                varit<br />
+                något av en främmande fågel på Sjulmyran. Förhoppningsvis så
+                blir tom-<br />
+                ten iordninggjord, och att det mesta blir vid det gamla, för att
+                på-<br />
+                minna om familjen Perssons strävsamma liv, för lång tid
+                framöver.<br />
+                <br />
+                Under alla år som jag hämtat eller skjutsat hem Elis, så
+                sparkade han alltid på dörren i samband med att han låste eller
+                låste upp. Trodde <br />
+                först att det var för att besvärja tjuvar eller vittra, men tror
+                nu mer<br />
+                på att dörren var lite skev så att det gick lättare med
+                låsregeln.<br />
+                Undrar vad dom nya ägarna tror om det centimeterdjupa nedslitna
+                nöt-<br />
+                märket nere på dörren. Och nog undrar jag om inte Elis kommer
+                att hälsa<br />
+                på dom nya ägarna någon gång, ja av ren nyfikenhet.
+              </div>
+              <p class="gb-post-date">Ormsjö 2012-07-31 17:27</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/5">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <span aria-current="page">6</span>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/7">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

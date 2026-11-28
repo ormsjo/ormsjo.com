@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 95 110" width="95" height="110">
+<title>Tält med björn</title>
+<g fill="none" stroke="#3b3f3b" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="40" cy="31" rx="29" ry="21" fill="#fffbe8"/>
+<circle cx="52" cy="56" r="3" fill="#fffbe8"/>
+<circle cx="58" cy="62" r="2" fill="#fffbe8"/>
+<circle cx="30" cy="21" r="5" fill="#8a5a33"/>
+<circle cx="50" cy="21" r="5" fill="#8a5a33"/>
+<circle cx="40" cy="32" r="12" fill="#8a5a33"/>
+<ellipse cx="40" cy="37" rx="6" ry="4.5" fill="#c9a27a"/>
+<g fill="#3b3f3b" stroke="none"><ellipse cx="40" cy="35" rx="2.2" ry="1.6"/>
+<circle cx="35.5" cy="29" r="1.5"/><circle cx="44.5" cy="29" r="1.5"/></g>
+<path d="M38 94 L62 64 L86 94 Z" fill="#7bcf6a"/>
+<path d="M62 76 L55 94 H69 Z" fill="#3f8f3a"/>
+<path d="M8 94 H89" stroke="#4c8a3c"/>
+<path d="M14 94 l3 -6 l3 6 M24 94 l3 -6 l3 6" stroke="#4c8a3c"/>
+</g>
+</svg>

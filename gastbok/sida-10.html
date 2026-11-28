@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 10 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ek.kvarn@telia.com">Erland Karlsson</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag undrar när Ormsjödagen är ifall jag åker upp i sommar det
+                skulle vara kul att träffa alla som man känner.Ni skall ha en
+                skön fortsättning på våren och försommaren Många hälsningar från
+                Erland Karlsson..
+              </div>
+              <p class="gb-post-date">Lidköping 2011-05-20 12:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Lajksjö intresseförening</h2>
+              <div class="gb-post-text">
+                &quot;Välkomna på teater 7/7 Kl 19.00 Friteatern spelar
+                &quot;&quot;På finska heter det Kaipaus och på svenska -
+                Längtan&quot;&quot;, Lajksjö FH. <br />
+                Förköp Wiks Lanthandel samt Sport o Fritid Dorotea: Pris 120,-
+                inkl fika vid förköp. <br />
+                Ej förköp 120,- + 20,- för fika. <br />
+                I samarbete med Dorotea Kommun, ABF, samt LRF&quot;
+              </div>
+              <p class="gb-post-date">2011-05-18 10:26</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Önskar er alla en riktigt trevlig Valborgsmässoafton/helg och
+                ser fram emot en skön/varm Maj - sommar!
+              </div>
+              <p class="gb-post-date">2011-04-30 04:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ek.kvarn@telia.com">Erland Karlsson</a>
+              </h2>
+              <div class="gb-post-text">
+                Det var verkligen intressant att kolla på de gamla korten man
+                kände till en hel del av de som var med på bilderna samt att det
+                var namn på de flesta som var med. Men det tog lite tid att
+                komma på hur man skulle göra.Jag hälsar till alla som brukar
+                besöka Gästboken Erland.
+              </div>
+              <p class="gb-post-date">Lidköping 2011-04-25 10:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ek.kvarn@telia.com">Erland Karlsson</a>
+              </h2>
+              <div class="gb-post-text">
+                Jag vill bara önska alla Orsjöbor en riktigt glad PÅSK både ni
+                som bor där samt alla utflyttade Erland &amp; Ingegerd Karlsson
+              </div>
+              <p class="gb-post-date">Lidköping 2011-04-22 12:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">LarsOve Karlsson</h2>
+              <div class="gb-post-text">
+                fortsättning ang plusgirot.369036-9.
+              </div>
+              <p class="gb-post-date">2011-04-22 00:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">LarsOve Karlsson</h2>
+              <div class="gb-post-text">
+                Då intresse finns att bli medlem i Uven av många nya som inte
+                fått medlemmsbrev så är det detta plusgiro som avgiften
+                50:-/person sätts in på.Välkomna!
+              </div>
+              <p class="gb-post-date">2011-04-22 00:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell</h2>
+              <div class="gb-post-text">
+                Vill passa på att önska er alla läsare på denna sida, en riktigt
+                trevlig/skön påsk, samt meddela att skoterföret är slut. Ta fram
+                båtarna, vattnet stiger.
+              </div>
+              <p class="gb-post-date">2011-04-21 09:30</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Hej, Tommy! <br />
+                Som ett komplement till Oves inslag: Jag har också goda minnen
+                av din farfar Karl-Petter. Han hälsade ofta på hos oss, pappa
+                Sigurd och mamma Vera i Östra Ormsjö. Din far träffade jag bara
+                en gång på äldre dagar. Det var uppe på
+                &quot;&quot;lassa&quot;&quot; i Skellefteå när han och min sambo
+                Thure hade hamnat på samma sal. Vi kan konstatera att
+                &quot;&quot;världen är liten ibland&quot;&quot;. Som barn hände
+                det att jag var tillsammans med din faster, och jag har ibland
+                undrat vart livet har fört henne.&quot;
+              </div>
+              <p class="gb-post-date">Lövånger/Östra Ormsjö 2011-04-20 13:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Kul att du Tommy tittar in på hemsidan. Har många trevliga
+                minnen av <br />
+                din farfar Karl-Petter när vi var vaktmästare på Folkets Hus på
+                50-talet, <br />
+                och när han retades med lillbrorsan Stefan. Önskar dig och alla
+                Ormsjö- <br />
+                bor i när och fjärran en riktigt trevlig Påsk.
+              </div>
+              <p class="gb-post-date">Göteborg 2011-04-18 11:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:tommy.edvall@gmail.com">Tommy Edvall</a>
+              </h2>
+              <div class="gb-post-text">
+                Hördö Ove läser om kockan och pannkakan - om man kunde återge
+                den glädje och de skratt denna lilla historia gav. <br />
+                Ha de fint alla <br />
+                KåPe:s sonson
+              </div>
+              <p class="gb-post-date">Bureå 2011-04-18 11:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Har fått instruktioner om hur det går till att skriva i
+                gästboken. Det är inte så lätt att lära gamla hundar sitta, sägs
+                det, men nu testar jag. Det kan komma den dag när det verkligen
+                &quot;&quot;pockar på&quot;&quot;. t ex en protest av något slag
+                (vilket ju verkar ligga i tiden), och då kan det kännas gott att
+                veta att man är kompetent! GLAD PÅSK! &quot;
+              </div>
+              <p class="gb-post-date">Östra Ormsjö/Lövånger 2011-04-16 12:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rolandedstrom@hotmail.com">Roland Edström</a>
+              </h2>
+              <div class="gb-post-text">
+                I stället för att anklaga någon för något kunde väl du, Bengt P
+                lyft luren och frågat vederbörande hur det ligger till med dessa
+                foton, om dom förvarades där och varför dom fortfarande är
+                magasinerade där. Som tur är måste jag säga har dessa foton ej
+                varit ute på vift och därigenom försvunnit åt alla håll och
+                kanter, frågan är väl också var dessa skall förvaras i
+                framtiden. Just nu är det nog bäst att dom får vara kvar hos
+                vederbörande. <br />
+                Om det finns intresse för en utställning under Ormsjö dagen 2011
+                så hör av er till styrelsen för OIF men till detta behövs
+                frivilliga personer <br />
+                som kan ta itu med saken. <br />
+                Med bästa hälsninga ordf. Roland Edström
+              </div>
+              <p class="gb-post-date">2011-04-16 10:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Ser att fotoarkivet har varit inne och kompletterat uppgifter om
+                foton <br />
+                från Dorotea socken. Dom fotografier som tidigare låg under
+                Dorotea <br />
+                ligger nu både på Ormsjö 136 foton och Västra Ormsjö 19 foton.
+                <br />
+                Förutom foton från Östra Ormsjö så finns det nu också foton från
+                <br />
+                Arksjö och Lövstrand. Som ni kanske har märkt så saknas det upp-
+                <br />
+                gifter på många foton. Känner du till några personer så hör av
+                dig
+              </div>
+              <p class="gb-post-date">Göteborg 2011-04-15 14:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Tack Ove för tipset med Västerbottens Museum. <br />
+                Det var mycket roligt att titta på alla de gamla fotografierna,
+                som finns samlade där. <br />
+                <br />
+                Det är kanske ett ålderstecken, att man först nu upp i åren
+                börjar intressera sig för sin hembygd, synd bara att inte yngre
+                visar samma känslor för historien. <br />
+                Det roligaste är, att när man ser alla gamla foton på
+                personerna, så känner man igen en massa gamla personnamn, namn
+                och personer man glömt. <br />
+                <br />
+                Det viktigaste för just mig är att jag hittade ett foto på min
+                farmor och farfar, Eva och Adrian Persson, taget på bron framför
+                farfars hus på vår gård. Detta foto har jag inte sett förr, och
+                det är det enda foto jag har sett av min farfar. <br />
+                <br />
+                Vyer, gårdar, vardagslivet, yrkesliv, fritidsliv och personer
+                finns med i samlingarna. <br />
+                Jag kan varm rekommendera alla besökare på denna sida att även
+                besöka <br />
+                <a
+                  href="http://www.kulturarvvasterbotten.se/sok/plats/index.html"
+                  >http://www.kulturarvvasterbotten.se/sok/plats/index.html</a
+                >. <br />
+                <br />
+                Vad många vet och alla pratar om på byn, så fanns det ju även
+                gamla foton från Ormsjö på en utställning vid firandet av
+                250-årsdagen. Tyvärr så togs dessa foton, enligt rykten, omhand
+                av nån som inte vet, eller nog vet, att de tillhör byn, och
+                borde förvaras på annat ställe än i deras hem. <br />
+                Dessa foton bör förvaras av IF Uven och dess styrelse, vilka är
+                en neutral och av byn godkänd gemensam förening. <br />
+                Alltså: Du som har fotosamlingen i ditt hem, återlämna samtliga
+                foton till Uven. <br />
+                <br />
+                Än en gång tack Ove för tipset. <br />
+                Återkom gärna med andra intressanta tips för
+                historieintresserade &quot;&quot;forskare&quot;&quot;.&quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-04-12 21:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                I samband med att Ormsjö by firade 250-årsjubileum 1983. Så
+                start- <br />
+                ades en studiecirkel för att samla in gamla fotografier av
+                personer och <br />
+                och händelser från gångna tider. Dessa 136 fotografier finns på
+                Väster- <br />
+                bottens museums fotoarkiv. Och är tillgänliga för alla med några
+                knapp- <br />
+                tryckningar på datorn. Tyvärr så är det nog bara en bråkdel av
+                alla histor- <br />
+                iska foton som är dokumenterade. Det skulle nog behövas en
+                studie- <br />
+                cirkel till för ytterliggare dokumentation. Men problemet är att
+                dom flesta <br />
+                inte vet vilka som är avfotograferade och när. Dessutom är
+                fotografierna <br />
+                och album spridda över hela sverige. <br />
+                <br />
+                Vill här tacka Helen Östman och studiecirkeldeltagarna för det
+                arbete <br />
+                som dom la ner. Och att fler går in och tittar på denna
+                fotoskatt med <br />
+                dokumentation. (sök på västerbottens museum,klicka på
+                samlingarna, <br />
+                en plats :skriv ormsjö.) <br />
+                På Gammlia i Umeå så finns det en fin Skvaltkvarn från Ormsjö.
+                1927 <br />
+                så flyttades den från sin plats 150m söder om där affären står i
+                dag. <br />
+                Om du går in på föremål så kan du på sid.9 hitta selbågar från
+                <br />
+                Jonas Edström. Och på sid.17 kan du se ett fint skänkskåp som
+                <br />
+                Linnea Isaksson skänkte till Västerbottens museum. Dessutom
+                finns <br />
+                det många arkeologiska fynd i samband med utgrävningar innan
+                sjö- <br />
+                regleringen. <br />
+                <br />
+                <br />
+              </div>
+              <p class="gb-post-date">Göteborg 2011-04-10 06:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ordspråk</h2>
+              <div class="gb-post-text">
+                Dagens Ordspråk: Nu mår jag så gott, så jag vill bara spy!
+              </div>
+              <p class="gb-post-date">2011-04-02 09:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ulf.sjogren@dorotea.net">Ulf Sjögren</a>
+              </h2>
+              <div class="gb-post-text">
+                IF Uven har hållit årsmöte och valt en ny styrelse, som fick
+                följande sammansättning: <br />
+                Ordförande: Roland Edström, sekreterare: Melker Holm, Kassör:
+                Ulf Sjögren <br />
+                Övriga ledamöter: Anders Westergren och Lars Ove Karlsson <br />
+                Suppleanter: Oskar Östman och Marléne Nilsson. <br />
+                Ett brev kommer att skickas ut till våra medlemmar angående
+                medlemsavgiften, samt med en fråga om ett medlemslotteri. Det är
+                inte aktuellt i sommar, men om intresse finns kan det bli längre
+                fram. <br />
+                MVH Ulf
+              </div>
+              <p class="gb-post-date">Ormsjö 2011-03-30 23:30</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Kan berätta att Elis inte hann njuta av uppvaktningarna på sin
+                100 års- <br />
+                dag mer än tre veckor, så råkade han ut för en tia-attack när
+                han skulle <br />
+                låsa sin dörr. Hur länge han låg avsvimmad på bron är det ingen
+                som <br />
+                vet. Men han hade kunnat släpa sig in, och hemtjänsten hittade
+                honom <br />
+                inne i köket. Tyvärr så hade han fått förfrysningsskador på ena
+                handen, <br />
+                och har legat på Dorotea sjukstuga för behandling. Elis har nu
+                kryat på <br />
+                sig, och är förflyttad till Bergvattengården för rehabilitering.
+                När och om <br />
+                Elis kommer att flytta hem till Knaften är det för tidigt att
+                sia om. Men jag <br />
+                är övertygad att Elis skulle bli jätteglad om ni som har vägarna
+                förbi <br />
+                Dorotea tog er tid att hälsa på honom. Elis är en äkta kämpe,
+                och det <br />
+                verkar som han skulle kunna klara denna kris. Jag har då
+                förhopp- <br />
+                ningar som jag delgivit honom, att vi kommer att ses till
+                sommaren.
+              </div>
+              <p class="gb-post-date">Göteborg 2011-03-22 17:12</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Hojt...här kommer en rapport från arbetsrummet på Iljasgården
+                med utsikt över sjön med affär´n och Lars-Eriks som yttre
+                begränsningar. <br />
+                Dagen började med ett hiskeligt blåsväder men strålande
+                solsken...satt en halvtimme i lä ysta väggen och njöt av värmen
+                efter att ha varit på boa. <br />
+                Solskenet övergick i allt tätare snöskurar och molnen gick så
+                lågt att man såg inte sjön. Men efter några timmar så klarnade
+                det upp igen och dagen avslutades med sol och växlande
+                molninghet. <br />
+                Tillbringade själv större delen av dagen i bakestugen med tunn-
+                och spisbrödsbak.....det doftar gott ända hit upp. <br />
+                n´Åke
+              </div>
+              <p class="gb-post-date">Just nu Ormsjö 2011-03-22 14:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Här i Sollentuna har våren kommit fast det är kallt på nätterna.
+                <br />
+                <br />
+                Årsmötet är väl genomfört och ny styrelse tar vid?? Vem sitter i
+                styrelsen och vilken årsavgift blir det och postgiro om någon
+                kan upplysa mig om det. Jag tackar i förväg och önskar er lycka
+                till.
+              </div>
+              <p class="gb-post-date">Sollentuna 2011-03-20 06:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjö IF Uven</h2>
+              <div class="gb-post-text">
+                Ormsjö If Uven håller årsmöte söndagen den 13:e mars kl 15.00 på
+                Skolan i Västra Ormsjö. Välkomna. <br />
+                Kontaktperson: Styrelsen <br />
+                Telefon: 0942 10896
+              </div>
+              <p class="gb-post-date">2011-02-23 01:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Förlåt, det blev fel datum för Rolfs begravning. <br />
+                <br />
+                Den är idag, den 18 februari
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-02-18 08:06</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                I dag den 28 februari klockan 13 är det begravning av Rolf
+                Landér <br />
+                <br />
+                Mitt varma deltagande i familjens sorg och saknad av Rolf.
+                <br />
+                <br />
+                Rolf är känd av oss alla, som är inne på denna sida och använder
+                Rolfs verk för oss Ormsjöbor som vår Webbmaster. <br />
+                <br />
+                Tack för allt Rolf <br />
+                Vila i frid
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-02-18 02:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.com"
+                  >Roland &amp; Ingrid</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                &quot;Vi glömde &quot;&quot;en allahjärtansdags&quot;&quot;
+                hälsning till alla Ormsjö bor: <br />
+                `a Ingrid ån Rolle&quot;
+              </div>
+              <p class="gb-post-date">Mellansel 2011-02-14 06:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.com"
+                  >ingrid &amp;Roland</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                &quot;HEJ ALLA LÄSARE AV DENNA TREVLIGA GÄSTBOK! <br />
+                <br />
+                Nu äntligen kommer vårt STORA TACK till alla som på olika vis
+                var inblandade i firandet av
+                &quot;&quot;knaftarkungen&quot;&quot; Elis 100-årsdag, särskillt
+                Ove och Erna, Ulf och Lillemor samt butikspersonalen, som gjorde
+                att det blev en så lyckad dag för Elis och oss andra. <br />
+                <br />
+                Vi hade i övrigt en fin vecka i Ormsjö som alltid, med diverse
+                innehåll som besök hos våra grannar Tant Greta, Olle och Annie
+                samt vårt och byns &quot;&quot;allt i allo&quot;&quot; Lars
+                -Erik. <br />
+                <br />
+                Ingrid &amp; Roland <br />
+                &quot;
+              </div>
+              <p class="gb-post-date">M-sel 2011-02-14 06:04</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">Ove Isakssson</a>
+              </h2>
+              <div class="gb-post-text">
+                En trött men lycklig 100 åring drog sig tillbaka efter 4 timmars
+                födelse- <br />
+                dagsfirande. Inte i sina vildaste fantasier hade Elis kunnat
+                föreställa <br />
+                sig ett sådant uppbåd av gratulanter. Kan här erkänna att vi för
+                Elis inte <br />
+                berättade hela sanningen. <br />
+                <br />
+                Elis vill här framföra ett stort kungligt TACK för all hågkomst.
+                För alla <br />
+                blommor, brev, presenter, och gåvor till Radohjälpens
+                Katastrofhjälp. <br />
+                Även ett stort tack för alla kramar, upplästa dikter och hållna
+                tal. <br />
+                <br />
+                Sist men inte minst ett hjärtestort TACK till Ormsjödalens
+                ekonomiska <br />
+                förening som ordnade med kalaset. TACK Helen, Lillemor och Ulf
+                <br />
+                för denna minnesrika och oförglömliga dag, som Elis och alla vi
+                andra <br />
+                fick vara med om. <br />
+                <br />
+              </div>
+              <p class="gb-post-date">Göteborg 2011-01-28 04:33</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sandra Haglund</h2>
+              <div class="gb-post-text">
+                Ett lite försenat grattis till Elis på din 100😃e födelsedag. 🙂
+                <br />
+                <br />
+                Hoppas att det blir många år till. Nu var det väldigt länge
+                sedan jag träffade dig. Men tackar för de fina träslevarna, jag
+                fick av mormor förr förra året. <br />
+                Hoppas på att jag träffar dig när jag eventuellt kommer upp till
+                Ormsjön i sommar. Ha ett fint slut på vintern, en fin vår, så
+                ses vi sen i sommar. 🙂 <br />
+                <br />
+                Kramar Sandra Haglund (Lillian Mårtenssons barnbarn, och Östen
+                Frännlid).
+              </div>
+              <p class="gb-post-date">Borås 2011-01-27 11:39</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Nu har vi uppvaktat Knaftarkungen Elis Persson. <br />
+                <br />
+                Jag har nyss kommit hem från Ormsjö och den ståtliga och fina
+                uppvakningen av allas vår Elis. Vi var kanske 30 - 40 personer
+                som samlades på Ormsjödalens ICA i deras fikarum kl 12.
+                Uppdukade bord med kaffetermosar, porslin, champangeglas, tårtor
+                och festligt dukat.Svenska flaggad naturligtvis hissad utanför
+                ICA. <br />
+                <br />
+                .Den bild som mötte oss var Elis sittandes i en stor fin röd
+                fotölj liknande en kungatron och med en guldglänsande kungakrona
+                på sitt huvud. Glad, pigg och leende som vanligt,
+                &quot;&quot;illmarig&quot;&quot; i sina blickar, sittandes med
+                ett champangeglas i ena handen, hälsandes med den andra, omgiven
+                av en ståtlig blomsterprakt <br />
+                Gratulanterna stod i kö framför Elis, som bara log och njöt.
+                <br />
+                Ove Isaksson började festen med att berätta lite om historiska
+                uppgifter om Elis och hans familjs öden. Intressanta
+                berättelser. <br />
+                Dorotea kommun uppvaktade Elis genom Mats Erik Westerlund,
+                vilken även berättade om sina privata roliga episoder
+                tillsammans med Elis i gågna tider <br />
+                Kungen och Silvia hade även de sänt ett gratulationstelegram
+                till Elis på hans 100-års dag. <br />
+                Men var fanns representanter från kyrkan i Dorotea? Dorotea
+                Församling lyste med sin frånvaro. Förvånande och skamligt.
+                <br />
+                <br />
+                MEN: <br />
+                Helt plötsligt dök det upp spelemän, riksspelemannen Sören
+                Johansson, Dorotea med fiol och hans deragspelskompis, vilka
+                spelade och vi sjöng &quot;&quot;Ja må han leva&quot;&quot; för
+                Elis. <br />
+                Ett fyrfaldigt leve naturligtvis. <br />
+                Ett högtidligt ögonblick. <br />
+                <br />
+                Efter detta blev det fika med kaffe och tårtor i mängder.
+                Musikanterna spelade ytterligare för Elis. <br />
+                Många besökare bekantade sig med varandra efter många års
+                bortavaro. <br />
+                En reporter från Västerbottens Kuriren kom och fotade och
+                intervjuade Elis. <br />
+                Ett reportage om Elis finns f ö i dagens VK, färgbild på halva
+                !:a sidan. Köp dagens VK. <br />
+                <br />
+                Dagens reportage kommer förmodligen endera dagen i VK, så håll
+                ögonen öppna och köp den och deltag i festen med Elis. <br />
+                <br />
+                Efter att alla fikat klart och småpratat, började Ove Isaksson
+                med att läsa upp alla gratulationshälsningar, blomterhälsningar,
+                kort, brev, dikter och presenter. <br />
+                <br />
+                Hela festen tog ca 2 timmar, Elis var lika pigg då som i början
+                av kalaset. När jag efter ytterligare nån timma hemma hos mor
+                Greta återvände till affären, satt många av de uppvaktande kvar
+                i fikarummet och pratade, glammade och hade skojigt. <br />
+                <br />
+                Tänk att få förmånen att vara en så pigg, allert och glad person
+                i den åldern. Beviset för hans popularitet var alla
+                uppvaktningar från när och fjärran. <br />
+                <br />
+                Jag kan f ö tipsa er alla läsare av detta, att om ni går in på
+                VK:s hemsida idag, så ser ni ett filmat inslag med Elis och
+                uppvaktningen av honom. <br />
+                <a href="http://WWW.vk.se">WWW.vk.se</a>. <br />
+                <br />
+                Slutligen vill jag framföra ett STORT och HJÄRTLIGT TACK till
+                alla de som ordnade denna oförglömliga uppvaktning av Elis: TACK
+                Ove för dina berättelser, ditt engagemang och din och Ulf och
+                Lillemor Sjögrens planering och genomförande av festen. <br />
+                TACK till ALLA er andra, som i bakgrunden planerat och gjorde
+                festen till vad den blev för Elis..&quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-01-26 12:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:larsove_karlsson@hotmail.com"
+                  >LarsOve Karlsson</a
+                >
+              </h2>
+              <div class="gb-post-text">Grattis Elis på 100 års dagen</div>
+              <p class="gb-post-date">Dorotea 2011-01-26 12:11</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Haldo o Elsie Hedberg</h2>
+              <div class="gb-post-text">
+                Grattis Elis på 100-årsdagen!. <br />
+                En minnesrik dag bland alla vänner <br />
+                önskas Dig denna dag från <br />
+                oss i Kungsbacka.
+              </div>
+              <p class="gb-post-date">2011-01-26 07:16</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sivskatan@gmail.com"
+                  >Post-Isaks-Gerdas-barnbarnet Siv</a
+                >
+              </h2>
+              <div class="gb-post-text">Grattis till Elis på 100-årsdagen!</div>
+              <p class="gb-post-date">Surahammar 2011-01-26 05:20</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Marianne Jacobsson</h2>
+              <div class="gb-post-text">
+                GRATTIS på 100-ärsdagen Elis önskar Marianne och Sverker
+              </div>
+              <p class="gb-post-date">Umeå 2011-01-26 04:59</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:staffan.edstrom@tallbacen.info"
+                  >Stffan Edström</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Ett stort grattis till knaftarkungen Elis Pärssn på 100-årsdagen
+                <br />
+                önskar Staffan o Gunda Edström från Umeå
+              </div>
+              <p class="gb-post-date">Umeå 2011-01-26 04:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                Ormsjödalens ekonomiska förening och Ormsjödalens ICA
+              </h2>
+              <div class="gb-post-text">
+                Denna dag vill vi hylla och gratulera vår äldsta medlem <br />
+                Elis Persson som idag fyller hundra år. <br />
+                Elis har i alla år varit vår största supporter. <br />
+                Tack Elis och hundrafalt GRATTIS på hundraårsdagen.
+              </div>
+              <p class="gb-post-date">Sandared 2011-01-26 00:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Eva-Lisa Persson</h2>
+              <div class="gb-post-text">
+                Vill på detta sätt skicka den finaste liljekonvaljbukett till
+                Dig Elis på Din 100-årsdag. Varje försommar när jag är hemma hos
+                mamma - Greta - i Ormsjö, så går jag till det fina
+                liljekonvaljstället ,som Du visade mig en gång. Kan tyvärr inte
+                närvara på Ditt kalas nere på ICA , som alltid har legat Dig
+                varmt om hjärtat. Hoppas att många kommer, sjunger, spelar,
+                hurrar och håller tal till Dig, för det är Du värd. <br />
+                Stor kram och GRATTIS ! <br />
+                från <br />
+                Greta´s jänta, a´Eva-Lisa
+              </div>
+              <p class="gb-post-date">2011-01-23 12:28</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Jag vill till Rolfs familj och anhöriga framföra mitt
+                varma deltagande i Er stora sorg och saknad efter Er käre Rolf.
+                <br />
+                Ni skall veta att Rolf var och fortfarande är en uppskattad
+                person i Ormsjö. <br />
+                Han lärde känna bygden genom sin hustru Ingrid, som härstammade
+                från Knaften. Han engagerade sig i bygden, och inte minst visade
+                han sitt engagemang och sitt kunnande i vår utmärkta hemsida.
+                <br />
+                Det är en vida brett omvittnat bra gjord och underhållen hemsida
+                Rolf gett oss. <br />
+                <br />
+                Rolf, jag saknar Dig. <br />
+                Jag fick lära känna Dig för ca 6 - 7 år sedan. <br />
+                Våra kontakter började när jag en dag kom till Ormsjö kapell, en
+                dag när Du var där för att fotografera det både på utsidan och
+                insidan. <br />
+                Jag blev mäkta imponerad av Din proffsiga utrustning och Din
+                noggrannhet i vinklar för kameran och ljussättningen med Dina
+                många strålkastare. &quot;&quot;Det är en
+                yrkesskada&quot;&quot;, sa Du. Du lade ner otroligt mycket tid
+                och engagemang på denna uppgift, jagade runt i kapellet och
+                sökte bästa bilderna och bästa ljuset. Vad jag vet så gjorde Du
+                allt detta frivilligt och mycket bra. <br />
+                <br />
+                Vi hade många roliga och intressanta kontakter efter detta
+                första möte. <br />
+                Du frågade mig, om jag kunde skriva lite texter om kapellet till
+                Dina fina bilder. <br />
+                Jag skrev historiken och alla fakta om kapellet, Du bidrog med
+                bilderna och vi utvecklade oss till ett bollplank för varandra.
+                <br />
+                Hur många gånger vi mailat varandra är oräkneligt. Inte minst
+                när vi skulle göra den engelska versionen. Du var alltid så
+                positiv, stödjande och uppmuntrande. <br />
+                Du gav mig ett stort stöd när vi gjorde sidan om kapellet. Jag
+                är stolt över Dig. <br />
+                <br />
+                Rent privat fick vi också ha många goda och roliga kontakter,
+                särskilt lite skojiga mail med olika sorters hälsningar. <br />
+                Jag glömmer aldrig Dina roliga jul- och påskhälsningar varje år,
+                eller våra roliga och intressanta telefonsamtal. Dina
+                beskrivningar av alla andra datorarbeten och Dina sysslor i Din
+                nya lägenhet visade, att Du hade fullt upp, även efter
+                arbetstiden. <br />
+                <br />
+                Jag känner idag en stor glädje i att jag fick tillfälle att ge
+                Dig en jul- och nyårshälsning den gångna julen, och att Du
+                besvarade den med Ditt mail och på Ditt eget sätt. Tack för det.
+                <br />
+                <br />
+                Det går inte att öppna Ormsjös hemsida utan att tänka på Dig
+                Rolf, eller Roffe som Du själv kallade Dig, vår egen
+                ”Webbmaster” <br />
+                <br />
+                Allt det vi gjorde tillsammans under dessa få år vi kände
+                varandra, är hos mig bevarat i minnet och sinnet. <br />
+                Du skall för alltid finnas i mina och andras tankar. <br />
+                <br />
+                Tack för att Du fanns och släppte in mig i Ditt och Ingrids liv
+                och tack för allt. <br />
+                Frid över Ditt minne. <br />
+                Vila i frid Rolf. <br />
+                &quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2011-01-22 13:29</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Kan berätta att Knaftarkungen är friserad, och kronan på hans
+                hjässa <br />
+                väger så lätt. Ormsjödalens ekonomiska förening har härmed äran
+                <br />
+                att inbjuda till kungligt 100-års födelsedagsfirande i
+                cafelokalen Ons- <br />
+                dagen den 26 januari kl. 12.00 och så lännge som
+                födelsedagsbarnet <br />
+                Elis (Knaftarkungen) Persson orkar. <br />
+                <br />
+                Antagligen så får du bara en chans i livet att kunna fira av en
+                100- åring. <br />
+                Att han dessutom råkar vara kung av Knaften är oslagbart. Så
+                missa inte <br />
+                detta tillfälle till en oförglömlig dag. Och glöm inte kramarna
+                och kame- <br />
+                ran. <br />
+                <br />
+                <br />
+                <br />
+                <br />
+              </div>
+              <p class="gb-post-date">Göteborg 2011-01-22 12:32</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Vill också tacka Rolf, för det fantastiska jobb som han la ner
+                på vår <br />
+                hemsida. Med rätta så har vi kunnat vara stolta över den. Vila i
+                frid Rolf.
+              </div>
+              <p class="gb-post-date">Göteborg 2011-01-22 03:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjödalens ekonomiska förening</h2>
+              <div class="gb-post-text">
+                Med sorg och saknad får vi meddela att vår Webb-master <br />
+                Rolf Lander har avlidit. <br />
+                Rolf älskade Ormsjö och har hellt ideellt gjort och skött <br />
+                vår uppskattade hemsida i 10 år. <br />
+                Tack Rolf för allt du gjort.
+              </div>
+              <p class="gb-post-date">sandared 2011-01-22 02:41</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Eva-Lisa Persson</h2>
+              <div class="gb-post-text">
+                God fortsättning på det nya året till alla Ormsjöbor och läsare
+                av denna fantastiska hemsida! En särskild varm hälsning och
+                hjärtligt TACK till den hjälpsamma personalen på ICA i Ormsjö.
+                Mitt i julstressen tar ni lugnt emot min beställning, tipsar och
+                hjälper mig att komponera min jullåda till Mamma .Dessutom
+                ombesörjer ni leveransen. Ni är unika ! <br />
+                Vill passa på att berätta, vi Härnösand leder snöligan i
+                Sverige.SMHI <br />
+                mätte förra veckan. Då var djupet 132 cm !!!Idag fortsätter det
+                att snöa och blåsa. Än dröjer det ett tag innan vårsolen ,börjar
+                göra sig gällande. <br />
+                I år är det kustremsan som fått den vita varan. Kylan behåller
+                ni däruppe.
+              </div>
+              <p class="gb-post-date">Härnösand 2011-01-16 05:44</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:agne.haggstrom@bredband.com"
+                  >Agne Häggström kolonigatan 8 814 40 Skutskär</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Har tittat på hemsidan jag är imponerad
+              </div>
+              <p class="gb-post-date">Skutskär 2011-01-14 09:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin Mikaelsson</h2>
+              <div class="gb-post-text">
+                TACK snälla Ove för kortet på bland annat min Far! <br />
+                <br />
+                Den 26 januari skulle även min Mor ha fyllt år, nu var hon en
+                lillflicka jämfört med Elis förståss. Men hade hon levat så hade
+                hon ändå blivit 88 år lika gammal som min Far skulle ha varit.
+                Jaa livet är märkligt och ibland svårt att förstå sej på men å
+                andra sidan svårt att göra något åt. <br />
+                <br />
+                Jag hoppas i alla fall att du och alla andra har en fin och
+                trevlig dag när ni firar Knaftarkungens stora dag!!
+              </div>
+              <p class="gb-post-date">Svanaby 2011-01-12 07:34</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@bredband.net">OveIsaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Ringde i går och önskade Elis god fortsättning på det nya året.
+                Gratu- <br />
+                lerade honom samtidigt till sin 36.500 dag i livet. Beroende på
+                om man <br />
+                räknar enligt den Julianska eller den gregorianska kalendern så
+                kan <br />
+                det slå fel i tideräkningen med 1 dag på 128 år. <br />
+                <br />
+                Elis börjar nu inse att 100-årsdagen närmar sig och finns inom
+                räckhåll. <br />
+                Men han vill inte ta ut någonting i förskott, mer än att jag
+                skall få klippa <br />
+                honom lagomt till hundraårsdagen. Vill här ge alla en liten vink
+                om att <br />
+                det kommer att bli möjligt för alla som så vill, att få vara med
+                och fira <br />
+                Elis(Knaftarkungen) Persson den 26 januari. Tid och plats
+                meddelas <br />
+                senare i detta forum.
+              </div>
+              <p class="gb-post-date">Göteborg 2011-01-02 10:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Sune Edström</h2>
+              <div class="gb-post-text">
+                Önskar alla Ormsjöbor med omnejd Ett Gott Nytt År! <br />
+                I första hand, ni som jag känner,i andra hand, ni som känner
+                mej,och i tredje hand, ni övriga.
+              </div>
+              <p class="gb-post-date">2010-12-31 05:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Vi önskar alla ett riktigt Gott Nytt År <br />
+                <br />
+                ...och går ut i det strålande nyårsaftonsvädret och njuter av en
+                långpromenad i solen. <br />
+                <br />
+                Vi hörs nästa år <br />
+                <br />
+                :beerchug: :laugh4l: :twolove: :ladysman: <br />
+                <br />
+                n´Åke och a´Ulla
+              </div>
+              <p class="gb-post-date">2010-12-31 04:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Åke Banér</h2>
+              <div class="gb-post-text">
+                Vill först och främst önska alla en god fortsättning på helgen.
+                <br />
+                <br />
+                Efter en gnistrande vacker julaftonsdag med strålande sol och -
+                30 grader kom juldagen med en väldigt behaglig temperatur på -
+                10. <br />
+                Skotrarna startade och småpojkarna fick ut och leka lite runt
+                gården....förlåt dem om det störde i julfriden. <br />
+                <br />
+                Tog även en tur upp till Knaftarkungen som var på gott humör och
+                jag fick läsa alla julhälsningar han hade fått med posten....jag
+                sänder ett TACK till er alla från honom. <br />
+                <br />
+                Tack Bengt för de fina orden och du skall veta att nöjet är lika
+                stort från vår sida. <br />
+                <br />
+                Avslutar med att önska alla Ett Gott Slut &amp; Ett Gott Nytt År
+                <br />
+                <br />
+                n`Åke
+              </div>
+              <p class="gb-post-date">2010-12-25 07:23</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Jan-Owe Edström</h2>
+              <div class="gb-post-text">
+                En god fortsättning, och ett GOTT NYTT ÅR önskar jag er alla som
+                detta läser. <br />
+                Idag är det temperatur för en promenad
+              </div>
+              <p class="gb-post-date">2010-12-25 05:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:osten@ormsjo.com">Östen &amp; Lilian</a>
+              </h2>
+              <div class="gb-post-text">
+                Över Ormsjödalen, Mon och Knaften <br />
+                lyser fullmånen i den stilla julenatten <br />
+                Det knarrar i stegen som tomten tar <br />
+                han säkert vet att någon annan säcken bar <br />
+                Alla förhoppningsfulla små och stora <br />
+                öppnar paketen med stor förundran <br />
+                hur tomten min min önskan kunde veta <br />
+                Svaret är lätt, det är bara att i önskelistan leta <br />
+                Har tomten ditt hus passerat <br />
+                beror det på att paketet var fel adresserat <br />
+                <br />
+                GOD JUL och GOTT NYTT ÅR
+              </div>
+              <p class="gb-post-date">Sandared 2010-12-24 04:36</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                &quot;Jag vill tillönska alla Ormsjöbor, alla uyflyttade
+                ormsjöbor och deras ättlingar samt alla hemnändare denna julhelg
+                <br />
+                GOD JUL och GOTT NYTT ÅR 2011. <br />
+                I denna bistra kalla kväll, - 28, så värmer det i en utflyttad
+                by bo, att så många ändå skriver här och nu just i denna helg.
+                <br />
+                Det är gott att se livstecken från er, och man saknar livstecken
+                från många barndomskamtarer och andra. <br />
+                Kom igen och skriv , visa bara at ni finns, för vi hoppas ju att
+                ni är inne här och läser denna utomordentliga hemsida. <br />
+                <br />
+                Jag vill passa på att tacka Åke och Ulla, Ingrid och Roland för
+                era uppskattade besök hos mor Greta, så fort ni är hemma, så tar
+                ni er tid att komma över, sitter ner och pratar över en kopp
+                kaffe, umgås och ibland lite nybakat tunnbröd. Detta bröd bjuder
+                hon mig gärna på med glädje, och det är gott. <br />
+                Ni skall veta att mamma är så glad och pratar gärna om er och
+                att ni varit till henne. <br />
+                För många synes detta vara en liten sak, men för mamma, som
+                oftast sitter ensam, är det ett avbrott i vardagen.
+                &quot;&quot;N´Åke och a Ulla är nog hemma nu, det lyser
+                där.&quot;&quot; <br />
+                <br />
+                Återigen stort tack till er och era familjer. God Jul på er.
+                <br />
+                <br />
+                Sist men inte minst en hälsning om en God Jul och ett Gott nytt
+                år till dig Roffe Webbmaster, jag hoppas du läser detta. &quot;
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2010-12-23 13:21</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/9">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <a href="/g%C3%A4stbok/sida/3">3</a>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <span aria-current="page">10</span>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/11">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

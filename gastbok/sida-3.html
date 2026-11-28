@@ -1,0 +1,1116 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gästbok sida 3 - Västra Ormsjö</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/lightbox.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/lightbox.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" id="top" href="#content">Till innehållet</a>
+      <!-- MENY: exakt likadan på alla sidor. Ändra den med sök-och-ersätt i
+           alla .html-filer. Vilken undermeny som visas styrs av klassen på
+           <body> (t.ex. section-historia), se "Meny" i css/main.css. -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Meny
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Meny">
+        <ul class="menu">
+          <li><a href="/">Huvudmeny</a></li>
+          <li><a href="/medlem">Bli medlem</a></li>
+          <li><a href="/var">Var ligger?</a></li>
+          <li><a href="/konstverk/%C3%A5terkallelse">Konstverk</a></li>
+          <li class="submenu submenu-konstverk">
+            <ul>
+              <li><a href="/konstverk/%C3%A5terkallelse">Återkallelse</a></li>
+              <li>
+                <a href="/konstverk/montering">Montering av Återkallelse</a>
+              </li>
+              <li>
+                <a href="/konstverk/invigning">Invigning av Återkallelse</a>
+              </li>
+              <li><a href="/konstverk/olycka">Ormsjö olyckan</a></li>
+            </ul>
+          </li>
+          <li><a href="/kapell">Ormsjö kapell</a></li>
+          <li><a href="/en/chapel">Ormsjö chapel</a></li>
+          <li><a href="/historia/nybyggarna">Byns historia</a></li>
+          <li class="submenu submenu-historia">
+            <ul>
+              <li><a href="/historia/nybyggarna">Nybyggarna</a></li>
+              <li>
+                <a href="/historia/ormsj%C3%B6br%C3%A4nna">Ormsjöbränna</a>
+              </li>
+              <li><a href="/konstverk/olycka">Båtolyckan</a></li>
+              <li><a href="/historia/posten">Posten Ormsjö</a></li>
+              <li><a href="/historia/skolan">Gamla skolan</a></li>
+            </ul>
+          </li>
+          <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Ormsjödialekt</a></li>
+          <li class="submenu submenu-ormsjodialekt">
+            <ul>
+              <li><a href="/ormsj%C3%B6dialekt/f%C3%B6rord">Förord</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/slottet">Slottet</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dikter">Dikter</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/namn">Gamla namn</a></li>
+              <li><a href="/ormsj%C3%B6dialekt/dialektord">Dialektord</a></li>
+            </ul>
+          </li>
+          <li><a href="/f%C3%B6retag/ica">Företag</a></li>
+          <li class="submenu submenu-foretag">
+            <ul>
+              <li><a href="/f%C3%B6retag/ica">Ormsjödalens ICA-affär</a></li>
+              <li>
+                <a href="/f%C3%B6retag/big%C3%A5rdar">Lappmarkens bigårdar</a>
+              </li>
+              <li><a href="https://hastskoteatern.se/">Hästsko-teatern</a></li>
+            </ul>
+          </li>
+          <li><a href="/jakt-fiske">Fiske</a></li>
+          <li><a href="/boende">Var ska jag bo</a></li>
+          <li><a href="/gamla-tider">Gamla tider</a></li>
+          <li><a href="/bys%C3%A5gen">Bysågen</a></li>
+          <li><a href="/camping">Camping, bad</a></li>
+          <li><a href="/galleri">Bilder från byn</a></li>
+          <li><a href="/anslagstavla">Anslagstavla</a></li>
+          <li><a href="/forum">Ormsjö forum</a></li>
+          <li><a href="/g%C3%A4stbok">Gästbok</a></li>
+          <li><a href="/kontakt">Kontakta oss</a></li>
+        </ul>
+      </nav>
+      <!-- /MENY -->
+
+      <main class="content" id="content">
+        <div class="gb-wrapper">
+          <h1>Ormsjös Gästbok</h1>
+          <form
+            name="gastbok"
+            id="gastbok"
+            class="gb-form"
+            method="post"
+            action="/gastbok/tack.html"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+          >
+            <fieldset class="gb-fieldset">
+              <input type="hidden" name="form-name" value="gastbok" />
+              <p hidden>
+                <label>Lämna detta fält tomt: <input name="bot-field" /></label>
+              </p>
+              <label for="gb-name">Namn: *</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-name"
+                name="name"
+                required
+              />
+              <label for="gb_text_area">Meddelande: *</label>
+              <textarea
+                id="gb_text_area"
+                name="message"
+                rows="8"
+                cols="50"
+                required
+              ></textarea>
+              <div class="gb-emoji-bar">
+                <button type="button" class="gb-emoji" data-emoji="🙂">
+                  🙂
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="🙁">
+                  🙁
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😮">
+                  😮
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😈">
+                  😈
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😃">
+                  😃
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😘">
+                  😘
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😉">
+                  😉
+                </button>
+                <button type="button" class="gb-emoji" data-emoji="😐">
+                  😐
+                </button>
+              </div>
+              <label for="gb-location">Ort:</label>
+              <input
+                type="text"
+                class="gb-field"
+                id="gb-location"
+                name="location"
+              />
+              <p class="gb-note">
+                Namn, ort och meddelande visas öppet på sidan.
+              </p>
+              <input type="submit" name="submit" value="Posta inlägget" />
+            </fieldset>
+          </form>
+          <div class="gb-posts">
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Önskar alla Ormsjöbor en trevlig, och fet-fettisdag. Där det
+                feta<br />
+                står för god mat, som om söndagen inleddes ätandes av fett
+                fläsk.<br />
+                Måndagen som kallades den blå-måndagen skulle syfta till dagen
+                där<br />
+                allmogen skulle äta bullar för tillnyktring av gårdagars rus.
+                Numera så<br />
+                ätoms vetebullar strax efter nyår, och kallas semlor. Om denna
+                ordning<br />
+                kan man ju tycka. Och om nykterheten därstädes ovillkorigt
+                främjats,kan<br />
+                man ju fråga om det är bullarna som skulle vara orsaken. Och då
+                kan man<br />
+                med gott samvete rekommendera mera bullar.<br />
+                <br />
+                Själv så äter och tillagar jag mina blodpaltar efter min mors
+                recept.<br />
+                Av någon anledning så tycker jag att blodpalt smakar som bäst
+                när <br />
+                man får steka upp dom i lite mjölkgrädde och inmundigas med
+                några <br />
+                smörklickar och iskall mjölk och spisbröd.<br />
+                <br />
+                Har också med tiden fått stor nöjsamhet och fördragsamhet med
+                semlor.<br />
+                Men inget går upp emot fettisdagens sockrade fettisdagsbullar
+                med söt-<br />
+                saltsockrad het mjölk med kanel i djup tallrik. Allt enligt min
+                mors <br />
+                recept. Vanans makt är stor, min fru har stor tolerans så länge
+                som<br />
+                jag själv står vid spisen.<br />
+                <br />
+                Slutligen fanns det i gammal folktro, att bjöd man inte
+                främmande folk<br />
+                som hälsade på om fettisdagen på blodpalt och hetvägg, kunde
+                man<br />
+                drabbas av många års olycka, och att skorstenen kunde blåsa ner.
+                Och<br />
+                något värre fanns inte på den tiden.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-03-03 18:25</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erland Isaksson</h2>
+              <div class="gb-post-text">
+                Hej Ove!<br />
+                Ser att skriver mål,det kan ju vara roligt men det svåry
+                tala/förstå vad so menas.<br />
+                Du skriver att Valfrid var ingejör,vad jag hört via min mamma
+                Agnes Isaksson, hon har alldrig nämnt något om att han,inte hade
+                några sådana studier.<br />
+                Vafrid var ju mammas morbror.<br />
+                Det var länge sedan jag pratade med dig om vår hemmbyggd.<br />
+                Träffade Karin i sommras på Ormsjödagen.<br />
+                Börje är han kvar i Sunsvall,träffade honom några gånger i
+                Helgim vid 3 storea tallar och två fika bord.<br />
+                När man var ung vid 7-10 år brukade vi fträffas uppå Månbergt,
+                då vi måste vara i getskogen ett partre veckor varje sommar.<br />
+                Staffan Edström och Stig Vestergren var med<br />
+                Ha det bra,
+              </div>
+              <p class="gb-post-date">Slagsta / Stockhom 2014-03-03 17:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Det är inte alls roligt när klåfingrade går in på hemsidan bara
+                för<br />
+                att förstöra vad man i sina bästa ambitioner försöker göra något
+                bra<br />
+                av. Vad jag förstår så är det att man måste skapa sig
+                brandväggar och <br />
+                virusprogram för att skydda sig mot angrepp. Själv så prenumerar
+                jag <br />
+                för några få kronor per/år för att skydda datorn och mig själv
+                mot <br />
+                dessa angrepp. Tycker nog att det fungrar hyfsat. Men varför kan
+                dessa <br />
+                hackare gå in på vår hemsida i ren illvilja, och hur kan dom
+                hålla på.<br />
+                Skulle själv nog kunna tänka mig att skriva mer, om det inte
+                vore för<br />
+                dessa angrepp
+              </div>
+              <p class="gb-post-date">Göteborg 2014-03-03 15:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Att "hurr" fettisdag i Månsbergsvältan blev ett begrepp i Ö.
+                Ormsjö<br />
+                på Ingenjören Valfrid Forsgrens tid. Många voro de som försökte
+                att<br />
+                med skidor, brädlappar och kartong våga sig på denna bedrift att
+                "hurr"<br />
+                nedför det 75 m. tvära stupet. Men det var bara Valfrid som
+                medelst sin<br />
+                stolpkälke vågade sig ända upp. Och många voro de som avrådde
+                honom på<br />
+                vägen. Men Valfrid svarade att det är ingen fara, för ner kommer
+                jag i<br />
+                allafall. Och Valfrid är än idag den ende som medelst stolpkälke
+                på toppen av vältan med dödsförakt "hurrade" sig ner över detta
+                stup.<br />
+                När Valfrid efter några sekunder som upplevdes som minuter
+                landade i ett moln av snö som yrde vida omkring. Så stod där
+                Valfrid upprätt<br />
+                hållande stolparna krampaktigt som var kvar av kälken i sina
+                händer.<br />
+                ps.Denna episod har "Knaftarkungen" berättat ds.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-03-03 13:38</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                TACK ALLA, ingen nämnd &amp; ingen glömd på Min dag.... ♥-LIGT
+                STORT TACK!
+              </div>
+              <p class="gb-post-date">2014-02-27 19:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Bengt Persson</h2>
+              <div class="gb-post-text">
+                Hej alla läsare.<br />
+                Som ni ser så har denne "rolige" skrivare vaknat igen och visar
+                sina "kunskaper".<br />
+                VARNING!! Klicka inte på den bifogade länken, den blåa texten,
+                det kan vara förödande för era datorer, säkerhet m m.<br />
+                Tidigare så tog webbmaster snarast och omgående bort all denna
+                rappakalja till fördel för oss alla.<br />
+                Jag hoppas innerligen att nuvarande webbmaster ser och tar bort
+                detta inlägg snarast, eller att någon som har kontakter ber
+                honom/henne att ta bort inlägget.<br />
+                <br />
+                Här är snö, grått och noll.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2014-02-27 08:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Angående hembygdsböckerna:<br />
+                I somras läste jag Ormsjöboken från pärm till pärm och upptäckte
+                att jag gjorde det med helt andra ögon än när den var nyligen
+                utkommen. (Jag tänker inte på "skumrasket" som kommer med åren!)
+                Självklart är det så att inslagen på hemsidorna, berättelserna,
+                ökar intresset och håller det vid liv.
+              </div>
+              <p class="gb-post-date">Lövånger 2014-02-05 09:55</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Tack Bengt för dom vänliga orden. Några nya böcker blir det nog
+                inte.<br />
+                Däremot har jag haft mycket nöje av Erik Jonssons böcker, som
+                varmt<br />
+                kan rekommenderas. Ormsjöboken och Utvandrarböckerna är
+                ovärderliga för<br />
+                alla som släktforskar eller om man är intresserad av sin
+                hembygds historia. Vid tillfällen kommer jag att dela med mig av
+                denna. Och Ormsjö hemsida måste få nya deltagare och läsare för
+                sin och bygdens<br />
+                överlevnad, och där kan alla vara med och lämna sitt bidrag.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-02-01 15:25</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                TACK Ove.<br />
+                Tack för alla de intressanta saker du skriver om. Kvarnen,
+                händelserna m m.<br />
+                <br />
+                När jag läste ditt senaste med anteckningar som Elis hade gjort,
+                så blev jag påmind om mycket.<br />
+                Detta med "farbror" Ingemars olycka hade jag glömt helt. Ingemar
+                var bror till min farfar Adrian, därav "farbror" för min
+                pappa.<br />
+                <br />
+                Valter Bergström hade jag totalt glömt bort, men påmindes.<br />
+                Jag var till morsan i går, och vi pratade om allt detta, även
+                hon hade glömt, och inte på årtionden tänkt på de händelser som
+                du Ove skrivit om.<br />
+                <br />
+                HUR, hur skall du Ove kunna dokumentera allt som du vet och gör
+                oss andra påminda om? Det är ovärderliga uppgifter du sitter
+                inne med. Tack för att du delar dem med oss andra.<br />
+                Skriva en bok? Spela in dina berättelser? Stor som smått är
+                väldigt viktigt för hela bygden och vi som kommer därifrån. Det
+                finns nog inget släkte eller familj som inte skulle beröras av
+                och i dina berättelser.<br />
+                <br />
+                TACK än en gång, och jag hoppas du fortsätter med det du har
+                börjat med och satt i gång. Vi är nog många som är tacksamma för
+                dina kunskaper och minnen och som gärna vill få ta del av flera
+                anteckningar.<br />
+                Jag ser fram mot nästa anteckning du gör.<br />
+                <br />
+                Blir det för långa historier för denna gästbok, så varför inte
+                skriva dem under "Forum" där mängden är fri. Där skulle vi vara
+                många som vill följa dig.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2014-01-30 11:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Elis har antecknat alla olyckor under 1900-talet där han<br />
+                kände personerna. Här är några av dom.<br />
+                <br />
+                Den 23 mars 1953 omkom Isak Isaksson i Västvattenbäcken när<br />
+                en isbröt lossade vid arbete med timmerrännan.<br />
+                <br />
+                Den 27 juni 1963 blev Ingmar Persson påkörd och dödad när<br />
+                han lämnat mjölkhinkarna om morgonen. <br />
+                <br />
+                Den 21 maj 1985 hälsade Valter Bergström på Elis. Och på<br />
+                kvällen fick Elis bud om att Valter drunknat vid fiske i<br />
+                Harrsjön.<br />
+                <br />
+                Söndagen den 26 jan.1986 var Stefan Bergström och uppvaktade
+                <br />
+                Elis Persson på 75-årsdagen. Dagen efter den 27 jan. när han
+                <br />
+                var på väg med lastbilen blev han påkörd och dödad av mjölk-<br />
+                bilen.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-26 21:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Till Elis minne tillägnar jag en dikt av norrlänningen Albert
+                Viksten.<br />
+                <br />
+                Den värld jag såg i hans ögon....<br />
+                <br />
+                Nyss höll jag en vän i handen <br />
+                och såg en värld i hans blick, <br />
+                och kände mig glad som en lärka,<br />
+                när jag över ängen gick.<br />
+                <br />
+                Nu står jag vid graven och gråter,<br />
+                för den kallnande handens skull-<br />
+                men världen jag såg i hans öga<br />
+                kan aldrig förvandlas till mull.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-26 08:44</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Kära Ove! Vi är ett antal som bara kommer ihåg dom som Elis
+                skrev om! Så berätta!
+              </div>
+              <p class="gb-post-date">Lövånger 2014-01-25 21:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                För tre år sedan den 26 jan.2011, fick vi fira vår egen
+                Knaftarkung<br />
+                Elis Persson på hans 100-årsdag. Normalt så firar vi i Sverige
+                våra<br />
+                kungars födelse-dödsdagar. I dag var jag och såg filmen om
+                "Hundra-<br />
+                åringen som klev ut genom fönstret och försvann" kan varmt
+                rekomen-<br />
+                dera filmen. Elis skulle då aldrig ha hoppat ut, för han fick
+                bra<br />
+                omvårnad under sin tid på Bergvattengården. Men krafterna ebbade
+                ut<br />
+                och Elis fick somna in lungt och fridfullt. Elis lämnade många
+                minnen<br />
+                efter sig, och nästan dagligen så blir man påmind om dem. Det
+                svåra <br />
+                med att berätta dom är att dom flesta handlar om människor som
+                ingen<br />
+                längre kommer ihåg, detta gäller även det han skrev ner. Elis
+                var unik<br />
+                och hans minne var knivskarpt ända till hundraårsdagen.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-25 19:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Det var mycket behaglig tid, som jag härom sommaren anlände till
+                den<br />
+                stora byn Ormsjö för att uppteckna gamla historier och ta reda
+                på<br />
+                ålderdomliga och egenartade plägelser och föreställningar. Så
+                skrev<br />
+                Levi Johansson vid sin uppteckningsresa år 1917 för Länsmuseet
+                i<br />
+                Västernorrland. Levi bodde på den gammaldags trevliga
+                gästgivargården.<br />
+                Där fanns god mat och oblandat kaffe i överflöd och inte <br />
+                fattades det fotogen heller. Han behövde inte springa runt i
+                gårdarna<br />
+                utan folk kom och var ivriga att berätta och påminde varandra.
+                Det var<br />
+                vid ett sådant tillfälle han fick berättelser om mystiska
+                företeelser<br />
+                vid den gamla kvarnen och kvarnhuset vid Ormbäcken. Jag har
+                förstått<br />
+                att det är min farfars broder Olov Hedberg född 1870 som en
+                höst-<br />
+                natt råkade ut för saker som inte gick att förklara.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-23 18:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Skvaltkvarnen byggdes sannolikt av Elias Eliasson även kallad<br />
+                "Gubbiljas" i senare delen av 1800-talet. Kvarnen var i bruk
+                <br />
+                så sent som vid nödåren 1918-1919. Skvaltkvarnen hade ett
+                ver-<br />
+                tikalt verkande skovelhjul med överfall vilket inte var van-<br />
+                ligt för den behövde mer vatten än vanliga. Kvarnen skulle
+                sen<br />
+                1927 flyttas till Umeå och Gamlia och är i bra skick för sin<br />
+                ålder, och finns till allmänhetens beskådande. Det går även
+                se<br />
+                den på museets hemsida.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-21 18:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Till alla som följt SM på skidor från Umeå och Gammlia. Då
+                har<br />
+                ni kunnat se skaltkvarnen från V.Ormsjö som står som
+                rundnings-<br />
+                märke på banorna vid Gammlia. Den stod rakt söder om affären
+                vid<br />
+                krondiket. Det kan vara den enda som finns kvar av den
+                sorten.<br />
+                <br />
+                Även ett stort Grattis till Leonard som har blivit med körkort.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-19 12:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Nu har även vintern kommit till Göteborg, -2 och 2 cm. snö.<br />
+                Solen har redan visat sig några gånger och dagarna har redan<br />
+                blivit längre. Har vi tur kan vi få några veckors vinter.<br />
+                Skatorna bygger för fullt på sina bon. Och om några veckor
+                <br />
+                får vi det första vårtecknet med Båtmässan i Göteborg.<br />
+                Önskar alla en fin vårvinter.
+              </div>
+              <p class="gb-post-date">Göteborg 2014-01-18 11:49</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ormsjödalens Ekonomiska förening</h2>
+              <div class="gb-post-text">
+                Vill på detta sätt sända den största och godaste Bamsekram till
+                er alla, som utan att blivit tillfrågad, helt spontant och
+                ideellt kom och hjälpte föreningen med inventering på
+                Ormsjödalens Ica. De var 9 från Ö.Ormsjö, 2 från V.Ormsjö, 1
+                från Brännåker och 1 från Norråker.<br />
+                Det värmer i våra föreningshjärtan att ni bryr er om butiken och
+                vi som kämpar för den.<br />
+                Än en gång tusen tack
+              </div>
+              <p class="gb-post-date">2014-01-06 11:40</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                GOTT NYTT ÅR till er alla läsare av denna gästbok.<br />
+                Särskilt till alla infödda Ormsjö bor och deras ättlingar var
+                helst i landet och världen ni befinner er.<br />
+                <br />
+                Här i Kyrktåsjö är det ca + 1 och snöblandat regn, ca 1 dm snö,
+                alltså i slutet av oktober, ej årsskiftet.<br />
+                Jag var hem till mamma Greta och bror Bertil i Ormsjö idag och
+                åt nyårslunch. God mat och trevligt sällskap.<br />
+                <br />
+                Där är det kanske ca 1,5 dm snö, blidväder o s v.<br />
+                2 skotrar sågs vid macken.<br />
+                Inga nyanlända nyårsfirare från andra håll sågs på någon gård. I
+                många hus har man ljusstakar tända, men det är igensnöade
+                infarter.<br />
+                Likadant var det i julhelgen.<br />
+                <br />
+                Synd på sån fin bygd, men förklaringar finns och förstås
+                naturligtvis.<br />
+                <br />
+                Tack till ICA i Ormsjö och dess underbara personal, tack för det
+                gångna året och väl mött 2014.
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-12-31 15:53</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                Jag vill på detta vis, ÖNSKA ER ALLA, ett GOTT NYTT ÅR och tacka
+                för det gångna året som gått.
+              </div>
+              <p class="gb-post-date">Dorotea 2013-12-27 20:48</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Martin</h2>
+              <div class="gb-post-text">Grattis, Ove!</div>
+              <p class="gb-post-date">2013-12-27 07:08</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Grattis, Ove! Med en enkel tulipan..........
+              </div>
+              <p class="gb-post-date">Lövånger 2013-12-27 06:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erna och Ove</h2>
+              <div class="gb-post-text">
+                Önskar alla Ormsjöbor en GOD JUL och GOTT NYTT ÅR.<br />
+                Och ett stort TACK till alla på affären för att ni finns.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-12-23 11:14</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:hrlind@bredband.net">Ann-Mari o Roine</a>
+              </h2>
+              <div class="gb-post-text">
+                Önskar alla en God Jul o Ett Gott Nytt År <br />
+                <br />
+                Uppsala 2013-12 22
+              </div>
+              <p class="gb-post-date">Uppsala 2013-12-22 13:50</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:roland_nordin@hotmail.se"
+                  >Ingrid &amp; Roland</a
+                >
+              </h2>
+              <div class="gb-post-text">
+                Vill tillönska alla Ormsjöbor en god jul å gott nytt år<br />
+                Ett litet extra till affären
+              </div>
+              <p class="gb-post-date">Härnösand 2013-12-22 12:01</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin å Bengt Jonsson</h2>
+              <div class="gb-post-text">
+                Vi önskar alla en God Jul och Ett Gott Nytt År!
+              </div>
+              <p class="gb-post-date">Svanaby 2013-12-18 13:57</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:svedmusik@yahoo.com">Johnny Svedberg</a>
+              </h2>
+              <div class="gb-post-text">
+                🙂En julhälsning till Gunilla Wikner!
+              </div>
+              <p class="gb-post-date">Frösön 2013-12-12 21:42</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ica Nära Ormsjödalen</h2>
+              <div class="gb-post-text">
+                Öppettider på Ormsjödalens Ica under Jul/Nyår och
+                trettondagshelgen<br />
+                Lördag 21:a dec. öppet 10,00 - 16,00<br />
+                Söndag den 22:a dec. öppet 12,00 - 16,00<br />
+                Måndag 23:e dec. öppet 10,00 - 17,30<br />
+                Julafton Stängt<br />
+                Juldagen Stängt<br />
+                Annandagjul Stängt<br />
+                Fredag den 27:e dec. öppet 10,00 - 17,30<br />
+                Lördag 28:e dec. öppet 10,00 - 13,00<br />
+                Söndag den 29:e dec. Stängt<br />
+                Måndag 30.e dec. öppet 10,00 - 17,30<br />
+                NYÅRSAFTON öppet 10,00 - 15,00<br />
+                Nyårsdagen 1:a jan. Stängt<br />
+                Lördag 4:e jan. öppet 10,00 - 13,00<br />
+                Söndag 5:e jan. Stängt<br />
+                Måndag 6:e jan. Stängt<br />
+                <br />
+                En God Jul &amp; Gott Nytt År vill vi önska er alla
+              </div>
+              <p class="gb-post-date">Västra Ormsjö 2013-12-09 13:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Sametrollkärringen även kallad "Spå Märit" har det skrivits
+                många<br />
+                sägner om. Hon bodde vid Bubacken vid Ormbäcken. Där hade hon en
+                tall<br />
+                med spenar som hon mjölkade. Hon hade även en offerkas, och lär
+                ha sagt att den som den antände skulle alla hus brinna för. Karl
+                Jakobsson var<br />
+                den som tände på kasen, och när han sen rodde hem över sjön så
+                stod<br />
+                hans gård i brand. Det skulle sedan brinna många hus på detta
+                hemman<br />
+                den sista stora branden var Folkets Hus 1948.<br />
+                <br />
+                Men spå Märit skulle få sitt straff. Hin skulle henne hinna
+                ifatt i en<br />
+                lada vid Ormbäcksviken, och där dängde han henne i stockarna och
+                det <br />
+                blev en kamp på liv och död. Hin skulle till sist dra Märit
+                mellan <br />
+                några stockar så att blodet färgade hela ladan röd. Enligt Elis
+                stod<br />
+                ladan kvar till regleringen av Ormsjön i början på 1950-talet.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-12-09 09:45</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Elis Persson lämnade många minnen efter sig. Han hade även en
+                del nedteckningar under sitt 100-åriga liv om händelser i byn.
+                Bl.a. om<br />
+                bränder. 1905 brann det hos Henrik Olofsson Smith "Nygården"
+                Knaften.<br />
+                1922 så brann Karl Pettras Johanssons hus (där Åke Ingelsson bor
+                idag)<br />
+                1929 brann Johan Fridlunds där även Sahlmans affär var
+                inrymd.<br />
+                1935 brann Karl Söbergs amerika-inspirerade hus med affär och
+                bio.<br />
+                1938 brann Anna Sjögrens ladugård.<br />
+                1942 brann Johan Burströms ladugård.<br />
+                1948 brann Ormsjö Folkets hus. Arne Karlsson och Sune Lindman
+                räddade<br />
+                P.E. Lindgrens biografmaskin och film.<br />
+                1948 brann Artur Wörlens ladugård. Artur hade för SCA räkning
+                köpt och<br />
+                förvarade dynamit i höladan. Med denna risk vågade sig ingen in
+                <br />
+                för att rädda kon i eldhavet. Dynamiten small och hela
+                ladugården<br />
+                lyfte och for in i skogen. Kvar stod kon något chockad, och
+                fick<br />
+                nytt husrum i Frans Karlssons ladugård. Under sistlidna sommar
+                <br />
+                frågade jag Artur om denns historia, och den var sann.<br />
+                1952 brann Leo Burströms loge.<br />
+                1954 brann Hilmar Veterlunds rökbastu strax före hjul.<br />
+                <br />
+                Många platser har också fått namn efter bränder. Kiliansbränna
+                (Vikmon)<br />
+                Fjällbränna, Granlidbränna och Sotbränna som var den största där
+                militär<br />
+                kallades in för brandbekämpning under flera veckor.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-12-03 14:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ove.isaksson@comhem.se">Ove Isaksson</a>
+              </h2>
+              <div class="gb-post-text">
+                Kan förstå din morfar Yngves reaktion över sonen Leifs tilltag
+                att<br />
+                sända radiovågor uti etern. Till detta behövs ett
+                amatörradiocertifikat<br />
+                och det kostade nog en del pengar. Leif skulle senare bli en
+                flitig DX-<br />
+                are och hade kontakter över hela världen med likasinnade. Ibland
+                så tänker man tillbaka på människor från sin barndom och tänker
+                på hur <br />
+                många som skulle ha blivit framgångsrika idrottare,företagare
+                och eller<br />
+                vad som helst. Tyvärr så satte ekonomin och jantelag hinder i
+                vägen för<br />
+                många.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-11-27 17:04</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:amarace@hotmail.com">Magnus Karlsson</a>
+              </h2>
+              <div class="gb-post-text">
+                Mycket roligt att läsa om Morfar Ove, visste att han höll på med
+                sånt, men just det där har jag aldrig hört 🙂<br />
+                (har däremot hört att Leif nån gång då i sin ungdom byggde om en
+                radio så den kunde sända, det föll inte i godo hos morfar, den
+                radion slängdes upp på Lagårdsvinden, där den låg kvar när jag
+                var liten och hittade, var då jag fick höra det, var mormor som
+                berättade det, frågade leif och det var tydligen sant).<br />
+                <br />
+                Morfar (Yngve) var väl en av dom första att ha TV också, dom
+                fanns kvar i lagården, varje tv sedan början, tyvärr råkade dom
+                ut för min nyfikenhet och hamnade i beståndsdelar när jag var
+                liten 🙂 Var ju en guldgruva för en liten kille med lite verktyg
+                där.<br />
+                <br />
+                För övrigt är det självklart roligt att läsa allt som skrivs här
+                🙂
+              </div>
+              <p class="gb-post-date">Avaträsk 2013-11-25 02:06</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Ingen skulle idag acceptera dom störningar som vi hade i TV:ns
+                och radions barndom i form av snö och brus. Yngve Norström var
+                föregångare <br />
+                i radions barndom. Han köpte byggsatser och byggde ihop
+                radioapparater.<br />
+                Om ett rör eller säkring hade gått sönder förtäljer inte
+                historien. När han mätte upp dom olika kretsarna i radion med en
+                vanlig amperemeter så<br />
+                försvann det störande bruset. Han monterade in amperemetern i
+                radion <br />
+                och skickade in "uppfinningen". Tyvärr så var det någon som
+                "stal" och<br />
+                sökte patent, amperemetern skulle senare finnas i alla
+                radioapparater<br />
+                och kallas "Jonssonsäkringen" innan transistorerna
+                revolutionerade radion.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-11-08 19:03</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Christin</h2>
+              <div class="gb-post-text">
+                Frans var inte först med att ha TV i byn, inte yst i byn i alla
+                fall. Både han och jag brukade vara hos Faff och Farmor och se
+                på TV. Det var ofta så många där för att se allt fantastiskt som
+                TV visade så stolarna inte räckte till och jag brukade få sitta
+                i hans knä. <br />
+                Jag har också många goa minnen med Frans och Svea, som jag
+                tyckte hade så varma och goa ögon....
+              </div>
+              <p class="gb-post-date">Svanaby 2013-11-06 15:54</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:bengt-l.persson@telia.com">Bengt Persson</a>
+              </h2>
+              <div class="gb-post-text">
+                Hej Åke och alla andra gamla och äldre.<br />
+                Visst vore det kul med lite uppdateringar av minnen från vår
+                ungdomstid i Ormsjö och Ö Ormsjö.<br />
+                Många av oss, kanske de allra flesta, har idrottsliga
+                anknytningar genom Uven och dess verksamheter. De flesta
+                familjer i trakterna hade säkert någon eller några barn/ungdomar
+                som spelat för Uvens alla olika lag, allt från pojklaget,
+                B-laget till A-laget. Vi har alla våra egna minnen därifrån,
+                antingen som aktiva, diverse ledar eller publik<br />
+                Tänk och betänk vilken bra fostran Uven var för många av oss.<br />
+                Vi lärde oss kamratskapets stora betydelse i en så liten bygd.
+                Vi lärde oss att ta vara på gemenskapen, hjälpa varandra inom
+                idrotten, berömma varandra för goda prestationer och inte minst
+                visa respekt och hänsyn för både ungdomskamrater, andra
+                barn/ungdomar och vuxna.<br />
+                Finns denna gemenskap och sammanhållning både inom och utanför
+                generationerna nu för tiden? Nu menar jag inte specifikt i våra
+                trakter, utan generellt.<br />
+                <br />
+                Det vore trevligt, uppfriskande av minnet och upplyftande om
+                flera läsare och skrivare, som följer denna tråd som Åke
+                initierat, kan och vill fortsätta berättelserna på denna
+                sida.<br />
+                Det är säkert flera som är inne här i Gästboken och läser än på
+                Forum. Kanske flera från andra delar av landet, det kan visa dem
+                vår historia och våra minnen.<br />
+                <br />
+                Förlåt längden på mina inlägg. Jag skall försöka bättra mig, om
+                än det är svårt att "lära gammhunn sitta".
+              </div>
+              <p class="gb-post-date">Kyrktåsjö 2013-11-05 17:13</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                1961-1962 så var jag, som vanligt hos Frans &amp; Svea. Mycket
+                snälla människor. Frans rökte och brukade lämna långa fimpar i
+                askkoppen. Jag tog en fimp och fjutta på och tog några bloss, då
+                vände sig Svea sig om och sa, akta Dig, så inte Frans ser att Du
+                röker! Frans satt och tittade på TV, så han såg/hörde inget av
+                detta. Det var tider det, jag var ju bara 7-8 år då... Tror att
+                Frans var en av dom första i byn, att ha TV?
+              </div>
+              <p class="gb-post-date">2013-11-05 12:51</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:ake.johansson@bahnhof.se">Åke Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Kom igen Ormsjö bor och alla som är utspridda i Sveriges långa
+                land och närliggande byar! Börja att skriva något om vad som
+                händer i byn,vad Ni själva tycker och tänker, vad som kommer att
+                hända och varför inte skriva om -Vad hände det för 50 år
+                tillbaka? Jag tror att många har mycket att berätta.<br />
+                <br />
+                Lycka till!
+              </div>
+              <p class="gb-post-date">Sollentuna 2013-11-04 18:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erland</h2>
+              <div class="gb-post-text">
+                Bra Sonja, att du puffar på vår gannby.<br />
+                Jag har nyligen visat min granne, på Goglert var vi kommer i
+                från.<br />
+                <br />
+                Bilderna otroligt informativa,med vägar hus och lokaler.<br />
+                Jag inf. att vår lilla by Östra Ormsjö, med ca. 30 hushåll,med
+                en bra affär med allt,från hästskor till knappar gymnastikstor
+                blåa trelleborg.<br />
+                <br />
+                Ha det så bra,skärpning Ormsjöbor.<br />
+                Vi från Östra Ormsjö,är nog aktiva.<br />
+                Ha det
+              </div>
+              <p class="gb-post-date">Stockholm 2013-11-01 22:07</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Ormsjöbor!<br />
+                Kom igen!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-11-01 20:24</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Apropå "glaset i örat" Sonja. År 1922 så hälsade min morfars far
+                "Karl<br />
+                Pettrasson" på hos Maria på slottet (mor till Elis Persson).
+                Karl var<br />
+                något döv och hade hörlur som han hade ställt på bordet. Maria
+                dukade fram och stod vid spisen och kaffepannan, när hon sen
+                pratade med Karl<br />
+                så skulle han ta hörluren, men i hasten så tog han gräddkannan
+                till örat. Därifrån kommer nog också uttrycket att "Karlpettra"
+                var het och<br />
+                bös. Vilket också har gått i arv till efterkommade generationer.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-10-20 23:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Tack, Erland! Jag testar någon dag när vinterstormen viner runt
+                knutarna!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-10-18 16:12</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Erland</h2>
+              <div class="gb-post-text">
+                Hej Sonja!<br />
+                Ser att du vill veta recept inf. mesekams.<br />
+                Sök på Google<br />
+                Sökord mesekams<br />
+                Margas recept Ägg och mjölmat<br />
+                <br />
+                Västerbottens museum sid 269<br />
+                <br />
+                Det finns många recept,på allt som var aktuellt början 1920-
+                talet.<br />
+                Solen skiner+5 gr<br />
+                Ha en bra dag
+              </div>
+              <p class="gb-post-date">Slagsta 2013-10-18 2013-10-18 10:46</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Mamma Vera brukade också koka "mesekamsen" ibland. Det var tider
+                att längta tillbaka till. För mig är "kamsen" och "paltn" samma
+                sak! Rätta mig om jag har fel, som Hasse Alfredsson sa i "Glaset
+                i örat"!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-10-16 19:27</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove Isaksson</h2>
+              <div class="gb-post-text">
+                Apropå kokande grytor. Så erinrar jag min Mors berättelser från
+                tiden<br />
+                i fäboden vid Fjällbränna. Efter det att mjölken var ystad så
+                skulle vasslan kokas i en stor gryta under öppen eld till mese.
+                Det var ett ständigt rörande och passande i många timmar för att
+                det inte skulle <br />
+                brännas vid. Det var kanske då under tiden som min Mor kom på
+                att man kunde forma mjöl i fingertjocka "purror" och koka dom
+                med till mesekams<br />
+                vilket jag under min barndom ätit med stor förstjusning. I
+                Fjällbränna<br />
+                så kallades dom för "purreguckar". En "fuskpurreguck" kan man
+                göra med<br />
+                med mesost i lag och koka kams i olika former i denna. Som
+                alltid skall <br />
+                både kams och palt inmundigas med tunnbröd, smör och kall mjölk.
+                Smaklig<br />
+                måltid!
+              </div>
+              <p class="gb-post-date">Göteborg 2013-10-14 20:47</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:sonja.forssgren@skebo.ac">Sonja Forssgren</a>
+              </h2>
+              <div class="gb-post-text">
+                Ett försök att hålla grytan kokande:<br />
+                Det fanns en tid när bilen inte var var mans egendom, vilket
+                gjorde att avståndet mellan Östra och Västra var betydligt
+                längre än idag. Tack och lov hade vi SPARKEN! En vacker
+                vinterdag, kanske i början av 40-talet, hände följande: Mor Vera
+                och kusin Karin-Stina (f Lindberg) sparkade till Sjöströms och
+                "handlade", och man får förmoda att även ett och annat kaffebord
+                besöktes. På återvägen drabbades de nämligen av "kaffedarren".
+                Nu var goda råd dyra men nöden är uppfinningarnas moder. Vid
+                "bôxbacken" satte de sig på var sin spark och plockade fram den
+                hos farbror Sjöström inhandlade falukorven. "Kaffedarren" hävdes
+                och äventyret blev en historia att berätta för lång tid
+                framöver!
+              </div>
+              <p class="gb-post-date">Lövånger 2013-10-13 19:49</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Tobias &amp; Ida Sjöström</h2>
+              <div class="gb-post-text">
+                Vi tackar för gratulationerna och den fina presenten 🙂 Vi ser
+                fram emot en underbar sommarkväll på MS/ Anna Petronella i
+                Ormsjöns lugna vatten 🙂
+              </div>
+              <p class="gb-post-date">Dorotea 2013-10-12 08:56</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:rydjohan@gmail.com">Östen Johansson</a>
+              </h2>
+              <div class="gb-post-text">
+                Trevlig hemsida här i Östra Ryd har vi ett byalag som har
+                lyckats bland annat bygga en Qstarmack<br />
+                Vi jobbar nu med att få bredband till alla hushåll.<br />
+                Läs gärna på
+                <a href="http://www.bredbandve22.se">www.bredbandve22.se</a>
+              </div>
+              <p class="gb-post-date">Östra Ryd 2013-10-09 14:31</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">
+                <a href="mailto:Evacat59@hotmail.se">Evacatrin</a>
+              </h2>
+              <div class="gb-post-text">
+                TACK FÖR ATT NI FINNS, ORMSJÖDALENS ICA !!!<br />
+                Får alltid ett trevligt bemötande av dess personal när man
+                "hälsar på".
+              </div>
+              <p class="gb-post-date">2013-09-30 11:58</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Ove och Erna</h2>
+              <div class="gb-post-text">
+                Grattis Tobias och Ida på er stora dag. Vår present blir en
+                romantisk<br />
+                tur med Ms/Anna Petronella på Ormsjöns blanksvarta vatten en
+                lugn sommarkväll med något gott att äta och dricka därtill.
+              </div>
+              <p class="gb-post-date">Göteborg 2013-09-29 15:18</p>
+            </article>
+            <article class="gb-post">
+              <h2 class="gb-post-name">Kjell Wahlberg</h2>
+              <div class="gb-post-text">
+                STORT GRATTIS till Tobias Sjöström och Ida ((Brännvall)), som
+                idag gifter sig i Dorotea Kyrka.
+              </div>
+              <p class="gb-post-date">2013-09-28 12:04</p>
+            </article>
+          </div>
+          <nav class="pagination" aria-label="Gästbokens sidor">
+            <a href="/g%C3%A4stbok/sida/2">[Föregående]</a>
+            <a href="/g%C3%A4stbok">1</a>
+            <a href="/g%C3%A4stbok/sida/2">2</a>
+            <span aria-current="page">3</span>
+            <a href="/g%C3%A4stbok/sida/4">4</a>
+            <a href="/g%C3%A4stbok/sida/5">5</a>
+            <a href="/g%C3%A4stbok/sida/6">6</a>
+            <a href="/g%C3%A4stbok/sida/7">7</a>
+            <a href="/g%C3%A4stbok/sida/8">8</a>
+            <a href="/g%C3%A4stbok/sida/9">9</a>
+            <a href="/g%C3%A4stbok/sida/10">10</a>
+            <a href="/g%C3%A4stbok/sida/11">11</a>
+            <a href="/g%C3%A4stbok/sida/12">12</a>
+            <a href="/g%C3%A4stbok/sida/13">13</a>
+            <a href="/g%C3%A4stbok/sida/14">14</a>
+            <a href="/g%C3%A4stbok/sida/15">15</a>
+            <a href="/g%C3%A4stbok/sida/16">16</a>
+            <a href="/g%C3%A4stbok/sida/17">17</a>
+            <a href="/g%C3%A4stbok/sida/18">18</a>
+            <a href="/g%C3%A4stbok/sida/19">19</a>
+            <a href="/g%C3%A4stbok/sida/20">20</a>
+            <a href="/g%C3%A4stbok/sida/21">21</a>
+            <a href="/g%C3%A4stbok/sida/22">22</a>
+            <a href="/g%C3%A4stbok/sida/23">23</a>
+            <a href="/g%C3%A4stbok/sida/4">[Nästa]</a>
+          </nav>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        Copyright &copy; Ormsjödalens ekonomiska förening. E-mail:
+        <a href="mailto:info@ormsjo.com">info@ormsjo.com</a>
+      </footer>
+      <a class="back-to-top" href="#top">Tillbaka upp</a>
+    </div>
+  </body>
+</html>

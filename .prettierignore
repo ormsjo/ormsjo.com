@@ -1,0 +1,5 @@
+# Data, inte kod
+gastbok/arkiv.json
+_redirects
+node_modules/
+.netlify/

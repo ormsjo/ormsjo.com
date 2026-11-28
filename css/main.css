@@ -1,0 +1,1368 @@
+/*
+ * ormsjo.com – gemensam stilmall för alla sidor.
+ *
+ * Utseendet: ett vitt innehållsblad på ett skrynkligt papper
+ * (blekt 40 % och stilla när man skrollar), gråa menyknappar med ett blått
+ * piller till vänster, och systemets eget typsnitt. Gästbok, forum och
+ * anslagstavla visas som likadana rundade kort med färgad vänsterkant, ljus
+ * rubrikrad och datumet nere till höger.
+ *
+ * Innehåll:
+ *    0. Färger och mått (ändra här)
+ *    1. Grund (typsnitt, länkar, rubriker)
+ *    2. Sidlayout (.page, .content, .site-footer, hopplänken)
+ *    3. Meny (.site-nav) och undermenyer per avsnitt
+ *    4. Tillbaka upp-knappen
+ *    5. Gemensamma delar (sidhuvud, bilder, rubriker, hjälpklasser)
+ *    6. Ordlistan
+ *    7. Gästboken
+ *    8. Arkiven (forum, anslagstavla)
+ *    9. Enskilda sidor
+ *   10. Mobil (smala skärmar)
+ *
+ * Klassnamn: engelska, små bokstäver, bindestreck (t.ex. .photo-tiles).
+ * Lägen som skript slår av och på heter is-…, t.ex. .is-open.
+ * Varje byggsten har en kommentar som visar hur den skrivs i HTML.
+ */
+
+/* 0. Färger och mått ------------------------------------------------------ */
+
+:root {
+  --font:
+    system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue",
+    Arial, sans-serif;
+  --ink: #2a2f2b; /* brödtext */
+  --muted: #5c625d; /* sidfot, datum, bildtexter */
+  --heading: #2a2f2b;
+  --link: #1060ac;
+  --link-hover: #b0392d; /* rött när muspekaren är över länken */
+  --line: #d9ddd6;
+  --card: #fff;
+  --soft-bg: #f7f8f5; /* fält, formulär */
+  --focus: #0a86c2;
+  --btn-top: #f7f8f5; /* menyknapparna */
+  --btn-bottom: #e0e4de;
+  --btn-line: #b4bbb2;
+  --current: #dcecd8; /* aktuell sida i menyn */
+  --current-bar: #2f7d4f;
+  --pill: linear-gradient(#a6e4ff, #2aa3dc 50%, #0a6fa6);
+  --pill-hover: linear-gradient(#b4f2d2, #2caf72 50%, #157a4c);
+  --fade: rgb(255 255 255 / 0.4); /* blekar papperet */
+  --radius: 8px;
+  --shadow: 0 1px 2px rgb(60 50 30 / 0.05), 0 4px 16px rgb(60 50 30 / 0.06);
+  --bar: 48px; /* höjden på Meny-knappen på mobilen */
+
+  /* Korten i gästboken, forumet och på anslagstavlan: kant och rubrikrad. */
+  --green-edge: #5fae84;
+  --green-head: #d5eddf;
+  --blue-edge: #5b9ea6;
+  --blue-head: #d5e8e6;
+  --gold-edge: #d6a23a;
+  --gold-head: #f5e3b5;
+  --card-bg: #fffdf5;
+}
+
+/* 1. Grund ---------------------------------------------------------------- */
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background:
+    linear-gradient(var(--fade), var(--fade)),
+    url("/img/bakgrund.png") #f1f2ef;
+  background-attachment: fixed; /* papperet står still när man skrollar */
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a:link,
+a:visited {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover,
+a:active {
+  color: var(--link-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0.6em 0 0.4em;
+  color: var(--heading);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: -0.01em;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.55rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+hr {
+  height: 0;
+  margin: 1.5em 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Bilderna har width och height i HTML (bildfilens storlek) så att sidan
+   inte hoppar medan de laddas; höjden följer alltid bildens proportioner. */
+img {
+  height: auto;
+  border: 0;
+}
+
+/* 2. Sidlayout ------------------------------------------------------------ */
+
+/* Menyn till vänster, innehållet till höger, sidfoten under innehållet.
+     <body>
+       <div class="page">
+         <a class="skip-link" id="top" href="#content">Till innehållet</a>
+         <!-- MENY … --> <button class="menu-toggle"> <nav class="site-nav">
+         <main class="content" id="content"> … </main>
+         <footer class="site-footer"> … </footer>
+         <a class="back-to-top" href="#top">Tillbaka upp</a>
+       </div>
+     </body>
+   Sidan är minst en skärm hög, så att sidfoten hamnar längst ner även när
+   innehållet är kort. */
+.page {
+  display: grid;
+  box-sizing: border-box;
+  grid-template-columns: 210px minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  grid-template-areas:
+    "nav main"
+    "nav foot";
+  column-gap: 24px;
+  max-width: 1120px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 24px 24px 0;
+}
+
+/* Långa ord och webbadresser bryts hellre än att sticka ut åt sidan. */
+.content {
+  grid-area: main;
+  min-width: 0;
+  padding: 1.5em 2.25em 2.5em;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow-wrap: break-word;
+}
+
+.site-footer {
+  grid-area: foot;
+  margin: 0;
+  padding: 1em 0 1.5em;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Hopplänken "Till innehållet": den första länken på sidan, så att den som
+   använder tangentbordet kan hoppa förbi menyn. Den syns bara när den har
+   fokus. Den är också målet för "Tillbaka upp" (id="top"). */
+.skip-link {
+  position: absolute;
+  z-index: 1000;
+  top: 8px;
+  left: 8px;
+  padding: 0.5em 1em;
+  border: 1px solid var(--btn-line);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus-visible {
+  transform: none;
+}
+
+/* 3. Meny ----------------------------------------------------------------- */
+
+/* Menyn följer med när man skrollar, men bara när fönstret är så högt att
+   hela menyn syns (den längsta, med en öppen undermeny, är ca 860 px).
+   I lägre fönster skrollar den med sidan, så att inget val göms. */
+.site-nav {
+  grid-area: nav;
+  align-self: start;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 801px) and (min-height: 900px) {
+  .site-nav {
+    position: sticky;
+    top: 24px; /* samma som .page har ovanför, så menyn står helt still */
+  }
+}
+
+.site-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav li {
+  margin: 0 0 3px;
+}
+
+/* Varje menyval är en knapp med ett litet blått piller till vänster. */
+.site-nav a:link,
+.site-nav a:visited {
+  display: block;
+  position: relative;
+  padding: 0.38em 0.6em 0.38em 2.6em;
+  border: 1px solid var(--btn-line);
+  border-radius: var(--radius);
+  background: linear-gradient(var(--btn-top), var(--btn-bottom));
+  color: var(--ink);
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.site-nav a::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0.65em;
+  width: 22px;
+  height: 11px;
+  margin-top: -6px;
+  border: 1px solid rgb(0 0 0 / 0.25);
+  border-radius: 999px;
+  background: var(--pill);
+  box-shadow: inset 0 2px 1px rgb(255 255 255 / 0.55);
+}
+
+.site-nav a:hover,
+.site-nav a:active {
+  border-color: #8f978d;
+  background: #fff;
+  color: var(--link-hover);
+}
+
+.site-nav a:hover::before,
+.site-nav a[aria-current]::before {
+  background: var(--pill-hover);
+}
+
+/* Sidan man står på: grön knapp med en mörkgrön kant till vänster.
+   Sätts av js/site.js (aria-current). */
+.site-nav a[aria-current] {
+  border-color: #9cbf9f;
+  background: var(--current);
+  box-shadow: inset 4px 0 0 var(--current-bar);
+  font-weight: 600;
+}
+
+/* Undermenyerna är dolda, utom den som hör till sidans avsnitt.
+   Avsnittet anges på <body>, t.ex. <body class="section-historia">.
+     <li><a href="/historia/nybyggarna">Byns historia</a></li>
+     <li class="submenu submenu-historia">
+       <ul> <li><a href="…">Nybyggarna</a></li> … </ul>
+     </li> */
+.submenu {
+  display: none;
+}
+
+.section-konstverk .submenu-konstverk,
+.section-historia .submenu-historia,
+.section-ormsjodialekt .submenu-ormsjodialekt,
+.section-foretag .submenu-foretag {
+  display: block;
+}
+
+.site-nav .submenu ul {
+  margin: 0 0 6px 14px;
+  padding-left: 8px;
+  border-left: 2px solid var(--btn-line);
+}
+
+.site-nav .submenu a:link,
+.site-nav .submenu a:visited {
+  padding-left: 2.3em;
+  background: #f6f7f4;
+  font-size: 0.92em;
+}
+
+.site-nav .submenu a::before {
+  width: 16px;
+  height: 8px;
+  margin-top: -4.5px;
+}
+
+/* Avsnittets eget menyval (det som står före den öppna undermenyn) i
+   fetstil. Webbläsare utan :has() visar det i vanlig stil; inget annat
+   påverkas, så någon reservlösning behövs inte. */
+.section-konstverk .menu > li:has(+ .submenu-konstverk) > a,
+.section-historia .menu > li:has(+ .submenu-historia) > a,
+.section-ormsjodialekt .menu > li:has(+ .submenu-ormsjodialekt) > a,
+.section-foretag .menu > li:has(+ .submenu-foretag) > a {
+  font-weight: 600;
+}
+
+.menu-toggle {
+  display: none; /* visas bara på smala skärmar, se 10. Mobil */
+}
+
+/* 4. Tillbaka upp --------------------------------------------------------- */
+
+/* Knappen nere till höger. js/site.js visar den när man har skrollat ner
+   en bit, skrollar upp och flyttar fokus till hopplänken (id="top"). */
+.back-to-top {
+  display: none; /* visas av js/site.js när man har skrollat ner */
+  position: fixed;
+  z-index: 40; /* under den öppna mobilmenyn */
+  right: 20px;
+  bottom: 20px;
+  padding: 0.5em 1em;
+  border: 1px solid var(--btn-line);
+  border-radius: 999px;
+  background: linear-gradient(var(--btn-top), var(--btn-bottom));
+  box-shadow: var(--shadow);
+  font-size: 0.95rem;
+}
+
+.back-to-top::before {
+  content: "\2191\00a0"; /* pil upp */
+  content: "\2191\00a0" / ""; /* pilen läses inte upp */
+}
+
+.back-to-top:link,
+.back-to-top:visited {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.back-to-top.is-visible {
+  display: block;
+}
+
+/* 5. Gemensamma delar ----------------------------------------------------- */
+
+/* Sidhuvud: sidans rubrik med en liten bild på var sida.
+     <header class="page-header">
+       <img class="page-icon-left" src="/img/ikoner/…svg" alt="" />
+       <img class="page-icon-right" src="/img/ikoner/…svg" alt="" />
+       <h1>Rubrik</h1>
+     </header>
+   Bilderna står före <h1>. En av dem kan utelämnas. Ikonerna i
+   img/ikoner/ är ritade i samma stil, utan ram. */
+.page-header::before {
+  content: "";
+  display: table; /* bilderna börjar överst, ovanför rubrikens marginal */
+}
+
+.page-header::after {
+  content: "";
+  display: block;
+  clear: both; /* det som följer hamnar under bilderna */
+}
+
+.page-icon-left {
+  float: left;
+}
+
+.page-icon-right {
+  float: right;
+}
+
+/* Underrubrik: en <h2> i samma storlek som <h3>.
+     <h2 class="subheading">Sågpris</h2> */
+.subheading {
+  font-size: 1.3rem;
+}
+
+/* Ingress: inledande stycke i fetstil.
+     <p class="lead">…</p>
+   Inskriften på kapellets kyrkklocka (svenska och engelska sidan) är
+   också fetstil: <p class="inscription">…</p> */
+.lead,
+.inscription {
+  font-weight: 600;
+}
+
+/* Fotoram: en vit passepartout med tunn grå kant och mjuk skugga. Den
+   läggs runt bilderna i .photo-frame, .photo-tiles, .photo-grid-wide och
+   .photo-row, och runt startsidans senaste bild (se 9. Enskilda sidor).
+     <div class="photo-frame"> … bilder … </div> */
+.photo-frame img,
+.photo-tiles img,
+.photo-grid-wide img,
+.photo-row img {
+  box-sizing: content-box;
+  padding: 4px;
+  border: 1px solid #d5d9d2;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 1px 5px rgb(60 50 30 / 0.1);
+}
+
+a:hover > img {
+  border-color: var(--link-hover);
+}
+
+/* Bilder som redan har en svart ram i själva bildfilen (de flesta gamla
+   fotona) får ingen ram till. Klassen läggs på blocket:
+     <div class="photo-row photo-own-frame"> … </div>
+     <div class="photo-tiles photo-own-frame"> … </div>
+   Fristående bilder med egen ram skrivs som vanliga <img> utan klass. */
+.photo-own-frame img {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+/* Småbilder i rader (150 px breda), med bildtext under. Rutnätet har så
+   många kolumner som får plats och står centrerat.
+     <div class="photo-tiles">
+       <figure>
+         <a href="stor.jpg" data-lb="grupp" title="Bildtext"
+           ><img src="thumbs/liten.jpg" alt="" /></a>
+         <figcaption>Bildtext</figcaption>
+       </figure>
+       …
+     </div>
+   <figcaption> utelämnas om bilden saknar text; då står bildtexten i
+   alt (som på kapell/bilder). */
+.photo-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 160px);
+  justify-content: center;
+  gap: 1.25em 12px;
+  padding-bottom: 1.25em; /* samma luft som efter varje rad */
+}
+
+.photo-tiles figure {
+  margin: 0;
+}
+
+.photo-tiles a {
+  display: block; /* inga understrukna mellanrum runt bilden */
+}
+
+.photo-tiles img {
+  display: block;
+  width: 150px;
+}
+
+.photo-tiles figcaption,
+.photo-grid-wide figcaption,
+.photo-row figcaption {
+  margin-top: 0.35em;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+/* Tätare rutnät med centrerad bildtext (ica/bilder, skolan):
+     <div class="photo-tiles photo-tiles-compact"> <figure> … </figure> </div>
+   10 px luft mellan bilderna och under sista raden. */
+.photo-tiles-compact {
+  gap: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.photo-tiles-compact img {
+  margin: 0 auto;
+}
+
+/* Mindre bildtext: <div class="photo-tiles photo-tiles-compact
+   photo-tiles-small"> (skolan). */
+.photo-tiles-small {
+  font-size: 0.9em;
+}
+
+/* Större bilder i två kolumner (300 px breda), med bildtext under.
+   Samma uppbyggnad som .photo-tiles:
+     <div class="photo-grid-wide"> <figure> … </figure> … </div> */
+.photo-grid-wide {
+  display: grid;
+  grid-template-columns: repeat(2, 300px);
+  gap: 0 16px;
+}
+
+.photo-grid-wide figure {
+  margin: 0 0 1em;
+}
+
+.photo-grid-wide img {
+  max-width: calc(100% - 10px);
+}
+
+/* Enstaka foton bredvid varandra (högst 420 px breda).
+     <div class="photo-row">
+       <figure>
+         <a href="bild.jpg" data-lb="grupp" title="Bildtext"
+           ><img src="bild.jpg" alt="" /></a>
+         <figcaption>Bildtext</figcaption>
+       </figure>
+       …
+     </div>
+   Centrerad rad: <div class="photo-row center">. */
+.photo-row {
+  margin-top: 1.2em;
+}
+
+.photo-row figure {
+  display: inline-block;
+  margin: 6px;
+  text-align: center;
+  vertical-align: top;
+}
+
+.photo-row img {
+  width: auto;
+  max-width: 420px;
+  height: auto;
+}
+
+/* Fotorad direkt efter ett textstycke: 1.2em som en vanlig .photo-row
+   plus styckets egen marginal (1em).
+     <div class="photo-row spaced"> … </div> */
+.photo-row.spaced {
+  margin-top: 2.2em;
+}
+
+/* Sidnummer på en rad, centrerade, med luft mellan (gästboken). Sidan man
+   står på är en <span> med aria-current="page".
+     <nav class="pagination" aria-label="…">
+       <span>[Föregående]</span> <span aria-current="page">1</span>
+       <a href="…">2</a> …
+     </nav> */
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 8px;
+  margin-top: 1.5em;
+}
+
+/* Vanliga länkar på en rad, som bokstäverna i ordlistan. Minst 24 px
+   breda och 28 px höga så att de går att trycka på i mobilen. */
+.pagination a,
+.pagination [aria-current] {
+  min-width: 24px;
+  line-height: 28px;
+  text-align: center;
+}
+
+.pagination [aria-current] {
+  color: var(--ink);
+  font-weight: bold;
+}
+
+/* Hjälpklasser för enstaka element. Flera kan kombineras:
+     <img class="float-left gap-right" …> */
+.center {
+  text-align: center;
+}
+
+.align-right {
+  text-align: right;
+}
+
+/* Bryts aldrig över två rader, t.ex. telefonnummer:
+     <span class="nowrap">0942-201 01</span> */
+.nowrap {
+  white-space: nowrap;
+}
+
+.italic {
+  font-style: italic;
+}
+
+/* Bild eller block som texten flyter runt. På mobilen blir en flytande
+   bild högst halva bredden, se 10. Mobil. */
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+/* Börjar under allt som flyter till vänster/höger: <p class="clear"> */
+.clear {
+  clear: both;
+}
+
+/* Blocket omsluter sina flytande bilder: <div class="clearfix"> */
+.clearfix {
+  display: flow-root;
+}
+
+/* Extra luft ovanför ett element (1 em i elementets egen textstorlek). */
+.space-above {
+  margin-top: 1em;
+}
+
+/* Luft till höger om en bild som texten flyter runt. */
+.gap-right {
+  margin-right: 0.9em;
+}
+
+/* Luft runt en fristående bild. */
+.gap-around {
+  margin: 0.9em;
+}
+
+/* 6. Ordlistan ------------------------------------------------------------ */
+
+/* Sidorna i ormsjodialekt/dialektord/ (en sida per bokstav).
+     <header class="page-header"> … bok.svg + <h1> … </header>
+     <p class="word-total">Totalt: 1488 ord.</p>
+     <nav class="letter-index" aria-label="Bokstäver"> A B C … </nav>
+     <hr />
+     <h2 class="subheading">B</h2>
+     <table class="word-list">
+       <tr><td>Dialektord</td><td>Betydelse</td></tr>
+       …
+     </table> */
+.word-total {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Bokstäverna är vanliga länkar i fetstil på en rad (inga knappar). Varje
+   bokstav är minst 24 × 24 px så att den går att trycka på med fingret.
+   Bokstaven man står på (aria-current, sätts av js/site.js) är svart och
+   inte understruken. */
+.letter-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  margin: 1em 0;
+  font-weight: bold;
+}
+
+.letter-index a {
+  min-width: 24px;
+  line-height: 28px;
+  text-align: center;
+}
+
+.letter-index a[aria-current] {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.word-list {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.word-list td {
+  padding: 0.35em 0.6em;
+  border-bottom: 1px solid #e8eae5;
+  vertical-align: top;
+}
+
+.word-list td:first-child {
+  width: 40%;
+  font-weight: 600;
+}
+
+.word-list tr:nth-child(even) td {
+  background: #f6f8f4;
+}
+
+/* 7. Gästboken ------------------------------------------------------------ */
+
+/* gastbok/gastbok.html och gastbok/sida-N.html.
+     <div class="gb-wrapper">
+       <h1>Ormsjös Gästbok</h1>
+       <form class="gb-form" …> <fieldset class="gb-fieldset"> … </form>
+       <div class="gb-posts"> inlägg … </div>
+       <nav class="pagination" aria-label="Gästbokens sidor"> … </nav>
+     </div>
+   Ett inlägg (samma i gastbok/arkiv.html och från build-guestbook.js):
+     <article class="gb-post">
+       <h2 class="gb-post-name"><a href="mailto:…">Namn</a></h2>
+       <div class="gb-post-text">Text<br />mer text</div>
+       <p class="gb-post-date">Ort 2025-01-22 09:37</p>
+     </article>
+   Inläggen är kort som på anslagstavlan (se 8. Arkiven). Kanten och
+   namnraden är omväxlande gröna och blågröna, räknat från sidans första
+   inlägg. */
+.gb-wrapper {
+  margin: 0 0 2em;
+}
+
+/* Formuläret */
+.gb-fieldset {
+  margin: 0;
+  padding: 0.85em 1em 1em;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--soft-bg);
+}
+
+.gb-form label {
+  display: block;
+  margin-bottom: 0.25em;
+  font-weight: 600;
+}
+
+.gb-field,
+.gb-form textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 0.85em;
+  padding: 0.3em 0.55em;
+  border: 1px solid #848f88;
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.4;
+}
+
+.gb-field {
+  max-width: 20em;
+}
+
+/* Textrutan: lagom hög, man kan dra den större i hörnet. */
+.gb-form textarea {
+  height: 8.5em;
+  margin: 0;
+  resize: vertical;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.gb-field:focus,
+.gb-form textarea:focus {
+  border-color: var(--focus);
+  outline: 2px solid var(--focus);
+  outline-offset: 0;
+}
+
+/* Raden med smileys under textrutan */
+.gb-emoji-bar {
+  margin: 0 0 0.85em;
+  padding: 1px 4px;
+  border: 1px solid #848f88;
+  border-top: 0;
+  border-radius: 0 0 var(--radius) var(--radius);
+  background: #eef1ea;
+}
+
+.gb-emoji {
+  margin: 0;
+  padding: 2px 5px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  /* färgsmileys även där systemtypsnittet har svartvita */
+  font-family:
+    "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.gb-emoji:hover {
+  background: #dfe6da;
+}
+
+.gb-note {
+  margin: 0 0 0.85em;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+/* Skicka-knappen: vit text på mörkgrönt (kontrast minst 5:1). */
+.gb-form [type="submit"] {
+  padding: 0.35em 1.1em;
+  border: 1px solid #1d5a37;
+  border-radius: var(--radius);
+  background: linear-gradient(#2b7d4e, #236842);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gb-form [type="submit"]:hover {
+  background: #1d5a37;
+}
+
+/* Inläggen */
+.gb-posts {
+  margin-top: 1.5em;
+}
+
+/* 8. Arkiven (forum, anslagstavla) ---------------------------------------- */
+
+/* Korten: anslag, foruminlägg och gästboksinlägg ser likadana ut och har
+   samma luft: hela innehållets bredd (i linje med texten ovanför), rundat
+   kort med färgad vänsterkant, ljus rubrikrad överst och datumet i kursiv
+   stil nere till höger. Färgen styrs av --edge och --head. */
+.notice,
+.post,
+.gb-post {
+  --edge: var(--green-edge);
+  --head: var(--green-head);
+  margin: 0 0 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--edge);
+  border-radius: 10px;
+  background: var(--card-bg);
+  box-shadow: 0 2px 8px rgb(60 50 30 / 0.07);
+  line-height: 1.55;
+}
+
+.notice-gold {
+  --edge: var(--gold-edge);
+  --head: var(--gold-head);
+}
+
+.gb-post:nth-of-type(even) {
+  --edge: var(--blue-edge);
+  --head: var(--blue-head);
+}
+
+/* Rubrikraden */
+.notice-head,
+.gb-post-name,
+.post-title {
+  margin: 0;
+  padding: 0.45em 1em;
+  background: var(--head);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Texten */
+.notice-body,
+.gb-post-text {
+  padding: 0.65em 1em 0;
+}
+
+/* Datumet */
+.notice-date,
+.gb-post-date,
+.post .date {
+  margin: 0.5em 0 0;
+  padding: 0 1.0625rem 0.55em; /* samma indrag som texten, 1em i kortet */
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-style: italic;
+  text-align: right;
+}
+
+.notice-body .notice-date {
+  padding: 0 0 0.55em;
+}
+
+.gb-post-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.gb-post-name a:hover {
+  text-decoration: underline;
+}
+
+/* Forum: ett inlägg med svar. Svaren ligger efter varandra i inlägget,
+   klassen anger hur långt in de dras (re-post, re-re-post, re-re-re-post).
+     <article class="post">
+       <header class="post-head">
+         <h2 class="post-title">Rubrik</h2>
+         <time class="date">2015-12-08 16:11:35</time>
+       </header>
+       <p>Text …</p>
+       <div class="author">Namn, ort</div>
+       <article class="re-post"> … samma delar … </article>
+     </article>
+   Inlägget är ett kort (se ovan). Datumet står först i HTML men visas
+   nere till höger, efter namnet och före svaren. Varje svar är ett litet
+   kort i kortet, med blek rubrikrad och grön vänsterkant. */
+.post,
+.re-post,
+.re-re-post,
+.re-re-re-post {
+  display: flex;
+  flex-direction: column;
+}
+
+.post {
+  padding: 0 1em 0.55em;
+}
+
+.post-head {
+  display: contents; /* rubriken och datumet placeras var för sig */
+}
+
+.post-title {
+  margin: 0 -1em 0.75em;
+}
+
+.post .date {
+  order: 1; /* efter texten och namnet … */
+  padding: 0;
+}
+
+.re-post,
+.re-re-post,
+.re-re-re-post {
+  order: 2; /* … men före svaren */
+  margin-top: 0.75em;
+  padding: 0 0.85em 0.5em;
+  border: 1px solid var(--line);
+  border-left: 3px solid #a9d3bb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.re-post .post-title,
+.re-re-post .post-title,
+.re-re-re-post .post-title {
+  margin: 0 -0.85em 0.6em;
+  padding: 0.3em 0.85em;
+  background: #eaf5ee;
+}
+
+/* Varje svarsnivå dras in ett tydligt steg och får en pil och en mörkare
+   vänsterkant, så att det syns vilket inlägg ett svar hör till. */
+.re-post {
+  margin-left: 1.5em;
+}
+
+.re-re-post {
+  margin-left: 3.5em;
+  border-left-color: #6fb38c;
+}
+
+.re-re-re-post {
+  margin-left: 5.5em;
+  border-left-color: #3f8a5c;
+}
+
+.re-post .post-title::before,
+.re-re-post .post-title::before,
+.re-re-re-post .post-title::before {
+  content: "↳ ";
+  color: var(--muted);
+}
+
+.post p {
+  margin-bottom: 0.75em;
+}
+
+.post .author {
+  font-weight: 600;
+}
+
+/* Extra luft efter namnet (används i ett av foruminläggen). */
+.post .author-gap {
+  margin-bottom: 1em;
+}
+
+/* Anslagstavla: anslagen som kort med grön eller guldgul kant, ljus
+   rubrikrad och datumet nere till höger.
+     <div class="notice-board">
+       <article class="notice notice-green">   (eller notice-gold)
+         <header class="notice-head">
+           <h2 class="notice-title">Förening</h2>
+           | <a href="mailto:…"><img src="/img/ikoner/e-post.svg"
+               alt="e-post" /></a>
+         </header>
+         <div class="notice-body">
+           Text …<br /><b>Kontaktperson:</b> Namn
+           <p class="notice-date">30 April 2019</p>
+         </div>
+       </article>
+       <hr />
+       …
+     </div>
+   Webbmasterns kommentar står sist i notice-body:
+     <div class="notice-comment"><hr /> <b>…</b> Text</div> */
+.notice-board {
+  margin: 0;
+}
+
+.notice-board hr {
+  margin: 0;
+  border: 0; /* korten har egen luft under sig */
+}
+
+.notice-title {
+  display: inline;
+  font-size: 1em;
+  line-height: inherit;
+}
+
+.notice-head img {
+  vertical-align: -2px;
+}
+
+.notice-comment {
+  padding-bottom: 0.55em;
+}
+
+.notice-comment hr {
+  width: 80%;
+  margin: 0.75em auto;
+  border-top: 1px solid var(--line);
+}
+
+/* 9. Enskilda sidor ------------------------------------------------------- */
+
+/* Startsidan: senaste bilden från galleriet, med en svart ram som
+   Guckusko-bilden ovanför (den har sin ram i bildfilen).
+     <a href="/galleri"><img class="latest-photo" src="…" alt="" /></a> */
+.latest-photo {
+  box-sizing: content-box;
+  width: 400px;
+  margin-top: 0.3em;
+  border: 3px solid #1d1d1d;
+}
+
+/* Galleriet: inledande stycken i större stil, och luft mellan dem och
+   första bildraden.
+     <p class="gallery-note">…</p>
+     <div class="photo-tiles gallery-tiles"> … </div> */
+.gallery-note {
+  font-size: 1.15em;
+}
+
+.gallery-tiles {
+  padding-top: 1.25em;
+}
+
+/* Bysågen: kontaktpersonerna, namn på första raden och uppdrag under.
+     <table class="contact-table"> <tr><td>Namn</td>…</tr> … </table> */
+.contact-table {
+  width: 100%;
+}
+
+/* Kontakta oss: e-postadressen i lite större stil.
+     <p class="contact-address">info@ormsjo.com</p> */
+.contact-address {
+  font-size: 1.25rem;
+}
+
+/* Bli medlem: ruta med hur man blir medlem.
+     <div class="member-box"><p>…</p></div> */
+.member-box {
+  width: 90%;
+  padding: 1em 1.25em;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--current-bar);
+  border-radius: var(--radius);
+  background: var(--soft-bg);
+}
+
+/* Var ligger: Sverigekartan till höger om texten, och Google-kartan (4:3)
+   med länk under. Google-kartan laddas först när besökaren klickar på
+   "Visa kartan" (js/site.js byter då rutan mot en iframe), så att inget
+   skickas till Google innan dess. Utan skript döljs knappen och länken
+   under räcker.
+     <div class="float-right sweden-map"><img … /></div>
+     <div class="map center space-above">
+       <div class="map-consent" data-map-src="…&amp;output=embed">
+         <img src="/img/ikoner/kartnal.svg" … /> <p>…</p>
+         <button type="button" class="map-load">Visa kartan</button>
+       </div>
+       <small><a href="…">Öppna i Google Maps</a></small>
+     </div> */
+.map iframe,
+.map-consent {
+  display: block;
+  box-sizing: border-box;
+  width: 640px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--radius);
+  aspect-ratio: 4 / 3;
+}
+.map iframe {
+  border: 0;
+}
+.map-consent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  padding: 1.5em;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(rgb(255 255 255 / 0.55), rgb(255 255 255 / 0.55)),
+    repeating-linear-gradient(35deg, #dfe9d8 0 22px, #e8efe2 22px 44px), #e6eee0;
+}
+.map-consent p {
+  max-width: 26em;
+  margin: 0;
+}
+.map-consent-title {
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+.map-load {
+  display: none;
+  margin-top: 0.6em;
+  padding: 0.45em 1.3em;
+  border: 1px solid #1f5f3a;
+  border-radius: var(--radius);
+  background: linear-gradient(#2b7d4e, #236842);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.js .map-load {
+  display: block;
+}
+.map-load:hover {
+  background: #236842;
+}
+
+/* 10. Mobil --------------------------------------------------------------- */
+
+@media (max-width: 800px) {
+  img,
+  iframe,
+  table {
+    max-width: 100%;
+  }
+
+  /* En kolumn: Meny-knappen, innehållet och sidfoten under varandra.
+     Innehållet växer så att sidfoten alltid står längst ner. */
+  .page {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .content {
+    flex: 1 0 auto;
+    padding: 0.75em 16px 2em;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .site-footer {
+    padding: 1em 16px 5em; /* plats för Tillbaka upp-knappen */
+    background: #f1f2ef;
+  }
+
+  /* Meny-knappen ligger kvar överst när man skrollar. Den visas så fort
+     js/site.js har startat (klassen js på <html>); utan skript är den
+     dold och menyn visas i stället alltid. */
+  .js .menu-toggle {
+    display: block;
+    position: sticky;
+    z-index: 50;
+    top: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: var(--bar);
+    padding: 0 16px;
+    border: 0;
+    border-bottom: 1px solid var(--btn-line);
+    background: linear-gradient(var(--btn-top), var(--btn-bottom));
+    color: var(--ink);
+    font: 600 1.05rem var(--font);
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .menu-toggle::before {
+    content: "";
+    display: inline-block;
+    width: 26px;
+    height: 13px;
+    margin-right: 12px;
+    border: 1px solid rgb(0 0 0 / 0.25);
+    border-radius: 999px;
+    background: var(--pill);
+    box-shadow: inset 0 2px 1px rgb(255 255 255 / 0.55);
+    vertical-align: -1px;
+  }
+
+  .menu-toggle[aria-expanded="true"]::before {
+    background: var(--pill-hover);
+  }
+
+  .site-nav {
+    padding: 8px 12px 12px;
+    border-bottom: 1px solid var(--btn-line);
+    background: #f1f2ef;
+    font-size: 1.05rem;
+  }
+
+  /* Med JavaScript: menyn är hopfälld tills man trycker på "Meny". Då
+     öppnas den som en egen skrollbar ruta direkt under knappen, var på
+     sidan man än är. Utan JavaScript: menyn visas alltid, överst. */
+  .js .site-nav {
+    display: none;
+  }
+
+  .js .site-nav.is-open {
+    display: block;
+    position: fixed;
+    z-index: 49;
+    top: var(--bar);
+    box-sizing: border-box;
+    right: 0;
+    left: 0;
+    max-height: calc(100vh - var(--bar));
+    max-height: calc(100dvh - var(--bar));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: 0 10px 20px rgb(0 0 0 / 0.18);
+  }
+
+  .site-nav a:link,
+  .site-nav a:visited {
+    padding-top: 0.6em;
+    padding-bottom: 0.6em;
+  }
+
+  /* Tillbaka upp: en liten rund pilknapp i hörnet, så att den täcker så
+     lite text som möjligt. Texten finns kvar för skärmläsare. */
+  .back-to-top {
+    right: 12px;
+    bottom: 12px;
+    width: 44px;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0;
+    overflow: hidden;
+    background: rgb(247 248 245 / 0.92);
+    font-size: 0;
+    line-height: 42px;
+    text-align: center;
+  }
+
+  .back-to-top::before {
+    content: "\2191";
+    content: "\2191" / "";
+    font-size: 1.35rem;
+  }
+
+  /* Bildrutnät blir flytande: så många kolumner som får plats. */
+  .photo-tiles,
+  .photo-grid-wide {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1em 10px;
+  }
+
+  .photo-row figure {
+    max-width: calc(100% - 12px); /* 12px = marginalen runt bilden */
+    margin: 6px 0;
+  }
+
+  .photo-row img,
+  .latest-photo {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  /* Sidhuvudets bilder krymper så att rubriken får plats mellan dem. */
+  .page-icon-left,
+  .page-icon-right {
+    max-width: 22%;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  /* Flytande bilder tar högst halva bredden, så att texten bredvid
+     inte blir en smal remsa med ett ord per rad. */
+  img.float-left,
+  img.float-right {
+    max-width: 50%;
+  }
+
+  /* Bilden plus luften runt den får plats på skärmen. */
+  .gap-around {
+    max-width: calc(100% - 1.8em);
+  }
+
+  /* Ordlistan: långa ord bryts hellre än att tabellen sticker ut
+     (i tabeller räcker inte break-word från .content). */
+  .word-list td {
+    padding-right: 0.5em;
+    padding-left: 0.5em;
+    overflow-wrap: anywhere;
+  }
+
+  /* Forumet: svaren dras in mindre, så att texten får plats. */
+  .re-post {
+    margin-left: 0.75em;
+  }
+
+  .re-re-post {
+    margin-left: 1.75em;
+  }
+
+  .re-re-re-post {
+    margin-left: 2.75em;
+  }
+
+  .gb-emoji {
+    padding-right: 3px;
+    padding-left: 3px;
+  }
+
+  .gb-fieldset {
+    padding: 0.75em;
+  }
+
+  .member-box {
+    box-sizing: border-box;
+    width: auto;
+  }
+
+  /* Var ligger: Sverigekartan står under texten i stället för bredvid. */
+  .sweden-map {
+    float: none;
+    text-align: center;
+  }
+}

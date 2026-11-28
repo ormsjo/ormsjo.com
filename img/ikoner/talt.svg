@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 95 110" width="95" height="110">
+<title>Tält</title>
+<g fill="none" stroke="#3b3f3b" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round">
+<path d="M47 22 V30"/><path d="M47 22 L59 26 L47 30" fill="#e0a526"/>
+<path d="M16 90 L47 30 L78 90 Z" fill="#7bcf6a"/>
+<path d="M47 50 L36 90 H58 Z" fill="#3f8f3a"/>
+<path d="M27 68 L9 90 M67 68 L85 90"/>
+<path d="M6 90 H89" stroke="#4c8a3c"/>
+<path d="M14 90 l3 -6 l3 6 M76 90 l3 -6 l3 6" stroke="#4c8a3c"/>
+</g>
+</svg>
